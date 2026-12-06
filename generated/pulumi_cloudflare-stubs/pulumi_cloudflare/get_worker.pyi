@@ -19,7 +19,7 @@ class GetWorkerResult:
     """
     A collection of values returned by getWorker.
     """
-    def __init__(__self__, account_id=..., created_on=..., deployed_on=..., filter=..., id=..., logpush=..., name=..., observability=..., previews_base_config=..., references=..., subdomain=..., tags=..., tail_consumers=..., updated_on=..., worker_id=...) -> None:
+    def __init__(__self__, account_id=..., created_on=..., deployed_on=..., filter=..., id=..., immutable_id=..., logpush=..., name=..., observability=..., previews_base_config=..., references=..., subdomain=..., tags=..., tail_consumers=..., updated_on=..., worker_id=...) -> None:
         ...
     
     @_builtins.property
@@ -55,7 +55,15 @@ class GetWorkerResult:
     @pulumi.getter
     def id(self) -> _builtins.str:
         """
-        Identifier for the Worker, which can be ID or name.
+        Lookup identifier for the Worker, which can be ID or name. Use immutable_id for the immutable Worker ID returned by the API.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="immutableId")
+    def immutable_id(self) -> _builtins.str:
+        """
+        Immutable ID of the Worker returned by the API, independent of whether worker_id is an ID or name. Use this ID when scoping account API tokens to the Worker.
         """
         ...
     

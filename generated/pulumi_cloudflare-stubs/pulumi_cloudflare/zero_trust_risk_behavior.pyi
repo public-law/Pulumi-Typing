@@ -19,6 +19,8 @@ class ZeroTrustRiskBehaviorArgs:
     def __init__(__self__, *, account_id: pulumi.Input[_builtins.str], behaviors: pulumi.Input[Mapping[str, pulumi.Input[ZeroTrustRiskBehaviorBehaviorsArgs]]]) -> None:
         """
         The set of arguments for constructing a ZeroTrustRiskBehavior resource.
+
+        :param pulumi.Input[Mapping[str, pulumi.Input['ZeroTrustRiskBehaviorBehaviorsArgs']]] behaviors: Settings for each behavior to update, keyed by behavior ID.
         """
         ...
     
@@ -34,6 +36,9 @@ class ZeroTrustRiskBehaviorArgs:
     @_builtins.property
     @pulumi.getter
     def behaviors(self) -> pulumi.Input[Mapping[str, pulumi.Input[ZeroTrustRiskBehaviorBehaviorsArgs]]]:
+        """
+        Settings for each behavior to update, keyed by behavior ID.
+        """
         ...
     
     @behaviors.setter
@@ -47,6 +52,8 @@ class _ZeroTrustRiskBehaviorState:
     def __init__(__self__, *, account_id: pulumi.Input[Optional[_builtins.str]] = ..., behaviors: pulumi.Input[Optional[Mapping[str, pulumi.Input[ZeroTrustRiskBehaviorBehaviorsArgs]]]] = ...) -> None:
         """
         Input properties used for looking up and filtering ZeroTrustRiskBehavior resources.
+
+        :param pulumi.Input[Mapping[str, pulumi.Input['ZeroTrustRiskBehaviorBehaviorsArgs']]] behaviors: Settings for each behavior to update, keyed by behavior ID.
         """
         ...
     
@@ -62,6 +69,9 @@ class _ZeroTrustRiskBehaviorState:
     @_builtins.property
     @pulumi.getter
     def behaviors(self) -> pulumi.Input[Optional[Mapping[str, pulumi.Input[ZeroTrustRiskBehaviorBehaviorsArgs]]]]:
+        """
+        Settings for each behavior to update, keyed by behavior ID.
+        """
         ...
     
     @behaviors.setter
@@ -87,10 +97,11 @@ class ZeroTrustRiskBehavior(pulumi.CustomResource):
         import pulumi_cloudflare as cloudflare
 
         example_zero_trust_risk_behavior = cloudflare.ZeroTrustRiskBehavior("example_zero_trust_risk_behavior",
-            account_id="account_id",
+            account_id="0ee7ea44703746e777422a5a11d797b9",
             behaviors={
                 "foo": {
                     "enabled": True,
+                    "points": 50,
                     "risk_level": "info",
                 },
             })
@@ -103,6 +114,7 @@ class ZeroTrustRiskBehavior(pulumi.CustomResource):
 
         :param str resource_name: The name of the resource.
         :param pulumi.ResourceOptions opts: Options for the resource.
+        :param pulumi.Input[Mapping[str, pulumi.Input[Union['ZeroTrustRiskBehaviorBehaviorsArgs', 'ZeroTrustRiskBehaviorBehaviorsArgsDict', 'outputs.ZeroTrustRiskBehaviorBehaviors']]]] behaviors: Settings for each behavior to update, keyed by behavior ID.
         """
         ...
     
@@ -121,10 +133,11 @@ class ZeroTrustRiskBehavior(pulumi.CustomResource):
         import pulumi_cloudflare as cloudflare
 
         example_zero_trust_risk_behavior = cloudflare.ZeroTrustRiskBehavior("example_zero_trust_risk_behavior",
-            account_id="account_id",
+            account_id="0ee7ea44703746e777422a5a11d797b9",
             behaviors={
                 "foo": {
                     "enabled": True,
+                    "points": 50,
                     "risk_level": "info",
                 },
             })
@@ -153,6 +166,7 @@ class ZeroTrustRiskBehavior(pulumi.CustomResource):
         :param str resource_name: The unique name of the resulting resource.
         :param pulumi.Input[str] id: The unique provider ID of the resource to lookup.
         :param pulumi.ResourceOptions opts: Options for the resource.
+        :param pulumi.Input[Mapping[str, pulumi.Input[Union['ZeroTrustRiskBehaviorBehaviorsArgs', 'ZeroTrustRiskBehaviorBehaviorsArgsDict', 'outputs.ZeroTrustRiskBehaviorBehaviors']]]] behaviors: Settings for each behavior to update, keyed by behavior ID.
         """
         ...
     
@@ -168,6 +182,9 @@ class ZeroTrustRiskBehavior(pulumi.CustomResource):
     @_builtins.property
     @pulumi.getter
     def behaviors(self) -> pulumi.Output[Mapping[str, outputs.ZeroTrustRiskBehaviorBehaviors]]:
+        """
+        Settings for each behavior to update, keyed by behavior ID.
+        """
         ...
     
 

@@ -12,7 +12,7 @@ if sys.version_info >= (3, 11):
     ...
 else:
     ...
-__all__ = ['AccessApplicationCorsHeaders', 'AccessApplicationDestination', 'AccessApplicationFooterLink', 'AccessApplicationLandingPageDesign', 'AccessApplicationMfaConfig', 'AccessApplicationOauthConfiguration', 'AccessApplicationOauthConfigurationDynamicClientRegistration', 'AccessApplicationOauthConfigurationGrant', 'AccessApplicationPolicy', 'AccessApplicationPolicyConnectionRules', 'AccessApplicationPolicyConnectionRulesRdp', 'AccessApplicationPolicyConnectionRulesSsh', 'AccessApplicationPolicyExclude', 'AccessApplicationPolicyExcludeAnyValidServiceToken', 'AccessApplicationPolicyExcludeAuthContext', 'AccessApplicationPolicyExcludeAuthMethod', 'AccessApplicationPolicyExcludeAzureAd', 'AccessApplicationPolicyExcludeCertificate', 'AccessApplicationPolicyExcludeCommonName', 'AccessApplicationPolicyExcludeDevicePosture', 'AccessApplicationPolicyExcludeEmail', 'AccessApplicationPolicyExcludeEmailDomain', 'AccessApplicationPolicyExcludeEmailList', 'AccessApplicationPolicyExcludeEveryone', 'AccessApplicationPolicyExcludeExternalEvaluation', 'AccessApplicationPolicyExcludeGeo', 'AccessApplicationPolicyExcludeGithubOrganization', 'AccessApplicationPolicyExcludeGroup', 'AccessApplicationPolicyExcludeGsuite', 'AccessApplicationPolicyExcludeIp', 'AccessApplicationPolicyExcludeIpList', 'AccessApplicationPolicyExcludeLinkedAppToken', 'AccessApplicationPolicyExcludeLoginMethod', 'AccessApplicationPolicyExcludeOidc', 'AccessApplicationPolicyExcludeOkta', 'AccessApplicationPolicyExcludeSaml', 'AccessApplicationPolicyExcludeServiceToken', 'AccessApplicationPolicyInclude', 'AccessApplicationPolicyIncludeAnyValidServiceToken', 'AccessApplicationPolicyIncludeAuthContext', 'AccessApplicationPolicyIncludeAuthMethod', 'AccessApplicationPolicyIncludeAzureAd', 'AccessApplicationPolicyIncludeCertificate', 'AccessApplicationPolicyIncludeCommonName', 'AccessApplicationPolicyIncludeDevicePosture', 'AccessApplicationPolicyIncludeEmail', 'AccessApplicationPolicyIncludeEmailDomain', 'AccessApplicationPolicyIncludeEmailList', 'AccessApplicationPolicyIncludeEveryone', 'AccessApplicationPolicyIncludeExternalEvaluation', 'AccessApplicationPolicyIncludeGeo', 'AccessApplicationPolicyIncludeGithubOrganization', 'AccessApplicationPolicyIncludeGroup', 'AccessApplicationPolicyIncludeGsuite', 'AccessApplicationPolicyIncludeIp', 'AccessApplicationPolicyIncludeIpList', 'AccessApplicationPolicyIncludeLinkedAppToken', 'AccessApplicationPolicyIncludeLoginMethod', 'AccessApplicationPolicyIncludeOidc', 'AccessApplicationPolicyIncludeOkta', 'AccessApplicationPolicyIncludeSaml', 'AccessApplicationPolicyIncludeServiceToken', 'AccessApplicationPolicyMfaConfig', 'AccessApplicationPolicyRequire', 'AccessApplicationPolicyRequireAnyValidServiceToken', 'AccessApplicationPolicyRequireAuthContext', 'AccessApplicationPolicyRequireAuthMethod', 'AccessApplicationPolicyRequireAzureAd', 'AccessApplicationPolicyRequireCertificate', 'AccessApplicationPolicyRequireCommonName', 'AccessApplicationPolicyRequireDevicePosture', 'AccessApplicationPolicyRequireEmail', 'AccessApplicationPolicyRequireEmailDomain', 'AccessApplicationPolicyRequireEmailList', 'AccessApplicationPolicyRequireEveryone', 'AccessApplicationPolicyRequireExternalEvaluation', 'AccessApplicationPolicyRequireGeo', 'AccessApplicationPolicyRequireGithubOrganization', 'AccessApplicationPolicyRequireGroup', 'AccessApplicationPolicyRequireGsuite', 'AccessApplicationPolicyRequireIp', 'AccessApplicationPolicyRequireIpList', 'AccessApplicationPolicyRequireLinkedAppToken', 'AccessApplicationPolicyRequireLoginMethod', 'AccessApplicationPolicyRequireOidc', 'AccessApplicationPolicyRequireOkta', 'AccessApplicationPolicyRequireSaml', 'AccessApplicationPolicyRequireServiceToken', 'AccessApplicationSaasApp', 'AccessApplicationSaasAppCustomAttribute', 'AccessApplicationSaasAppCustomAttributeSource', 'AccessApplicationSaasAppCustomAttributeSourceNameByIdp', 'AccessApplicationSaasAppCustomClaim', 'AccessApplicationSaasAppCustomClaimSource', 'AccessApplicationSaasAppHybridAndImplicitOptions', 'AccessApplicationSaasAppRefreshTokenOptions', 'AccessApplicationScimConfig', 'AccessApplicationScimConfigAuthentication', 'AccessApplicationScimConfigMapping', 'AccessApplicationScimConfigMappingOperations', 'AccessApplicationTargetCriteria', 'AccessApplicationTargetCriteriaExclude', 'AccessApplicationTargetCriteriaExcludeTargetAttributes', 'AccessApplicationTargetCriteriaInclude', 'AccessApplicationTargetCriteriaIncludeTargetAttributes', 'AccessApplicationTargetCriteriaRequire', 'AccessApplicationTargetCriteriaRequireTargetAttributes', 'AccessCustomPageWarning', 'AccessGroupExclude', 'AccessGroupExcludeAnyValidServiceToken', 'AccessGroupExcludeAuthContext', 'AccessGroupExcludeAuthMethod', 'AccessGroupExcludeAzureAd', 'AccessGroupExcludeCertificate', 'AccessGroupExcludeCloudflareAccountMember', 'AccessGroupExcludeCommonName', 'AccessGroupExcludeDevicePosture', 'AccessGroupExcludeEmail', 'AccessGroupExcludeEmailDomain', 'AccessGroupExcludeEmailList', 'AccessGroupExcludeEveryone', 'AccessGroupExcludeExternalEvaluation', 'AccessGroupExcludeGeo', 'AccessGroupExcludeGithubOrganization', 'AccessGroupExcludeGroup', 'AccessGroupExcludeGsuite', 'AccessGroupExcludeIp', 'AccessGroupExcludeIpList', 'AccessGroupExcludeLinkedAppToken', 'AccessGroupExcludeLoginMethod', 'AccessGroupExcludeOidc', 'AccessGroupExcludeOkta', 'AccessGroupExcludeSaml', 'AccessGroupExcludeServiceToken', 'AccessGroupExcludeServiceTokenTag', 'AccessGroupExcludeUserRiskScore', 'AccessGroupInclude', 'AccessGroupIncludeAnyValidServiceToken', 'AccessGroupIncludeAuthContext', 'AccessGroupIncludeAuthMethod', 'AccessGroupIncludeAzureAd', 'AccessGroupIncludeCertificate', 'AccessGroupIncludeCloudflareAccountMember', 'AccessGroupIncludeCommonName', 'AccessGroupIncludeDevicePosture', 'AccessGroupIncludeEmail', 'AccessGroupIncludeEmailDomain', 'AccessGroupIncludeEmailList', 'AccessGroupIncludeEveryone', 'AccessGroupIncludeExternalEvaluation', 'AccessGroupIncludeGeo', 'AccessGroupIncludeGithubOrganization', 'AccessGroupIncludeGroup', 'AccessGroupIncludeGsuite', 'AccessGroupIncludeIp', 'AccessGroupIncludeIpList', 'AccessGroupIncludeLinkedAppToken', 'AccessGroupIncludeLoginMethod', 'AccessGroupIncludeOidc', 'AccessGroupIncludeOkta', 'AccessGroupIncludeSaml', 'AccessGroupIncludeServiceToken', 'AccessGroupIncludeServiceTokenTag', 'AccessGroupIncludeUserRiskScore', 'AccessGroupRequire', 'AccessGroupRequireAnyValidServiceToken', 'AccessGroupRequireAuthContext', 'AccessGroupRequireAuthMethod', 'AccessGroupRequireAzureAd', 'AccessGroupRequireCertificate', 'AccessGroupRequireCloudflareAccountMember', 'AccessGroupRequireCommonName', 'AccessGroupRequireDevicePosture', 'AccessGroupRequireEmail', 'AccessGroupRequireEmailDomain', 'AccessGroupRequireEmailList', 'AccessGroupRequireEveryone', 'AccessGroupRequireExternalEvaluation', 'AccessGroupRequireGeo', 'AccessGroupRequireGithubOrganization', 'AccessGroupRequireGroup', 'AccessGroupRequireGsuite', 'AccessGroupRequireIp', 'AccessGroupRequireIpList', 'AccessGroupRequireLinkedAppToken', 'AccessGroupRequireLoginMethod', 'AccessGroupRequireOidc', 'AccessGroupRequireOkta', 'AccessGroupRequireSaml', 'AccessGroupRequireServiceToken', 'AccessGroupRequireServiceTokenTag', 'AccessGroupRequireUserRiskScore', 'AccessIdentityProviderConfig', 'AccessIdentityProviderConfigHeaderAttribute', 'AccessIdentityProviderSamlCertificateSet', 'AccessIdentityProviderSamlCertificateSetCurrentCertificate', 'AccessIdentityProviderScimConfig', 'AccessMutualTlsHostnameSettingsSetting', 'AccessOrganizationCustomPages', 'AccessOrganizationLoginDesign', 'AccessOrganizationMfaConfig', 'AccessOrganizationMfaPivKeyRequirements', 'AccessOrganizationServiceTokenInactivity', 'AccessPolicyApprovalGroup', 'AccessPolicyConnectionRules', 'AccessPolicyConnectionRulesRdp', 'AccessPolicyExclude', 'AccessPolicyExcludeAnyValidServiceToken', 'AccessPolicyExcludeAuthContext', 'AccessPolicyExcludeAuthMethod', 'AccessPolicyExcludeAzureAd', 'AccessPolicyExcludeCertificate', 'AccessPolicyExcludeCloudflareAccountMember', 'AccessPolicyExcludeCommonName', 'AccessPolicyExcludeDevicePosture', 'AccessPolicyExcludeEmail', 'AccessPolicyExcludeEmailDomain', 'AccessPolicyExcludeEmailList', 'AccessPolicyExcludeEveryone', 'AccessPolicyExcludeExternalEvaluation', 'AccessPolicyExcludeGeo', 'AccessPolicyExcludeGithubOrganization', 'AccessPolicyExcludeGroup', 'AccessPolicyExcludeGsuite', 'AccessPolicyExcludeIp', 'AccessPolicyExcludeIpList', 'AccessPolicyExcludeLinkedAppToken', 'AccessPolicyExcludeLoginMethod', 'AccessPolicyExcludeOidc', 'AccessPolicyExcludeOkta', 'AccessPolicyExcludeSaml', 'AccessPolicyExcludeServiceToken', 'AccessPolicyExcludeServiceTokenTag', 'AccessPolicyExcludeUserRiskScore', 'AccessPolicyInclude', 'AccessPolicyIncludeAnyValidServiceToken', 'AccessPolicyIncludeAuthContext', 'AccessPolicyIncludeAuthMethod', 'AccessPolicyIncludeAzureAd', 'AccessPolicyIncludeCertificate', 'AccessPolicyIncludeCloudflareAccountMember', 'AccessPolicyIncludeCommonName', 'AccessPolicyIncludeDevicePosture', 'AccessPolicyIncludeEmail', 'AccessPolicyIncludeEmailDomain', 'AccessPolicyIncludeEmailList', 'AccessPolicyIncludeEveryone', 'AccessPolicyIncludeExternalEvaluation', 'AccessPolicyIncludeGeo', 'AccessPolicyIncludeGithubOrganization', 'AccessPolicyIncludeGroup', 'AccessPolicyIncludeGsuite', 'AccessPolicyIncludeIp', 'AccessPolicyIncludeIpList', 'AccessPolicyIncludeLinkedAppToken', 'AccessPolicyIncludeLoginMethod', 'AccessPolicyIncludeOidc', 'AccessPolicyIncludeOkta', 'AccessPolicyIncludeSaml', 'AccessPolicyIncludeServiceToken', 'AccessPolicyIncludeServiceTokenTag', 'AccessPolicyIncludeUserRiskScore', 'AccessPolicyMfaConfig', 'AccessPolicyRequire', 'AccessPolicyRequireAnyValidServiceToken', 'AccessPolicyRequireAuthContext', 'AccessPolicyRequireAuthMethod', 'AccessPolicyRequireAzureAd', 'AccessPolicyRequireCertificate', 'AccessPolicyRequireCloudflareAccountMember', 'AccessPolicyRequireCommonName', 'AccessPolicyRequireDevicePosture', 'AccessPolicyRequireEmail', 'AccessPolicyRequireEmailDomain', 'AccessPolicyRequireEmailList', 'AccessPolicyRequireEveryone', 'AccessPolicyRequireExternalEvaluation', 'AccessPolicyRequireGeo', 'AccessPolicyRequireGithubOrganization', 'AccessPolicyRequireGroup', 'AccessPolicyRequireGsuite', 'AccessPolicyRequireIp', 'AccessPolicyRequireIpList', 'AccessPolicyRequireLinkedAppToken', 'AccessPolicyRequireLoginMethod', 'AccessPolicyRequireOidc', 'AccessPolicyRequireOkta', 'AccessPolicyRequireSaml', 'AccessPolicyRequireServiceToken', 'AccessPolicyRequireServiceTokenTag', 'AccessPolicyRequireUserRiskScore', 'AccessRuleConfiguration', 'AccessRuleScope', 'AccountDnsSettingsZoneDefaults', 'AccountDnsSettingsZoneDefaultsInternalDns', 'AccountDnsSettingsZoneDefaultsNameservers', 'AccountDnsSettingsZoneDefaultsSoa', 'AccountLegacyFlags', 'AccountLegacyFlagsEnterpriseZoneQuota', 'AccountManagedBy', 'AccountMemberPolicy', 'AccountMemberPolicyPermissionGroup', 'AccountMemberPolicyResourceGroup', 'AccountMemberUser', 'AccountSettings', 'AccountSubscriptionRatePlan', 'AccountTokenCondition', 'AccountTokenConditionRequestIp', 'AccountTokenPolicy', 'AccountTokenPolicyPermissionGroup', 'AccountUnit', 'AddressMapMembership', 'AiGatewayDlp', 'AiGatewayDlpPolicy', 'AiGatewayDynamicRoutingDeployment', 'AiGatewayDynamicRoutingElement', 'AiGatewayDynamicRoutingElementOutputs', 'AiGatewayDynamicRoutingElementOutputsFallback', 'AiGatewayDynamicRoutingElementOutputsFalse', 'AiGatewayDynamicRoutingElementOutputsNext', 'AiGatewayDynamicRoutingElementOutputsSuccess', 'AiGatewayDynamicRoutingElementOutputsTrue', 'AiGatewayDynamicRoutingElementProperties', 'AiGatewayDynamicRoutingRoute', 'AiGatewayDynamicRoutingRouteDeployment', 'AiGatewayDynamicRoutingRouteElement', 'AiGatewayDynamicRoutingRouteElementOutputs', 'AiGatewayDynamicRoutingRouteElementOutputsFallback', 'AiGatewayDynamicRoutingRouteElementOutputsFalse', 'AiGatewayDynamicRoutingRouteElementOutputsNext', 'AiGatewayDynamicRoutingRouteElementOutputsSuccess', 'AiGatewayDynamicRoutingRouteElementOutputsTrue', 'AiGatewayDynamicRoutingRouteElementProperties', 'AiGatewayDynamicRoutingRouteVersion', 'AiGatewayDynamicRoutingVersion', 'AiGatewayGuardrails', 'AiGatewayGuardrailsPrompt', 'AiGatewayGuardrailsResponse', 'AiGatewayOtel', 'AiGatewaySpendLimits', 'AiGatewaySpendLimitsRule', 'AiGatewaySpendLimitsRuleAiGatewayProvider', 'AiGatewaySpendLimitsRuleMetadata', 'AiGatewaySpendLimitsRuleModel', 'AiGatewayStripe', 'AiGatewayStripeUsageEvent', 'AiSearchInstanceCustomMetadata', 'AiSearchInstanceIndexMethod', 'AiSearchInstanceIndexingOptions', 'AiSearchInstanceMetadata', 'AiSearchInstanceMetadataCreatedFromEmdashPlugin', 'AiSearchInstancePublicEndpointParams', 'AiSearchInstancePublicEndpointParamsChatCompletionsEndpoint', 'AiSearchInstancePublicEndpointParamsMcp', 'AiSearchInstancePublicEndpointParamsRateLimit', 'AiSearchInstancePublicEndpointParamsSearchEndpoint', 'AiSearchInstanceRetrievalOptions', 'AiSearchInstanceRetrievalOptionsBoostBy', 'AiSearchInstanceSourceParams', 'AiSearchInstanceSourceParamsWebCrawler', 'AiSearchInstanceSourceParamsWebCrawlerDiscoverOptions', 'AiSearchInstanceSourceParamsWebCrawlerParseOptions', 'AiSearchInstanceSourceParamsWebCrawlerParseOptionsContentSelector', 'AiSearchNamespacePublicEndpointParams', 'AiSearchNamespacePublicEndpointParamsChatCompletionsEndpoint', 'AiSearchNamespacePublicEndpointParamsMcp', 'AiSearchNamespacePublicEndpointParamsRateLimit', 'AiSearchNamespacePublicEndpointParamsSearchEndpoint', 'AiSecurityCustomTopicsTopic', 'ApiShieldAuthIdCharacteristic', 'ApiShieldOperationFeatures', 'ApiShieldOperationFeaturesApiRouting', 'ApiShieldOperationFeaturesConfidenceIntervals', 'ApiShieldOperationFeaturesConfidenceIntervalsSuggestedThreshold', 'ApiShieldOperationFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervals', 'ApiShieldOperationFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsP90', 'ApiShieldOperationFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsP95', 'ApiShieldOperationFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsP99', 'ApiShieldOperationFeaturesParameterSchemas', 'ApiShieldOperationFeaturesParameterSchemasParameterSchemas', 'ApiShieldOperationFeaturesSchemaInfo', 'ApiShieldOperationFeaturesSchemaInfoActiveSchema', 'ApiShieldOperationFeaturesThresholds', 'ApiShieldOperationSchemas', 'ApiShieldOperationSchemasLearned', 'ApiShieldOperationSchemasUploaded', 'ApiShieldSchemaSchema', 'ApiShieldSchemaUploadDetails', 'ApiShieldSchemaUploadDetailsWarning', 'ApiTokenCondition', 'ApiTokenConditionRequestIp', 'ApiTokenPolicy', 'ApiTokenPolicyPermissionGroup', 'AuthenticatedOriginPullsConfig', 'BotManagementAiAgents', 'BotManagementStaleZoneConfiguration', 'CertificatePackCertificate', 'CertificatePackCertificateGeoRestrictions', 'CertificatePackDcvDelegationRecord', 'CertificatePackValidationError', 'CertificatePackValidationRecord', 'ClientCertificateCertificateAuthority', 'CloudConnectorRulesRule', 'CloudConnectorRulesRuleParameters', 'ConnectivityDirectoryServiceHost', 'ConnectivityDirectoryServiceHostNetwork', 'ConnectivityDirectoryServiceHostResolverNetwork', 'ConnectivityDirectoryServiceTlsSettings', 'ContentScanningExpressionBody', 'CustomHostnameOwnershipVerification', 'CustomHostnameOwnershipVerificationHttp', 'CustomHostnameSsl', 'CustomHostnameSslCustomCertBundle', 'CustomHostnameSslSettings', 'CustomSslGeoRestrictions', 'CustomSslKeylessServer', 'CustomSslKeylessServerTunnel', 'D1DatabaseReadReplication', 'DeviceManagedNetworksConfig', 'DevicePostureIntegrationConfig', 'DevicePostureRuleInput', 'DevicePostureRuleInputLocations', 'DevicePostureRuleMatch', 'DlpCustomProfileContextAwareness', 'DlpCustomProfileContextAwarenessSkip', 'DlpCustomProfileEntry', 'DlpCustomProfileEntryPattern', 'DlpCustomProfileSensitivityLevel', 'DlpCustomProfileSharedEntry', 'DlpPredefinedProfileEntry', 'DnsFirewallAttackMitigation', 'DnsRecordData', 'DnsRecordSettings', 'EmailRoutingCatchAllAction', 'EmailRoutingCatchAllMatcher', 'EmailRoutingRuleAction', 'EmailRoutingRuleMatcher', 'EmailSecurityDomainAuthorization', 'EmailSecurityDomainEmailsProcessed', 'FieldExtractorRule', 'FieldExtractorRuleField', 'FilterBody', 'FirewallRuleAction', 'FirewallRuleActionResponse', 'FirewallRuleFilter', 'FlagshipFlagRule', 'FlagshipFlagRuleCondition', 'FlagshipFlagRuleConditionClause', 'FlagshipFlagRuleConditionClauseClause', 'FlagshipFlagRuleConditionClauseClauseClause', 'FlagshipFlagRuleConditionClauseClauseClauseClause', 'FlagshipFlagRuleConditionClauseClauseClauseClauseClause', 'FlagshipFlagRuleRollout', 'HealthcheckHttpConfig', 'HealthcheckTcpConfig', 'HyperdriveConfigCaching', 'HyperdriveConfigMtls', 'HyperdriveConfigOrigin', 'ImageVariantOptions', 'KeylessCertificateTunnel', 'ListItem', 'ListItemHostname', 'ListItemRedirect', 'LoadBalancerAdaptiveRouting', 'LoadBalancerLocationStrategy', 'LoadBalancerMonitorGroupMember', 'LoadBalancerPoolLoadShedding', 'LoadBalancerPoolNotificationFilter', 'LoadBalancerPoolNotificationFilterOrigin', 'LoadBalancerPoolNotificationFilterPool', 'LoadBalancerPoolOrigin', 'LoadBalancerPoolOriginHeader', 'LoadBalancerPoolOriginSteering', 'LoadBalancerPoolSet', 'LoadBalancerPoolSetFixedResponse', 'LoadBalancerPoolSetMatch', 'LoadBalancerPoolSetMatchTopology', 'LoadBalancerPoolSetOverrides', 'LoadBalancerRandomSteering', 'LoadBalancerRule', 'LoadBalancerRuleFixedResponse', 'LoadBalancerRuleOverrides', 'LoadBalancerRuleOverridesAdaptiveRouting', 'LoadBalancerRuleOverridesLocationStrategy', 'LoadBalancerRuleOverridesRandomSteering', 'LoadBalancerRuleOverridesSessionAffinityAttributes', 'LoadBalancerSessionAffinityAttributes', 'LogExplorerDatasetField', 'LogpushJobOutputOptions', 'MagicNetworkMonitoringConfigurationWarpDevice', 'MagicTransitCf1SiteBody', 'MagicTransitCf1SiteBodyLocation', 'MagicTransitCf1SiteLocation', 'MagicTransitConnectorDevice', 'MagicTransitSiteAclLan1', 'MagicTransitSiteAclLan2', 'MagicTransitSiteLanNat', 'MagicTransitSiteLanRemoteSubnet', 'MagicTransitSiteLanRoutedSubnet', 'MagicTransitSiteLanRoutedSubnetNat', 'MagicTransitSiteLanStaticAddressing', 'MagicTransitSiteLanStaticAddressingDhcpRelay', 'MagicTransitSiteLanStaticAddressingDhcpServer', 'MagicTransitSiteLanStaticAddressingDhcpServerDhcpOption', 'MagicTransitSiteLocation', 'MagicTransitSiteWanStaticAddressing', 'MagicWanGreTunnelBgp', 'MagicWanGreTunnelBgpStatus', 'MagicWanGreTunnelHealthCheck', 'MagicWanGreTunnelHealthCheckTarget', 'MagicWanIpsecTunnelBgp', 'MagicWanIpsecTunnelBgpStatus', 'MagicWanIpsecTunnelCustomRemoteIdentities', 'MagicWanIpsecTunnelHealthCheck', 'MagicWanIpsecTunnelHealthCheckTarget', 'MagicWanIpsecTunnelPskMetadata', 'MagicWanStaticRouteScope', 'ManagedHeadersManagedRequestHeader', 'ManagedHeadersManagedResponseHeader', 'ManagedTransformsManagedRequestHeader', 'ManagedTransformsManagedResponseHeader', 'MonetizationRulesRule', 'MoqRelayConfig', 'MoqRelayConfigLingeringSubscribe', 'MoqRelayConfigUpstreams', 'MoqRelayConfigUpstreamsUpstream', 'NelSettingValue', 'NotificationPolicyFilters', 'NotificationPolicyMechanisms', 'NotificationPolicyMechanismsEmail', 'NotificationPolicyMechanismsPagerduty', 'NotificationPolicyMechanismsWebhook', 'OauthClientClientUriVerification', 'ObservatoryScheduledTestSchedule', 'ObservatoryScheduledTestTest', 'ObservatoryScheduledTestTestDesktopReport', 'ObservatoryScheduledTestTestDesktopReportError', 'ObservatoryScheduledTestTestMobileReport', 'ObservatoryScheduledTestTestMobileReportError', 'ObservatoryScheduledTestTestRegion', 'OrganizationMeta', 'OrganizationMetaTenantFlags', 'OrganizationParent', 'OrganizationProfile', 'PageRuleActions', 'PageRuleActionsCacheKeyFields', 'PageRuleActionsCacheKeyFieldsCookie', 'PageRuleActionsCacheKeyFieldsHeader', 'PageRuleActionsCacheKeyFieldsHost', 'PageRuleActionsCacheKeyFieldsQueryString', 'PageRuleActionsCacheKeyFieldsUser', 'PageRuleActionsForwardingUrl', 'PagesDomainValidationData', 'PagesDomainVerificationData', 'PagesProjectBuildConfig', 'PagesProjectBuildImageAutoUpgrade', 'PagesProjectCanonicalDeployment', 'PagesProjectCanonicalDeploymentBuildConfig', 'PagesProjectCanonicalDeploymentDeploymentTrigger', 'PagesProjectCanonicalDeploymentDeploymentTriggerMetadata', 'PagesProjectCanonicalDeploymentEnvVars', 'PagesProjectCanonicalDeploymentLatestStage', 'PagesProjectCanonicalDeploymentSource', 'PagesProjectCanonicalDeploymentSourceConfig', 'PagesProjectCanonicalDeploymentStage', 'PagesProjectDeploymentConfigs', 'PagesProjectDeploymentConfigsPreview', 'PagesProjectDeploymentConfigsPreviewAiBindings', 'PagesProjectDeploymentConfigsPreviewAnalyticsEngineDatasets', 'PagesProjectDeploymentConfigsPreviewBrowsers', 'PagesProjectDeploymentConfigsPreviewD1Databases', 'PagesProjectDeploymentConfigsPreviewDurableObjectNamespaces', 'PagesProjectDeploymentConfigsPreviewEnvVars', 'PagesProjectDeploymentConfigsPreviewHyperdriveBindings', 'PagesProjectDeploymentConfigsPreviewKvNamespaces', 'PagesProjectDeploymentConfigsPreviewLimits', 'PagesProjectDeploymentConfigsPreviewMtlsCertificates', 'PagesProjectDeploymentConfigsPreviewPlacement', 'PagesProjectDeploymentConfigsPreviewQueueProducers', 'PagesProjectDeploymentConfigsPreviewR2Buckets', 'PagesProjectDeploymentConfigsPreviewServices', 'PagesProjectDeploymentConfigsPreviewVectorizeBindings', 'PagesProjectDeploymentConfigsProduction', 'PagesProjectDeploymentConfigsProductionAiBindings', 'PagesProjectDeploymentConfigsProductionAnalyticsEngineDatasets', 'PagesProjectDeploymentConfigsProductionBrowsers', 'PagesProjectDeploymentConfigsProductionD1Databases', 'PagesProjectDeploymentConfigsProductionDurableObjectNamespaces', 'PagesProjectDeploymentConfigsProductionEnvVars', 'PagesProjectDeploymentConfigsProductionHyperdriveBindings', 'PagesProjectDeploymentConfigsProductionKvNamespaces', 'PagesProjectDeploymentConfigsProductionLimits', 'PagesProjectDeploymentConfigsProductionMtlsCertificates', 'PagesProjectDeploymentConfigsProductionPlacement', 'PagesProjectDeploymentConfigsProductionQueueProducers', 'PagesProjectDeploymentConfigsProductionR2Buckets', 'PagesProjectDeploymentConfigsProductionServices', 'PagesProjectDeploymentConfigsProductionVectorizeBindings', 'PagesProjectLatestDeployment', 'PagesProjectLatestDeploymentBuildConfig', 'PagesProjectLatestDeploymentDeploymentTrigger', 'PagesProjectLatestDeploymentDeploymentTriggerMetadata', 'PagesProjectLatestDeploymentEnvVars', 'PagesProjectLatestDeploymentLatestStage', 'PagesProjectLatestDeploymentSource', 'PagesProjectLatestDeploymentSourceConfig', 'PagesProjectLatestDeploymentStage', 'PagesProjectSource', 'PagesProjectSourceConfig', 'PipelineSinkConfig', 'PipelineSinkConfigCredentials', 'PipelineSinkConfigFileNaming', 'PipelineSinkConfigPartitioning', 'PipelineSinkConfigRollingPolicy', 'PipelineSinkFormat', 'PipelineSinkSchema', 'PipelineSinkSchemaField', 'PipelineStreamFormat', 'PipelineStreamHttp', 'PipelineStreamHttpCors', 'PipelineStreamSchema', 'PipelineStreamSchemaField', 'PipelineStreamWorkerBinding', 'PipelineTable', 'PrecursorRule', 'QueueConsumer', 'QueueConsumerSettings', 'QueueConsumerSettingsEmail', 'QueueConsumerSettingsPagerduty', 'QueueConsumerSettingsWebhook', 'QueueProducer', 'QueueSettings', 'R2BucketCorsRule', 'R2BucketCorsRuleAllowed', 'R2BucketEventNotificationRule', 'R2BucketLifecycleRule', 'R2BucketLifecycleRuleAbortMultipartUploadsTransition', 'R2BucketLifecycleRuleAbortMultipartUploadsTransitionCondition', 'R2BucketLifecycleRuleConditions', 'R2BucketLifecycleRuleDeleteObjectsTransition', 'R2BucketLifecycleRuleDeleteObjectsTransitionCondition', 'R2BucketLifecycleRuleStorageClassTransition', 'R2BucketLifecycleRuleStorageClassTransitionCondition', 'R2BucketLockRule', 'R2BucketLockRuleCondition', 'R2BucketSippyDestination', 'R2BucketSippySource', 'R2CustomDomainStatus', 'R2DataCatalogCredential', 'R2DataCatalogMaintenanceConfig', 'R2DataCatalogMaintenanceConfigCompaction', 'R2DataCatalogMaintenanceConfigSnapshotExpiration', 'RateLimitAction', 'RateLimitActionResponse', 'RateLimitMatch', 'RateLimitMatchHeader', 'RateLimitMatchRequest', 'RateLimitMatchResponse', 'RecordData', 'RecordSettings', 'RiskBehaviorBehaviors', 'RulesetRule', 'RulesetRuleActionParameters', 'RulesetRuleActionParametersAlgorithm', 'RulesetRuleActionParametersAutominify', 'RulesetRuleActionParametersBrowserTtl', 'RulesetRuleActionParametersCacheKey', 'RulesetRuleActionParametersCacheKeyCustomKey', 'RulesetRuleActionParametersCacheKeyCustomKeyCookie', 'RulesetRuleActionParametersCacheKeyCustomKeyHeader', 'RulesetRuleActionParametersCacheKeyCustomKeyHost', 'RulesetRuleActionParametersCacheKeyCustomKeyQueryString', 'RulesetRuleActionParametersCacheKeyCustomKeyQueryStringExclude', 'RulesetRuleActionParametersCacheKeyCustomKeyQueryStringInclude', 'RulesetRuleActionParametersCacheKeyCustomKeyUser', 'RulesetRuleActionParametersCacheReserve', 'RulesetRuleActionParametersCookieField', 'RulesetRuleActionParametersEdgeTtl', 'RulesetRuleActionParametersEdgeTtlStatusCodeTtl', 'RulesetRuleActionParametersEdgeTtlStatusCodeTtlStatusCodeRange', 'RulesetRuleActionParametersFromList', 'RulesetRuleActionParametersFromValue', 'RulesetRuleActionParametersFromValueTargetUrl', 'RulesetRuleActionParametersHeaders', 'RulesetRuleActionParametersImmutable', 'RulesetRuleActionParametersMatchedData', 'RulesetRuleActionParametersMaxAge', 'RulesetRuleActionParametersMustRevalidate', 'RulesetRuleActionParametersMustUnderstand', 'RulesetRuleActionParametersNoCache', 'RulesetRuleActionParametersNoStore', 'RulesetRuleActionParametersNoTransform', 'RulesetRuleActionParametersOrigin', 'RulesetRuleActionParametersOriginRangeRequests', 'RulesetRuleActionParametersOverrides', 'RulesetRuleActionParametersOverridesCategory', 'RulesetRuleActionParametersOverridesRule', 'RulesetRuleActionParametersPrivate', 'RulesetRuleActionParametersProxyRevalidate', 'RulesetRuleActionParametersPublic', 'RulesetRuleActionParametersRawResponseField', 'RulesetRuleActionParametersRequestField', 'RulesetRuleActionParametersResponse', 'RulesetRuleActionParametersResponseField', 'RulesetRuleActionParametersSMaxage', 'RulesetRuleActionParametersServeStale', 'RulesetRuleActionParametersSni', 'RulesetRuleActionParametersStaleIfError', 'RulesetRuleActionParametersStaleWhileRevalidate', 'RulesetRuleActionParametersTransformedRequestField', 'RulesetRuleActionParametersUri', 'RulesetRuleActionParametersUriPath', 'RulesetRuleActionParametersUriQuery', 'RulesetRuleActionParametersVary', 'RulesetRuleActionParametersVaryDefault', 'RulesetRuleActionParametersVaryHeaders', 'RulesetRuleExposedCredentialCheck', 'RulesetRuleLogging', 'RulesetRuleRatelimit', 'ShareExcludedRecipient', 'ShareRecipient', 'ShareRecipientResource', 'ShareResource', 'SnippetFile', 'SnippetMetadata', 'SnippetRulesRule', 'SnippetsMetadata', 'SpectrumApplicationDns', 'SpectrumApplicationEdgeIps', 'SpectrumApplicationOriginDns', 'SsoConnectorVerification', 'StaticRouteScope', 'StreamAudioTrackAudio', 'StreamDownloadAudio', 'StreamDownloadDefault', 'StreamInput', 'StreamLiveInputPlayback', 'StreamLiveInputRecording', 'StreamLiveInputRtmps', 'StreamLiveInputRtmpsPlayback', 'StreamLiveInputSrt', 'StreamLiveInputSrtPlayback', 'StreamLiveInputWebRtc', 'StreamLiveInputWebRtcPlayback', 'StreamPlayback', 'StreamPublicDetails', 'StreamStatus', 'StreamWatermark', 'TeamsAccountSettings', 'TeamsAccountSettingsActivityLog', 'TeamsAccountSettingsAntivirus', 'TeamsAccountSettingsAntivirusNotificationSettings', 'TeamsAccountSettingsBlockPage', 'TeamsAccountSettingsBodyScanning', 'TeamsAccountSettingsBrowserIsolation', 'TeamsAccountSettingsCertificate', 'TeamsAccountSettingsCustomCertificate', 'TeamsAccountSettingsExtendedEmailMatching', 'TeamsAccountSettingsFips', 'TeamsAccountSettingsHostSelector', 'TeamsAccountSettingsInspection', 'TeamsAccountSettingsProtocolDetection', 'TeamsAccountSettingsSandbox', 'TeamsAccountSettingsTlsDecrypt', 'TeamsListItem', 'TeamsLocationEndpoints', 'TeamsLocationEndpointsDoh', 'TeamsLocationEndpointsDohNetwork', 'TeamsLocationEndpointsDot', 'TeamsLocationEndpointsDotNetwork', 'TeamsLocationEndpointsIpv4', 'TeamsLocationEndpointsIpv6', 'TeamsLocationEndpointsIpv6Network', 'TeamsLocationMaxTtl', 'TeamsLocationNetwork', 'TeamsRuleExpiration', 'TeamsRuleRuleSettings', 'TeamsRuleRuleSettingsBisoAdminControls', 'TeamsRuleRuleSettingsBlockPage', 'TeamsRuleRuleSettingsCheckSession', 'TeamsRuleRuleSettingsDnsResolvers', 'TeamsRuleRuleSettingsDnsResolversIpv4', 'TeamsRuleRuleSettingsDnsResolversIpv6', 'TeamsRuleRuleSettingsEgress', 'TeamsRuleRuleSettingsForensicCopy', 'TeamsRuleRuleSettingsForward', 'TeamsRuleRuleSettingsL4override', 'TeamsRuleRuleSettingsNotificationSettings', 'TeamsRuleRuleSettingsPayloadLog', 'TeamsRuleRuleSettingsQuarantine', 'TeamsRuleRuleSettingsRedirect', 'TeamsRuleRuleSettingsResolveDnsInternally', 'TeamsRuleRuleSettingsUntrustedCert', 'TeamsRuleSchedule', 'TokenValidationConfigCredentials', 'TokenValidationConfigCredentialsKey', 'TokenValidationRulesPosition', 'TokenValidationRulesSelector', 'TokenValidationRulesSelectorExclude', 'TokenValidationRulesSelectorInclude', 'TunnelConfigConfig', 'TunnelConfigConfigIngress', 'TunnelConfigConfigIngressOriginRequest', 'TunnelConfigConfigIngressOriginRequestAccess', 'TunnelConfigConfigOriginRequest', 'TunnelConfigConfigOriginRequestAccess', 'TunnelConnection', 'UserAgentBlockingRuleConfiguration', 'UserGroupMembersMember', 'UserGroupPolicy', 'UserGroupPolicyPermissionGroup', 'UserGroupPolicyResourceGroup', 'UserOrganization', 'VulnerabilityScannerTargetEnvironmentTarget', 'WaitingRoomAdditionalRoute', 'WaitingRoomCookieAttributes', 'WaitingRoomRulesRule', 'WebAnalyticsSiteRule', 'WebAnalyticsSiteRuleset', 'WorkerCronTriggerSchedule', 'WorkerObservability', 'WorkerObservabilityIssues', 'WorkerObservabilityLogs', 'WorkerObservabilityTraces', 'WorkerPreviewsBaseConfig', 'WorkerPreviewsBaseConfigCacheOptions', 'WorkerPreviewsBaseConfigEnv', 'WorkerPreviewsBaseConfigLimits', 'WorkerPreviewsBaseConfigObservability', 'WorkerPreviewsBaseConfigObservabilityIssues', 'WorkerPreviewsBaseConfigObservabilityLogs', 'WorkerPreviewsBaseConfigObservabilityTraces', 'WorkerPreviewsBaseConfigPlacement', 'WorkerPreviewsBaseConfigPlacementTarget', 'WorkerPreviewsBaseConfigTailConsumer', 'WorkerReferences', 'WorkerReferencesDispatchNamespaceOutbound', 'WorkerReferencesDomain', 'WorkerReferencesDurableObject', 'WorkerReferencesQueue', 'WorkerReferencesWorker', 'WorkerScriptAnnotations', 'WorkerScriptAssets', 'WorkerScriptAssetsConfig', 'WorkerScriptBinding', 'WorkerScriptBindingOutbound', 'WorkerScriptBindingOutboundWorker', 'WorkerScriptBindingRetry', 'WorkerScriptBindingSimple', 'WorkerScriptCacheOptions', 'WorkerScriptCodeUpdateStrategy', 'WorkerScriptExports', 'WorkerScriptExportsCache', 'WorkerScriptFiles', 'WorkerScriptLimits', 'WorkerScriptMigrations', 'WorkerScriptMigrationsRenamedClass', 'WorkerScriptMigrationsStep', 'WorkerScriptMigrationsStepRenamedClass', 'WorkerScriptMigrationsStepTransferredClass', 'WorkerScriptMigrationsTransferredClass', 'WorkerScriptNamedHandler', 'WorkerScriptObservability', 'WorkerScriptObservabilityIssues', 'WorkerScriptObservabilityLogs', 'WorkerScriptObservabilityTraces', 'WorkerScriptPackageDependency', 'WorkerScriptPlacement', 'WorkerScriptPlacementTarget', 'WorkerScriptTailConsumer', 'WorkerSubdomain', 'WorkerTailConsumer', 'WorkerVersionAnnotations', 'WorkerVersionAssets', 'WorkerVersionAssetsConfig', 'WorkerVersionBinding', 'WorkerVersionBindingOutbound', 'WorkerVersionBindingOutboundParam', 'WorkerVersionBindingOutboundWorker', 'WorkerVersionBindingSimple', 'WorkerVersionCacheOptions', 'WorkerVersionContainer', 'WorkerVersionExports', 'WorkerVersionExportsCache', 'WorkerVersionExportsReconciliation', 'WorkerVersionExportsReconciliationInfo', 'WorkerVersionExportsReconciliationRenamed', 'WorkerVersionExportsReconciliationTransferPending', 'WorkerVersionExportsReconciliationTransferred', 'WorkerVersionExportsReconciliationWarning', 'WorkerVersionLimits', 'WorkerVersionMigrations', 'WorkerVersionMigrationsRenamedClass', 'WorkerVersionMigrationsStep', 'WorkerVersionMigrationsStepRenamedClass', 'WorkerVersionMigrationsStepTransferredClass', 'WorkerVersionMigrationsTransferredClass', 'WorkerVersionModule', 'WorkerVersionPackageDependency', 'WorkerVersionPlacement', 'WorkerVersionPlacementTarget', 'WorkersCronTriggerSchedule', 'WorkersDeploymentAnnotations', 'WorkersDeploymentCodeUpdateStrategy', 'WorkersDeploymentVersion', 'WorkersScriptAnnotations', 'WorkersScriptAssets', 'WorkersScriptAssetsConfig', 'WorkersScriptBinding', 'WorkersScriptBindingOutbound', 'WorkersScriptBindingOutboundWorker', 'WorkersScriptBindingRetry', 'WorkersScriptBindingSimple', 'WorkersScriptCacheOptions', 'WorkersScriptCodeUpdateStrategy', 'WorkersScriptExports', 'WorkersScriptExportsCache', 'WorkersScriptFiles', 'WorkersScriptLimits', 'WorkersScriptMigrations', 'WorkersScriptMigrationsRenamedClass', 'WorkersScriptMigrationsStep', 'WorkersScriptMigrationsStepRenamedClass', 'WorkersScriptMigrationsStepTransferredClass', 'WorkersScriptMigrationsTransferredClass', 'WorkersScriptNamedHandler', 'WorkersScriptObservability', 'WorkersScriptObservabilityIssues', 'WorkersScriptObservabilityLogs', 'WorkersScriptObservabilityTraces', 'WorkersScriptPackageDependency', 'WorkersScriptPlacement', 'WorkersScriptPlacementTarget', 'WorkersScriptTailConsumer', 'WorkflowConcurrency', 'WorkflowDefaultRetention', 'WorkflowLimits', 'WorkflowSchedule', 'ZeroTrustAccessAiControlsMcpPortalServer', 'ZeroTrustAccessAiControlsMcpPortalServerUpdatedPrompt', 'ZeroTrustAccessAiControlsMcpPortalServerUpdatedTool', 'ZeroTrustAccessAiControlsMcpServerAuthConfigSummary', 'ZeroTrustAccessAiControlsMcpServerAuthConfigSummaryConfig', 'ZeroTrustAccessAiControlsMcpServerAuthConfigSummaryRegistrationInfo', 'ZeroTrustAccessAiControlsMcpServerErrorDetails', 'ZeroTrustAccessAiControlsMcpServerUpdatedPrompt', 'ZeroTrustAccessAiControlsMcpServerUpdatedTool', 'ZeroTrustAccessApplicationCorsHeaders', 'ZeroTrustAccessApplicationDestination', 'ZeroTrustAccessApplicationFooterLink', 'ZeroTrustAccessApplicationLandingPageDesign', 'ZeroTrustAccessApplicationMfaConfig', 'ZeroTrustAccessApplicationOauthConfiguration', 'ZeroTrustAccessApplicationOauthConfigurationDynamicClientRegistration', 'ZeroTrustAccessApplicationOauthConfigurationGrant', 'ZeroTrustAccessApplicationPolicy', 'ZeroTrustAccessApplicationPolicyConnectionRules', 'ZeroTrustAccessApplicationPolicyConnectionRulesRdp', 'ZeroTrustAccessApplicationPolicyConnectionRulesSsh', 'ZeroTrustAccessApplicationPolicyExclude', 'ZeroTrustAccessApplicationPolicyExcludeAnyValidServiceToken', 'ZeroTrustAccessApplicationPolicyExcludeAuthContext', 'ZeroTrustAccessApplicationPolicyExcludeAuthMethod', 'ZeroTrustAccessApplicationPolicyExcludeAzureAd', 'ZeroTrustAccessApplicationPolicyExcludeCertificate', 'ZeroTrustAccessApplicationPolicyExcludeCommonName', 'ZeroTrustAccessApplicationPolicyExcludeDevicePosture', 'ZeroTrustAccessApplicationPolicyExcludeEmail', 'ZeroTrustAccessApplicationPolicyExcludeEmailDomain', 'ZeroTrustAccessApplicationPolicyExcludeEmailList', 'ZeroTrustAccessApplicationPolicyExcludeEveryone', 'ZeroTrustAccessApplicationPolicyExcludeExternalEvaluation', 'ZeroTrustAccessApplicationPolicyExcludeGeo', 'ZeroTrustAccessApplicationPolicyExcludeGithubOrganization', 'ZeroTrustAccessApplicationPolicyExcludeGroup', 'ZeroTrustAccessApplicationPolicyExcludeGsuite', 'ZeroTrustAccessApplicationPolicyExcludeIp', 'ZeroTrustAccessApplicationPolicyExcludeIpList', 'ZeroTrustAccessApplicationPolicyExcludeLinkedAppToken', 'ZeroTrustAccessApplicationPolicyExcludeLoginMethod', 'ZeroTrustAccessApplicationPolicyExcludeOidc', 'ZeroTrustAccessApplicationPolicyExcludeOkta', 'ZeroTrustAccessApplicationPolicyExcludeSaml', 'ZeroTrustAccessApplicationPolicyExcludeServiceToken', 'ZeroTrustAccessApplicationPolicyInclude', 'ZeroTrustAccessApplicationPolicyIncludeAnyValidServiceToken', 'ZeroTrustAccessApplicationPolicyIncludeAuthContext', 'ZeroTrustAccessApplicationPolicyIncludeAuthMethod', 'ZeroTrustAccessApplicationPolicyIncludeAzureAd', 'ZeroTrustAccessApplicationPolicyIncludeCertificate', 'ZeroTrustAccessApplicationPolicyIncludeCommonName', 'ZeroTrustAccessApplicationPolicyIncludeDevicePosture', 'ZeroTrustAccessApplicationPolicyIncludeEmail', 'ZeroTrustAccessApplicationPolicyIncludeEmailDomain', 'ZeroTrustAccessApplicationPolicyIncludeEmailList', 'ZeroTrustAccessApplicationPolicyIncludeEveryone', 'ZeroTrustAccessApplicationPolicyIncludeExternalEvaluation', 'ZeroTrustAccessApplicationPolicyIncludeGeo', 'ZeroTrustAccessApplicationPolicyIncludeGithubOrganization', 'ZeroTrustAccessApplicationPolicyIncludeGroup', 'ZeroTrustAccessApplicationPolicyIncludeGsuite', 'ZeroTrustAccessApplicationPolicyIncludeIp', 'ZeroTrustAccessApplicationPolicyIncludeIpList', 'ZeroTrustAccessApplicationPolicyIncludeLinkedAppToken', 'ZeroTrustAccessApplicationPolicyIncludeLoginMethod', 'ZeroTrustAccessApplicationPolicyIncludeOidc', 'ZeroTrustAccessApplicationPolicyIncludeOkta', 'ZeroTrustAccessApplicationPolicyIncludeSaml', 'ZeroTrustAccessApplicationPolicyIncludeServiceToken', 'ZeroTrustAccessApplicationPolicyMfaConfig', 'ZeroTrustAccessApplicationPolicyRequire', 'ZeroTrustAccessApplicationPolicyRequireAnyValidServiceToken', 'ZeroTrustAccessApplicationPolicyRequireAuthContext', 'ZeroTrustAccessApplicationPolicyRequireAuthMethod', 'ZeroTrustAccessApplicationPolicyRequireAzureAd', 'ZeroTrustAccessApplicationPolicyRequireCertificate', 'ZeroTrustAccessApplicationPolicyRequireCommonName', 'ZeroTrustAccessApplicationPolicyRequireDevicePosture', 'ZeroTrustAccessApplicationPolicyRequireEmail', 'ZeroTrustAccessApplicationPolicyRequireEmailDomain', 'ZeroTrustAccessApplicationPolicyRequireEmailList', 'ZeroTrustAccessApplicationPolicyRequireEveryone', 'ZeroTrustAccessApplicationPolicyRequireExternalEvaluation', 'ZeroTrustAccessApplicationPolicyRequireGeo', 'ZeroTrustAccessApplicationPolicyRequireGithubOrganization', 'ZeroTrustAccessApplicationPolicyRequireGroup', 'ZeroTrustAccessApplicationPolicyRequireGsuite', 'ZeroTrustAccessApplicationPolicyRequireIp', 'ZeroTrustAccessApplicationPolicyRequireIpList', 'ZeroTrustAccessApplicationPolicyRequireLinkedAppToken', 'ZeroTrustAccessApplicationPolicyRequireLoginMethod', 'ZeroTrustAccessApplicationPolicyRequireOidc', 'ZeroTrustAccessApplicationPolicyRequireOkta', 'ZeroTrustAccessApplicationPolicyRequireSaml', 'ZeroTrustAccessApplicationPolicyRequireServiceToken', 'ZeroTrustAccessApplicationSaasApp', 'ZeroTrustAccessApplicationSaasAppCustomAttribute', 'ZeroTrustAccessApplicationSaasAppCustomAttributeSource', 'ZeroTrustAccessApplicationSaasAppCustomAttributeSourceNameByIdp', 'ZeroTrustAccessApplicationSaasAppCustomClaim', 'ZeroTrustAccessApplicationSaasAppCustomClaimSource', 'ZeroTrustAccessApplicationSaasAppHybridAndImplicitOptions', 'ZeroTrustAccessApplicationSaasAppRefreshTokenOptions', 'ZeroTrustAccessApplicationScimConfig', 'ZeroTrustAccessApplicationScimConfigAuthentication', 'ZeroTrustAccessApplicationScimConfigMapping', 'ZeroTrustAccessApplicationScimConfigMappingOperations', 'ZeroTrustAccessApplicationTargetCriteria', 'ZeroTrustAccessApplicationTargetCriteriaExclude', 'ZeroTrustAccessApplicationTargetCriteriaExcludeTargetAttributes', 'ZeroTrustAccessApplicationTargetCriteriaInclude', 'ZeroTrustAccessApplicationTargetCriteriaIncludeTargetAttributes', 'ZeroTrustAccessApplicationTargetCriteriaRequire', 'ZeroTrustAccessApplicationTargetCriteriaRequireTargetAttributes', 'ZeroTrustAccessCustomPageWarning', 'ZeroTrustAccessGroupExclude', 'ZeroTrustAccessGroupExcludeAnyValidServiceToken', 'ZeroTrustAccessGroupExcludeAuthContext', 'ZeroTrustAccessGroupExcludeAuthMethod', 'ZeroTrustAccessGroupExcludeAzureAd', 'ZeroTrustAccessGroupExcludeCertificate', 'ZeroTrustAccessGroupExcludeCloudflareAccountMember', 'ZeroTrustAccessGroupExcludeCommonName', 'ZeroTrustAccessGroupExcludeDevicePosture', 'ZeroTrustAccessGroupExcludeEmail', 'ZeroTrustAccessGroupExcludeEmailDomain', 'ZeroTrustAccessGroupExcludeEmailList', 'ZeroTrustAccessGroupExcludeEveryone', 'ZeroTrustAccessGroupExcludeExternalEvaluation', 'ZeroTrustAccessGroupExcludeGeo', 'ZeroTrustAccessGroupExcludeGithubOrganization', 'ZeroTrustAccessGroupExcludeGroup', 'ZeroTrustAccessGroupExcludeGsuite', 'ZeroTrustAccessGroupExcludeIp', 'ZeroTrustAccessGroupExcludeIpList', 'ZeroTrustAccessGroupExcludeLinkedAppToken', 'ZeroTrustAccessGroupExcludeLoginMethod', 'ZeroTrustAccessGroupExcludeOidc', 'ZeroTrustAccessGroupExcludeOkta', 'ZeroTrustAccessGroupExcludeSaml', 'ZeroTrustAccessGroupExcludeServiceToken', 'ZeroTrustAccessGroupExcludeServiceTokenTag', 'ZeroTrustAccessGroupExcludeUserRiskScore', 'ZeroTrustAccessGroupInclude', 'ZeroTrustAccessGroupIncludeAnyValidServiceToken', 'ZeroTrustAccessGroupIncludeAuthContext', 'ZeroTrustAccessGroupIncludeAuthMethod', 'ZeroTrustAccessGroupIncludeAzureAd', 'ZeroTrustAccessGroupIncludeCertificate', 'ZeroTrustAccessGroupIncludeCloudflareAccountMember', 'ZeroTrustAccessGroupIncludeCommonName', 'ZeroTrustAccessGroupIncludeDevicePosture', 'ZeroTrustAccessGroupIncludeEmail', 'ZeroTrustAccessGroupIncludeEmailDomain', 'ZeroTrustAccessGroupIncludeEmailList', 'ZeroTrustAccessGroupIncludeEveryone', 'ZeroTrustAccessGroupIncludeExternalEvaluation', 'ZeroTrustAccessGroupIncludeGeo', 'ZeroTrustAccessGroupIncludeGithubOrganization', 'ZeroTrustAccessGroupIncludeGroup', 'ZeroTrustAccessGroupIncludeGsuite', 'ZeroTrustAccessGroupIncludeIp', 'ZeroTrustAccessGroupIncludeIpList', 'ZeroTrustAccessGroupIncludeLinkedAppToken', 'ZeroTrustAccessGroupIncludeLoginMethod', 'ZeroTrustAccessGroupIncludeOidc', 'ZeroTrustAccessGroupIncludeOkta', 'ZeroTrustAccessGroupIncludeSaml', 'ZeroTrustAccessGroupIncludeServiceToken', 'ZeroTrustAccessGroupIncludeServiceTokenTag', 'ZeroTrustAccessGroupIncludeUserRiskScore', 'ZeroTrustAccessGroupRequire', 'ZeroTrustAccessGroupRequireAnyValidServiceToken', 'ZeroTrustAccessGroupRequireAuthContext', 'ZeroTrustAccessGroupRequireAuthMethod', 'ZeroTrustAccessGroupRequireAzureAd', 'ZeroTrustAccessGroupRequireCertificate', 'ZeroTrustAccessGroupRequireCloudflareAccountMember', 'ZeroTrustAccessGroupRequireCommonName', 'ZeroTrustAccessGroupRequireDevicePosture', 'ZeroTrustAccessGroupRequireEmail', 'ZeroTrustAccessGroupRequireEmailDomain', 'ZeroTrustAccessGroupRequireEmailList', 'ZeroTrustAccessGroupRequireEveryone', 'ZeroTrustAccessGroupRequireExternalEvaluation', 'ZeroTrustAccessGroupRequireGeo', 'ZeroTrustAccessGroupRequireGithubOrganization', 'ZeroTrustAccessGroupRequireGroup', 'ZeroTrustAccessGroupRequireGsuite', 'ZeroTrustAccessGroupRequireIp', 'ZeroTrustAccessGroupRequireIpList', 'ZeroTrustAccessGroupRequireLinkedAppToken', 'ZeroTrustAccessGroupRequireLoginMethod', 'ZeroTrustAccessGroupRequireOidc', 'ZeroTrustAccessGroupRequireOkta', 'ZeroTrustAccessGroupRequireSaml', 'ZeroTrustAccessGroupRequireServiceToken', 'ZeroTrustAccessGroupRequireServiceTokenTag', 'ZeroTrustAccessGroupRequireUserRiskScore', 'ZeroTrustAccessIdentityProviderConfig', 'ZeroTrustAccessIdentityProviderConfigHeaderAttribute', 'ZeroTrustAccessIdentityProviderSamlCertificateSet', 'ZeroTrustAccessIdentityProviderSamlCertificateSetCurrentCertificate', 'ZeroTrustAccessIdentityProviderScimConfig', 'ZeroTrustAccessInfrastructureTargetIp', 'ZeroTrustAccessInfrastructureTargetIpIpv4', 'ZeroTrustAccessInfrastructureTargetIpIpv6', 'ZeroTrustAccessMtlsHostnameSettingsSetting', 'ZeroTrustAccessPolicyApprovalGroup', 'ZeroTrustAccessPolicyConnectionRules', 'ZeroTrustAccessPolicyConnectionRulesRdp', 'ZeroTrustAccessPolicyExclude', 'ZeroTrustAccessPolicyExcludeAnyValidServiceToken', 'ZeroTrustAccessPolicyExcludeAuthContext', 'ZeroTrustAccessPolicyExcludeAuthMethod', 'ZeroTrustAccessPolicyExcludeAzureAd', 'ZeroTrustAccessPolicyExcludeCertificate', 'ZeroTrustAccessPolicyExcludeCloudflareAccountMember', 'ZeroTrustAccessPolicyExcludeCommonName', 'ZeroTrustAccessPolicyExcludeDevicePosture', 'ZeroTrustAccessPolicyExcludeEmail', 'ZeroTrustAccessPolicyExcludeEmailDomain', 'ZeroTrustAccessPolicyExcludeEmailList', 'ZeroTrustAccessPolicyExcludeEveryone', 'ZeroTrustAccessPolicyExcludeExternalEvaluation', 'ZeroTrustAccessPolicyExcludeGeo', 'ZeroTrustAccessPolicyExcludeGithubOrganization', 'ZeroTrustAccessPolicyExcludeGroup', 'ZeroTrustAccessPolicyExcludeGsuite', 'ZeroTrustAccessPolicyExcludeIp', 'ZeroTrustAccessPolicyExcludeIpList', 'ZeroTrustAccessPolicyExcludeLinkedAppToken', 'ZeroTrustAccessPolicyExcludeLoginMethod', 'ZeroTrustAccessPolicyExcludeOidc', 'ZeroTrustAccessPolicyExcludeOkta', 'ZeroTrustAccessPolicyExcludeSaml', 'ZeroTrustAccessPolicyExcludeServiceToken', 'ZeroTrustAccessPolicyExcludeServiceTokenTag', 'ZeroTrustAccessPolicyExcludeUserRiskScore', 'ZeroTrustAccessPolicyInclude', 'ZeroTrustAccessPolicyIncludeAnyValidServiceToken', 'ZeroTrustAccessPolicyIncludeAuthContext', 'ZeroTrustAccessPolicyIncludeAuthMethod', 'ZeroTrustAccessPolicyIncludeAzureAd', 'ZeroTrustAccessPolicyIncludeCertificate', 'ZeroTrustAccessPolicyIncludeCloudflareAccountMember', 'ZeroTrustAccessPolicyIncludeCommonName', 'ZeroTrustAccessPolicyIncludeDevicePosture', 'ZeroTrustAccessPolicyIncludeEmail', 'ZeroTrustAccessPolicyIncludeEmailDomain', 'ZeroTrustAccessPolicyIncludeEmailList', 'ZeroTrustAccessPolicyIncludeEveryone', 'ZeroTrustAccessPolicyIncludeExternalEvaluation', 'ZeroTrustAccessPolicyIncludeGeo', 'ZeroTrustAccessPolicyIncludeGithubOrganization', 'ZeroTrustAccessPolicyIncludeGroup', 'ZeroTrustAccessPolicyIncludeGsuite', 'ZeroTrustAccessPolicyIncludeIp', 'ZeroTrustAccessPolicyIncludeIpList', 'ZeroTrustAccessPolicyIncludeLinkedAppToken', 'ZeroTrustAccessPolicyIncludeLoginMethod', 'ZeroTrustAccessPolicyIncludeOidc', 'ZeroTrustAccessPolicyIncludeOkta', 'ZeroTrustAccessPolicyIncludeSaml', 'ZeroTrustAccessPolicyIncludeServiceToken', 'ZeroTrustAccessPolicyIncludeServiceTokenTag', 'ZeroTrustAccessPolicyIncludeUserRiskScore', 'ZeroTrustAccessPolicyMfaConfig', 'ZeroTrustAccessPolicyRequire', 'ZeroTrustAccessPolicyRequireAnyValidServiceToken', 'ZeroTrustAccessPolicyRequireAuthContext', 'ZeroTrustAccessPolicyRequireAuthMethod', 'ZeroTrustAccessPolicyRequireAzureAd', 'ZeroTrustAccessPolicyRequireCertificate', 'ZeroTrustAccessPolicyRequireCloudflareAccountMember', 'ZeroTrustAccessPolicyRequireCommonName', 'ZeroTrustAccessPolicyRequireDevicePosture', 'ZeroTrustAccessPolicyRequireEmail', 'ZeroTrustAccessPolicyRequireEmailDomain', 'ZeroTrustAccessPolicyRequireEmailList', 'ZeroTrustAccessPolicyRequireEveryone', 'ZeroTrustAccessPolicyRequireExternalEvaluation', 'ZeroTrustAccessPolicyRequireGeo', 'ZeroTrustAccessPolicyRequireGithubOrganization', 'ZeroTrustAccessPolicyRequireGroup', 'ZeroTrustAccessPolicyRequireGsuite', 'ZeroTrustAccessPolicyRequireIp', 'ZeroTrustAccessPolicyRequireIpList', 'ZeroTrustAccessPolicyRequireLinkedAppToken', 'ZeroTrustAccessPolicyRequireLoginMethod', 'ZeroTrustAccessPolicyRequireOidc', 'ZeroTrustAccessPolicyRequireOkta', 'ZeroTrustAccessPolicyRequireSaml', 'ZeroTrustAccessPolicyRequireServiceToken', 'ZeroTrustAccessPolicyRequireServiceTokenTag', 'ZeroTrustAccessPolicyRequireUserRiskScore', 'ZeroTrustCasbFindingTypeCategory', 'ZeroTrustCasbIntegrationAnthropic', 'ZeroTrustCasbIntegrationAnthropicAnthropicAdminApiKey', 'ZeroTrustCasbIntegrationAnthropicAnthropicComplianceApiKey', 'ZeroTrustCasbIntegrationAnthropicAnthropicWorkspaceApiKey', 'ZeroTrustCasbIntegrationAws', 'ZeroTrustCasbIntegrationAwsAwsIamRole', 'ZeroTrustCasbIntegrationBox', 'ZeroTrustCasbIntegrationBoxBoxServerAuthentication', 'ZeroTrustCasbIntegrationGoogleCloudPlatform', 'ZeroTrustCasbIntegrationGoogleCloudPlatformGoogleCloudPlatformServiceAccount', 'ZeroTrustCasbIntegrationGoogleWorkspace', 'ZeroTrustCasbIntegrationGoogleWorkspaceGoogleDomainWideDelegationServiceAccount', 'ZeroTrustCasbIntegrationOpenai', 'ZeroTrustCasbIntegrationOpenaiChatgptComplianceApiKey', 'ZeroTrustCasbIntegrationOpenaiChatgptStandardApiKey', 'ZeroTrustCasbPolicyActions', 'ZeroTrustCasbPolicyActionsRemediationType', 'ZeroTrustCasbPolicyActionsWebhookConfig', 'ZeroTrustCasbWebhookHeader', 'ZeroTrustCwsDomainAclEntry', 'ZeroTrustCwsPolicySetPolicy', 'ZeroTrustDeviceCustomProfileBrowserExtensionConfig', 'ZeroTrustDeviceCustomProfileDnsSearchSuffix', 'ZeroTrustDeviceCustomProfileExclude', 'ZeroTrustDeviceCustomProfileFallbackDomain', 'ZeroTrustDeviceCustomProfileGlobalAcceleration', 'ZeroTrustDeviceCustomProfileInclude', 'ZeroTrustDeviceCustomProfileLocalDomainFallbackDomain', 'ZeroTrustDeviceCustomProfileServiceModeV2', 'ZeroTrustDeviceCustomProfileTargetTest', 'ZeroTrustDeviceCustomProfileVirtualNetworks', 'ZeroTrustDeviceDefaultProfileDnsSearchSuffix', 'ZeroTrustDeviceDefaultProfileExclude', 'ZeroTrustDeviceDefaultProfileFallbackDomain', 'ZeroTrustDeviceDefaultProfileGlobalAcceleration', 'ZeroTrustDeviceDefaultProfileInclude', 'ZeroTrustDeviceDefaultProfileLocalDomainFallbackDomain', 'ZeroTrustDeviceDefaultProfileServiceModeV2', 'ZeroTrustDeviceDefaultProfileVirtualNetworks', 'ZeroTrustDeviceDeploymentGroupsVersionConfig', 'ZeroTrustDeviceManagedNetworksConfig', 'ZeroTrustDevicePostureIntegrationConfig', 'ZeroTrustDevicePostureRuleInput', 'ZeroTrustDevicePostureRuleInputLocations', 'ZeroTrustDevicePostureRuleMatch', 'ZeroTrustDeviceSubnetCapacity', 'ZeroTrustDexRuleTargetedTest', 'ZeroTrustDexRuleTargetedTestData', 'ZeroTrustDexTestData', 'ZeroTrustDexTestTargetPolicy', 'ZeroTrustDlpCustomEntryConfidence', 'ZeroTrustDlpCustomEntryPattern', 'ZeroTrustDlpCustomEntryProfile', 'ZeroTrustDlpCustomEntryVariant', 'ZeroTrustDlpCustomProfileContextAwareness', 'ZeroTrustDlpCustomProfileContextAwarenessSkip', 'ZeroTrustDlpCustomProfileEntry', 'ZeroTrustDlpCustomProfileEntryPattern', 'ZeroTrustDlpCustomProfileSensitivityLevel', 'ZeroTrustDlpCustomProfileSharedEntry', 'ZeroTrustDlpDataClassSensitivityLevel', 'ZeroTrustDlpDataTagCategoryTag', 'ZeroTrustDlpDatasetColumn', 'ZeroTrustDlpDatasetDataset', 'ZeroTrustDlpDatasetDatasetColumn', 'ZeroTrustDlpDatasetDatasetUpload', 'ZeroTrustDlpDatasetUpload', 'ZeroTrustDlpEntryConfidence', 'ZeroTrustDlpEntryPattern', 'ZeroTrustDlpEntryProfile', 'ZeroTrustDlpEntryVariant', 'ZeroTrustDlpIntegrationEntryConfidence', 'ZeroTrustDlpIntegrationEntryPattern', 'ZeroTrustDlpIntegrationEntryProfile', 'ZeroTrustDlpIntegrationEntryVariant', 'ZeroTrustDlpPredefinedEntryConfidence', 'ZeroTrustDlpPredefinedEntryPattern', 'ZeroTrustDlpPredefinedEntryProfile', 'ZeroTrustDlpPredefinedEntryVariant', 'ZeroTrustDlpPredefinedProfileEntry', 'ZeroTrustDlpProximityValidatorReferencedBy', 'ZeroTrustDlpProximityValidatorReferencedByEntry', 'ZeroTrustDlpProximityValidatorWord', 'ZeroTrustDlpSensitivityGroupLevel', 'ZeroTrustDlpSettingsPayloadLogging', 'ZeroTrustDnsLocationEndpoints', 'ZeroTrustDnsLocationEndpointsDoh', 'ZeroTrustDnsLocationEndpointsDohNetwork', 'ZeroTrustDnsLocationEndpointsDot', 'ZeroTrustDnsLocationEndpointsDotNetwork', 'ZeroTrustDnsLocationEndpointsIpv4', 'ZeroTrustDnsLocationEndpointsIpv6', 'ZeroTrustDnsLocationEndpointsIpv6Network', 'ZeroTrustDnsLocationMaxTtl', 'ZeroTrustDnsLocationNetwork', 'ZeroTrustGatewayLoggingSettingsByRuleType', 'ZeroTrustGatewayLoggingSettingsByRuleTypeDns', 'ZeroTrustGatewayLoggingSettingsByRuleTypeHttp', 'ZeroTrustGatewayLoggingSettingsByRuleTypeL4', 'ZeroTrustGatewayPolicyExpiration', 'ZeroTrustGatewayPolicyRuleSettings', 'ZeroTrustGatewayPolicyRuleSettingsBisoAdminControls', 'ZeroTrustGatewayPolicyRuleSettingsBlockPage', 'ZeroTrustGatewayPolicyRuleSettingsCheckSession', 'ZeroTrustGatewayPolicyRuleSettingsDnsResolvers', 'ZeroTrustGatewayPolicyRuleSettingsDnsResolversIpv4', 'ZeroTrustGatewayPolicyRuleSettingsDnsResolversIpv6', 'ZeroTrustGatewayPolicyRuleSettingsEgress', 'ZeroTrustGatewayPolicyRuleSettingsForensicCopy', 'ZeroTrustGatewayPolicyRuleSettingsForward', 'ZeroTrustGatewayPolicyRuleSettingsL4override', 'ZeroTrustGatewayPolicyRuleSettingsNotificationSettings', 'ZeroTrustGatewayPolicyRuleSettingsPayloadLog', 'ZeroTrustGatewayPolicyRuleSettingsQuarantine', 'ZeroTrustGatewayPolicyRuleSettingsRedirect', 'ZeroTrustGatewayPolicyRuleSettingsResolveDnsInternally', 'ZeroTrustGatewayPolicyRuleSettingsUntrustedCert', 'ZeroTrustGatewayPolicySchedule', 'ZeroTrustGatewaySettingsSettings', 'ZeroTrustGatewaySettingsSettingsActivityLog', 'ZeroTrustGatewaySettingsSettingsAntivirus', 'ZeroTrustGatewaySettingsSettingsAntivirusNotificationSettings', 'ZeroTrustGatewaySettingsSettingsBlockPage', 'ZeroTrustGatewaySettingsSettingsBodyScanning', 'ZeroTrustGatewaySettingsSettingsBrowserIsolation', 'ZeroTrustGatewaySettingsSettingsCertificate', 'ZeroTrustGatewaySettingsSettingsCustomCertificate', 'ZeroTrustGatewaySettingsSettingsExtendedEmailMatching', 'ZeroTrustGatewaySettingsSettingsFips', 'ZeroTrustGatewaySettingsSettingsHostSelector', 'ZeroTrustGatewaySettingsSettingsInspection', 'ZeroTrustGatewaySettingsSettingsProtocolDetection', 'ZeroTrustGatewaySettingsSettingsSandbox', 'ZeroTrustGatewaySettingsSettingsTlsDecrypt', 'ZeroTrustListItem', 'ZeroTrustLocalFallbackDomainDomain', 'ZeroTrustOrganizationCustomPages', 'ZeroTrustOrganizationLoginDesign', 'ZeroTrustOrganizationMfaConfig', 'ZeroTrustOrganizationMfaPivKeyRequirements', 'ZeroTrustOrganizationServiceTokenInactivity', 'ZeroTrustRiskBehaviorBehaviors', 'ZeroTrustTunnelCloudflaredConfigConfig', 'ZeroTrustTunnelCloudflaredConfigConfigIngress', 'ZeroTrustTunnelCloudflaredConfigConfigIngressOriginRequest', 'ZeroTrustTunnelCloudflaredConfigConfigIngressOriginRequestAccess', 'ZeroTrustTunnelCloudflaredConfigConfigOriginRequest', 'ZeroTrustTunnelCloudflaredConfigConfigOriginRequestAccess', 'ZeroTrustTunnelCloudflaredConnection', 'ZeroTrustTunnelWarpConnectorConfigConfig', 'ZeroTrustTunnelWarpConnectorConfigConfigVip', 'ZeroTrustTunnelWarpConnectorConfigConfigVipsPreviouse', 'ZeroTrustTunnelWarpConnectorConnection', 'ZoneAccount', 'ZoneCacheVariantsValue', 'ZoneDnsSettingsInternalDns', 'ZoneDnsSettingsNameservers', 'ZoneDnsSettingsSoa', 'ZoneLockdownConfiguration', 'ZoneMeta', 'ZoneOwner', 'ZonePlan', 'ZoneSubscriptionRatePlan', 'ZoneTenant', 'ZoneTenantUnit', 'ZoneTracingRulesRule', 'ZoneTracingRulesRuleActionParameters', 'GetAccessRuleConfigurationResult', 'GetAccessRuleFilterResult', 'GetAccessRuleFilterConfigurationResult', 'GetAccessRuleScopeResult', 'GetAccessRulesConfigurationResult', 'GetAccessRulesResultResult', 'GetAccessRulesResultConfigurationResult', 'GetAccessRulesResultScopeResult', 'GetAccountApiTokenPermissionGroupsListResultResult', 'GetAccountApiTokenPermissionGroupsPermissionGroupResult', 'GetAccountDnsSettingsInternalViewFilterResult', 'GetAccountDnsSettingsInternalViewFilterNameResult', 'GetAccountDnsSettingsInternalViewsNameResult', 'GetAccountDnsSettingsInternalViewsResultResult', 'GetAccountDnsSettingsZoneDefaultsResult', 'GetAccountDnsSettingsZoneDefaultsInternalDnsResult', 'GetAccountDnsSettingsZoneDefaultsNameserversResult', 'GetAccountDnsSettingsZoneDefaultsSoaResult', 'GetAccountFilterResult', 'GetAccountLegacyFlagsResult', 'GetAccountLegacyFlagsEnterpriseZoneQuotaResult', 'GetAccountManagedByResult', 'GetAccountMemberFilterResult', 'GetAccountMemberPolicyResult', 'GetAccountMemberPolicyPermissionGroupResult', 'GetAccountMemberPolicyPermissionGroupMetaResult', 'GetAccountMemberPolicyResourceGroupResult', 'GetAccountMemberPolicyResourceGroupMetaResult', 'GetAccountMemberPolicyResourceGroupScopeResult', 'GetAccountMemberPolicyResourceGroupScopeObjectResult', 'GetAccountMemberRoleResult', 'GetAccountMemberRolePermissionsResult', 'GetAccountMemberRolePermissionsAnalyticsResult', 'GetAccountMemberRolePermissionsBillingResult', 'GetAccountMemberRolePermissionsCachePurgeResult', 'GetAccountMemberRolePermissionsDnsResult', 'GetAccountMemberRolePermissionsDnsRecordsResult', 'GetAccountMemberRolePermissionsLbResult', 'GetAccountMemberRolePermissionsLogsResult', 'GetAccountMemberRolePermissionsOrganizationResult', 'GetAccountMemberRolePermissionsSslResult', 'GetAccountMemberRolePermissionsWafResult', 'GetAccountMemberRolePermissionsZoneSettingsResult', 'GetAccountMemberRolePermissionsZonesResult', 'GetAccountMemberUserResult', 'GetAccountMembersResultResult', 'GetAccountMembersResultPolicyResult', 'GetAccountMembersResultPolicyPermissionGroupResult', 'GetAccountMembersResultPolicyPermissionGroupMetaResult', 'GetAccountMembersResultPolicyResourceGroupResult', 'GetAccountMembersResultPolicyResourceGroupMetaResult', 'GetAccountMembersResultPolicyResourceGroupScopeResult', 'GetAccountMembersResultPolicyResourceGroupScopeObjectResult', 'GetAccountMembersResultRoleResult', 'GetAccountMembersResultRolePermissionsResult', 'GetAccountMembersResultRolePermissionsAnalyticsResult', 'GetAccountMembersResultRolePermissionsBillingResult', 'GetAccountMembersResultRolePermissionsCachePurgeResult', 'GetAccountMembersResultRolePermissionsDnsResult', 'GetAccountMembersResultRolePermissionsDnsRecordsResult', 'GetAccountMembersResultRolePermissionsLbResult', 'GetAccountMembersResultRolePermissionsLogsResult', 'GetAccountMembersResultRolePermissionsOrganizationResult', 'GetAccountMembersResultRolePermissionsSslResult', 'GetAccountMembersResultRolePermissionsWafResult', 'GetAccountMembersResultRolePermissionsZoneSettingsResult', 'GetAccountMembersResultRolePermissionsZonesResult', 'GetAccountMembersResultUserResult', 'GetAccountPermissionGroupMetaResult', 'GetAccountPermissionGroupsResultResult', 'GetAccountPermissionGroupsResultMetaResult', 'GetAccountRolePermissionsResult', 'GetAccountRolePermissionsAnalyticsResult', 'GetAccountRolePermissionsBillingResult', 'GetAccountRolePermissionsCachePurgeResult', 'GetAccountRolePermissionsDnsResult', 'GetAccountRolePermissionsDnsRecordsResult', 'GetAccountRolePermissionsLbResult', 'GetAccountRolePermissionsLogsResult', 'GetAccountRolePermissionsOrganizationResult', 'GetAccountRolePermissionsSslResult', 'GetAccountRolePermissionsWafResult', 'GetAccountRolePermissionsZoneSettingsResult', 'GetAccountRolePermissionsZonesResult', 'GetAccountRolesResultResult', 'GetAccountRolesResultPermissionsResult', 'GetAccountRolesResultPermissionsAnalyticsResult', 'GetAccountRolesResultPermissionsBillingResult', 'GetAccountRolesResultPermissionsCachePurgeResult', 'GetAccountRolesResultPermissionsDnsResult', 'GetAccountRolesResultPermissionsDnsRecordsResult', 'GetAccountRolesResultPermissionsLbResult', 'GetAccountRolesResultPermissionsLogsResult', 'GetAccountRolesResultPermissionsOrganizationResult', 'GetAccountRolesResultPermissionsSslResult', 'GetAccountRolesResultPermissionsWafResult', 'GetAccountRolesResultPermissionsZoneSettingsResult', 'GetAccountRolesResultPermissionsZonesResult', 'GetAccountSettingsResult', 'GetAccountSubscriptionRatePlanResult', 'GetAccountTokenConditionResult', 'GetAccountTokenConditionRequestIpResult', 'GetAccountTokenFilterResult', 'GetAccountTokenPolicyResult', 'GetAccountTokenPolicyPermissionGroupResult', 'GetAccountTokenPolicyPermissionGroupMetaResult', 'GetAccountTokensResultResult', 'GetAccountTokensResultConditionResult', 'GetAccountTokensResultConditionRequestIpResult', 'GetAccountTokensResultPolicyResult', 'GetAccountTokensResultPolicyPermissionGroupResult', 'GetAccountTokensResultPolicyPermissionGroupMetaResult', 'GetAccountsResultResult', 'GetAccountsResultLegacyFlagsResult', 'GetAccountsResultLegacyFlagsEnterpriseZoneQuotaResult', 'GetAccountsResultManagedByResult', 'GetAccountsResultSettingsResult', 'GetAddressMapIpResult', 'GetAddressMapMembershipResult', 'GetAddressMapsResultResult', 'GetAiGatewayDlpResult', 'GetAiGatewayDlpPolicyResult', 'GetAiGatewayDynamicRoutingDeploymentResult', 'GetAiGatewayDynamicRoutingElementResult', 'GetAiGatewayDynamicRoutingElementOutputsResult', 'GetAiGatewayDynamicRoutingElementOutputsFallbackResult', 'GetAiGatewayDynamicRoutingElementOutputsFalseResult', 'GetAiGatewayDynamicRoutingElementOutputsNextResult', 'GetAiGatewayDynamicRoutingElementOutputsSuccessResult', 'GetAiGatewayDynamicRoutingElementOutputsTrueResult', 'GetAiGatewayDynamicRoutingElementPropertiesResult', 'GetAiGatewayDynamicRoutingVersionResult', 'GetAiGatewayFilterResult', 'GetAiGatewayGuardrailsResult', 'GetAiGatewayGuardrailsPromptResult', 'GetAiGatewayGuardrailsResponseResult', 'GetAiGatewayOtelResult', 'GetAiGatewaySpendLimitsResult', 'GetAiGatewaySpendLimitsRuleResult', 'GetAiGatewaySpendLimitsRuleAiGatewayProviderResult', 'GetAiGatewaySpendLimitsRuleMetadataResult', 'GetAiGatewaySpendLimitsRuleModelResult', 'GetAiGatewayStripeResult', 'GetAiGatewayStripeUsageEventResult', 'GetAiGatewaysResultResult', 'GetAiGatewaysResultDlpResult', 'GetAiGatewaysResultDlpPolicyResult', 'GetAiGatewaysResultGuardrailsResult', 'GetAiGatewaysResultGuardrailsPromptResult', 'GetAiGatewaysResultGuardrailsResponseResult', 'GetAiGatewaysResultOtelResult', 'GetAiGatewaysResultSpendLimitsResult', 'GetAiGatewaysResultSpendLimitsRuleResult', 'GetAiGatewaysResultSpendLimitsRuleAiGatewayProviderResult', 'GetAiGatewaysResultSpendLimitsRuleMetadataResult', 'GetAiGatewaysResultSpendLimitsRuleModelResult', 'GetAiGatewaysResultStripeResult', 'GetAiGatewaysResultStripeUsageEventResult', 'GetAiSearchInstanceCustomMetadataResult', 'GetAiSearchInstanceFilterResult', 'GetAiSearchInstanceIndexMethodResult', 'GetAiSearchInstanceIndexingOptionsResult', 'GetAiSearchInstanceMetadataResult', 'GetAiSearchInstanceMetadataCreatedFromEmdashPluginResult', 'GetAiSearchInstancePublicEndpointParamsResult', 'GetAiSearchInstancePublicEndpointParamsChatCompletionsEndpointResult', 'GetAiSearchInstancePublicEndpointParamsMcpResult', 'GetAiSearchInstancePublicEndpointParamsRateLimitResult', 'GetAiSearchInstancePublicEndpointParamsSearchEndpointResult', 'GetAiSearchInstanceRetrievalOptionsResult', 'GetAiSearchInstanceRetrievalOptionsBoostByResult', 'GetAiSearchInstanceSourceParamsResult', 'GetAiSearchInstanceSourceParamsWebCrawlerResult', 'GetAiSearchInstanceSourceParamsWebCrawlerDiscoverOptionsResult', 'GetAiSearchInstanceSourceParamsWebCrawlerParseOptionsResult', 'GetAiSearchInstanceSourceParamsWebCrawlerParseOptionsContentSelectorResult', 'GetAiSearchInstancesResultResult', 'GetAiSearchInstancesResultCustomMetadataResult', 'GetAiSearchInstancesResultIndexMethodResult', 'GetAiSearchInstancesResultIndexingOptionsResult', 'GetAiSearchInstancesResultMetadataResult', 'GetAiSearchInstancesResultMetadataCreatedFromEmdashPluginResult', 'GetAiSearchInstancesResultPublicEndpointParamsResult', 'GetAiSearchInstancesResultPublicEndpointParamsChatCompletionsEndpointResult', 'GetAiSearchInstancesResultPublicEndpointParamsMcpResult', 'GetAiSearchInstancesResultPublicEndpointParamsRateLimitResult', 'GetAiSearchInstancesResultPublicEndpointParamsSearchEndpointResult', 'GetAiSearchInstancesResultRetrievalOptionsResult', 'GetAiSearchInstancesResultRetrievalOptionsBoostByResult', 'GetAiSearchInstancesResultSourceParamsResult', 'GetAiSearchInstancesResultSourceParamsWebCrawlerResult', 'GetAiSearchInstancesResultSourceParamsWebCrawlerDiscoverOptionsResult', 'GetAiSearchInstancesResultSourceParamsWebCrawlerParseOptionsResult', 'GetAiSearchInstancesResultSourceParamsWebCrawlerParseOptionsContentSelectorResult', 'GetAiSearchNamespaceFilterResult', 'GetAiSearchNamespacePublicEndpointParamsResult', 'GetAiSearchNamespacePublicEndpointParamsChatCompletionsEndpointResult', 'GetAiSearchNamespacePublicEndpointParamsMcpResult', 'GetAiSearchNamespacePublicEndpointParamsRateLimitResult', 'GetAiSearchNamespacePublicEndpointParamsSearchEndpointResult', 'GetAiSearchNamespacesResultResult', 'GetAiSearchNamespacesResultPublicEndpointParamsResult', 'GetAiSearchNamespacesResultPublicEndpointParamsChatCompletionsEndpointResult', 'GetAiSearchNamespacesResultPublicEndpointParamsMcpResult', 'GetAiSearchNamespacesResultPublicEndpointParamsRateLimitResult', 'GetAiSearchNamespacesResultPublicEndpointParamsSearchEndpointResult', 'GetAiSearchTokenFilterResult', 'GetAiSearchTokensResultResult', 'GetAiSecurityCustomTopicsTopicResult', 'GetApiShieldAuthIdCharacteristicResult', 'GetApiShieldDiscoveryOperationsResultResult', 'GetApiShieldDiscoveryOperationsResultFeaturesResult', 'GetApiShieldDiscoveryOperationsResultFeaturesTrafficStatsResult', 'GetApiShieldOperationFeaturesResult', 'GetApiShieldOperationFeaturesApiRoutingResult', 'GetApiShieldOperationFeaturesConfidenceIntervalsResult', 'GetApiShieldOperationFeaturesConfidenceIntervalsSuggestedThresholdResult', 'GetApiShieldOperationFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsResult', 'GetApiShieldOperationFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsP90Result', 'GetApiShieldOperationFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsP95Result', 'GetApiShieldOperationFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsP99Result', 'GetApiShieldOperationFeaturesParameterSchemasResult', 'GetApiShieldOperationFeaturesParameterSchemasParameterSchemasResult', 'GetApiShieldOperationFeaturesSchemaInfoResult', 'GetApiShieldOperationFeaturesSchemaInfoActiveSchemaResult', 'GetApiShieldOperationFeaturesThresholdsResult', 'GetApiShieldOperationFilterResult', 'GetApiShieldOperationSchemasResult', 'GetApiShieldOperationSchemasLearnedResult', 'GetApiShieldOperationSchemasUploadedResult', 'GetApiShieldOperationsResultResult', 'GetApiShieldOperationsResultFeaturesResult', 'GetApiShieldOperationsResultFeaturesApiRoutingResult', 'GetApiShieldOperationsResultFeaturesConfidenceIntervalsResult', 'GetApiShieldOperationsResultFeaturesConfidenceIntervalsSuggestedThresholdResult', 'GetApiShieldOperationsResultFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsResult', 'GetApiShieldOperationsResultFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsP90Result', 'GetApiShieldOperationsResultFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsP95Result', 'GetApiShieldOperationsResultFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsP99Result', 'GetApiShieldOperationsResultFeaturesParameterSchemasResult', 'GetApiShieldOperationsResultFeaturesParameterSchemasParameterSchemasResult', 'GetApiShieldOperationsResultFeaturesSchemaInfoResult', 'GetApiShieldOperationsResultFeaturesSchemaInfoActiveSchemaResult', 'GetApiShieldOperationsResultFeaturesThresholdsResult', 'GetApiShieldSchemasResultResult', 'GetApiTokenConditionResult', 'GetApiTokenConditionRequestIpResult', 'GetApiTokenFilterResult', 'GetApiTokenPermissionGroupsListResultResult', 'GetApiTokenPolicyResult', 'GetApiTokenPolicyPermissionGroupResult', 'GetApiTokenPolicyPermissionGroupMetaResult', 'GetApiTokensResultResult', 'GetApiTokensResultConditionResult', 'GetApiTokensResultConditionRequestIpResult', 'GetApiTokensResultPolicyResult', 'GetApiTokensResultPolicyPermissionGroupResult', 'GetApiTokensResultPolicyPermissionGroupMetaResult', 'GetAuthenticatedOriginPullsCertificatesResultResult', 'GetAuthenticatedOriginPullsHostnameCertificatesResultResult', 'GetBotManagementAiAgentsResult', 'GetBotManagementStaleZoneConfigurationResult', 'GetByoIpPrefixesResultResult', 'GetCallsSfuAppsResultResult', 'GetCallsTurnAppsResultResult', 'GetCertificatePackCertificateResult', 'GetCertificatePackCertificateGeoRestrictionsResult', 'GetCertificatePackDcvDelegationRecordResult', 'GetCertificatePackFilterResult', 'GetCertificatePackValidationErrorResult', 'GetCertificatePackValidationRecordResult', 'GetCertificatePacksResultResult', 'GetCertificatePacksResultCertificateResult', 'GetCertificatePacksResultCertificateGeoRestrictionsResult', 'GetCertificatePacksResultDcvDelegationRecordResult', 'GetCertificatePacksResultValidationErrorResult', 'GetCertificatePacksResultValidationRecordResult', 'GetClientCertificateCertificateAuthorityResult', 'GetClientCertificateFilterResult', 'GetClientCertificatesResultResult', 'GetClientCertificatesResultCertificateAuthorityResult', 'GetCloudConnectorRulesParametersResult', 'GetCloudforceOneRequestFilterResult', 'GetCloudforceOneRequestsResultResult', 'GetConnectivityDirectoryServiceFilterResult', 'GetConnectivityDirectoryServiceHostResult', 'GetConnectivityDirectoryServiceHostNetworkResult', 'GetConnectivityDirectoryServiceHostResolverNetworkResult', 'GetConnectivityDirectoryServiceTlsSettingsResult', 'GetConnectivityDirectoryServicesResultResult', 'GetConnectivityDirectoryServicesResultHostResult', 'GetConnectivityDirectoryServicesResultHostNetworkResult', 'GetConnectivityDirectoryServicesResultHostResolverNetworkResult', 'GetConnectivityDirectoryServicesResultTlsSettingsResult', 'GetContentScanningExpressionsResultResult', 'GetCustomCsrFilterResult', 'GetCustomCsrsResultResult', 'GetCustomHostnameFilterResult', 'GetCustomHostnameFilterHostnameResult', 'GetCustomHostnameOwnershipVerificationResult', 'GetCustomHostnameOwnershipVerificationHttpResult', 'GetCustomHostnameSslResult', 'GetCustomHostnameSslDcvDelegationRecordResult', 'GetCustomHostnameSslSettingsResult', 'GetCustomHostnameSslValidationErrorResult', 'GetCustomHostnameSslValidationRecordResult', 'GetCustomHostnamesHostnameResult', 'GetCustomHostnamesResultResult', 'GetCustomHostnamesResultOwnershipVerificationResult', 'GetCustomHostnamesResultOwnershipVerificationHttpResult', 'GetCustomHostnamesResultSslResult', 'GetCustomHostnamesResultSslDcvDelegationRecordResult', 'GetCustomHostnamesResultSslSettingsResult', 'GetCustomHostnamesResultSslValidationErrorResult', 'GetCustomHostnamesResultSslValidationRecordResult', 'GetCustomOriginTrustStoreFilterResult', 'GetCustomOriginTrustStoresResultResult', 'GetCustomPageAssetsResultResult', 'GetCustomPagesListResultResult', 'GetCustomSslFilterResult', 'GetCustomSslGeoRestrictionsResult', 'GetCustomSslKeylessServerResult', 'GetCustomSslKeylessServerTunnelResult', 'GetCustomSslsResultResult', 'GetCustomSslsResultGeoRestrictionsResult', 'GetCustomSslsResultKeylessServerResult', 'GetCustomSslsResultKeylessServerTunnelResult', 'GetD1DatabaseFilterResult', 'GetD1DatabaseReadReplicationResult', 'GetD1DatabasesResultResult', 'GetDlsPrefixBindingsResultResult', 'GetDnsFirewallAttackMitigationResult', 'GetDnsFirewallsResultResult', 'GetDnsFirewallsResultAttackMitigationResult', 'GetDnsRecordDataResult', 'GetDnsRecordFilterResult', 'GetDnsRecordFilterCommentResult', 'GetDnsRecordFilterContentResult', 'GetDnsRecordFilterNameResult', 'GetDnsRecordFilterTagResult', 'GetDnsRecordMetaResult', 'GetDnsRecordSettingsResult', 'GetDnsRecordsCommentResult', 'GetDnsRecordsContentResult', 'GetDnsRecordsNameResult', 'GetDnsRecordsResultResult', 'GetDnsRecordsResultDataResult', 'GetDnsRecordsResultSettingsResult', 'GetDnsRecordsTagResult', 'GetDnsZoneTransfersAclsResultResult', 'GetDnsZoneTransfersPeersResultResult', 'GetDnsZoneTransfersTsigsResultResult', 'GetEmailRoutingAddressFilterResult', 'GetEmailRoutingAddressesResultResult', 'GetEmailRoutingCatchAllActionResult', 'GetEmailRoutingCatchAllMatcherResult', 'GetEmailRoutingDnsDnResult', 'GetEmailRoutingRuleActionResult', 'GetEmailRoutingRuleFilterResult', 'GetEmailRoutingRuleMatcherResult', 'GetEmailRoutingRulesResultResult', 'GetEmailRoutingRulesResultActionResult', 'GetEmailRoutingRulesResultMatcherResult', 'GetEmailSecurityAllowPoliciesResultResult', 'GetEmailSecurityAllowPolicyFilterResult', 'GetEmailSecurityBlockSenderFilterResult', 'GetEmailSecurityBlockSendersResultResult', 'GetEmailSecurityDomainAuthorizationResult', 'GetEmailSecurityDomainEmailsProcessedResult', 'GetEmailSecurityDomainFilterResult', 'GetEmailSecurityDomainsResultResult', 'GetEmailSecurityDomainsResultAuthorizationResult', 'GetEmailSecurityDomainsResultEmailsProcessedResult', 'GetEmailSecurityImpersonationRegistriesResultResult', 'GetEmailSecurityImpersonationRegistryFilterResult', 'GetEmailSecurityTrustedDomainsFilterResult', 'GetEmailSecurityTrustedDomainsListResultResult', 'GetEmailSendingSubdomainsResultResult', 'GetFieldExtractorRuleResult', 'GetFieldExtractorRuleFieldResult', 'GetFilterFilterResult', 'GetFiltersResultResult', 'GetFirewallRulesResultResult', 'GetFirewallRulesResultFilterResult', 'GetFlagshipAppsResultResult', 'GetFlagshipFlagFilterResult', 'GetFlagshipFlagRuleResult', 'GetFlagshipFlagRuleConditionResult', 'GetFlagshipFlagRuleConditionClauseResult', 'GetFlagshipFlagRuleConditionClauseClauseResult', 'GetFlagshipFlagRuleConditionClauseClauseClauseResult', 'GetFlagshipFlagRuleConditionClauseClauseClauseClauseResult', 'GetFlagshipFlagRuleConditionClauseClauseClauseClauseClauseResult', 'GetFlagshipFlagRuleRolloutResult', 'GetFlagshipFlagsResultResult', 'GetFlagshipFlagsResultRuleResult', 'GetFlagshipFlagsResultRuleConditionResult', 'GetFlagshipFlagsResultRuleConditionClauseResult', 'GetFlagshipFlagsResultRuleConditionClauseClauseResult', 'GetFlagshipFlagsResultRuleConditionClauseClauseClauseResult', 'GetFlagshipFlagsResultRuleConditionClauseClauseClauseClauseResult', 'GetFlagshipFlagsResultRuleConditionClauseClauseClauseClauseClauseResult', 'GetFlagshipFlagsResultRuleRolloutResult', 'GetHealthcheckHttpConfigResult', 'GetHealthcheckTcpConfigResult', 'GetHealthchecksResultResult', 'GetHealthchecksResultHttpConfigResult', 'GetHealthchecksResultTcpConfigResult', 'GetHostnameTlsSettingsResultResult', 'GetHyperdriveConfigCachingResult', 'GetHyperdriveConfigIntegrationResult', 'GetHyperdriveConfigMtlsResult', 'GetHyperdriveConfigOriginResult', 'GetHyperdriveConfigsResultResult', 'GetHyperdriveConfigsResultCachingResult', 'GetHyperdriveConfigsResultIntegrationResult', 'GetHyperdriveConfigsResultMtlsResult', 'GetHyperdriveConfigsResultOriginResult', 'GetImageVariantVariantResult', 'GetImageVariantVariantOptionsResult', 'GetImagesResultResult', 'GetImagesResultImageResult', 'GetKeylessCertificateTunnelResult', 'GetKeylessCertificatesResultResult', 'GetKeylessCertificatesResultTunnelResult', 'GetLeakedCredentialCheckRulesResultResult', 'GetListItemResult', 'GetListItemHostnameResult', 'GetListItemRedirectResult', 'GetListItemsResultResult', 'GetListItemsResultHostnameResult', 'GetListItemsResultRedirectResult', 'GetListsResultResult', 'GetLoadBalancerAdaptiveRoutingResult', 'GetLoadBalancerLocationStrategyResult', 'GetLoadBalancerMonitorGroupMemberResult', 'GetLoadBalancerMonitorGroupsResultResult', 'GetLoadBalancerMonitorGroupsResultMemberResult', 'GetLoadBalancerMonitorsResultResult', 'GetLoadBalancerPoolFilterResult', 'GetLoadBalancerPoolLoadSheddingResult', 'GetLoadBalancerPoolNotificationFilterResult', 'GetLoadBalancerPoolNotificationFilterOriginResult', 'GetLoadBalancerPoolNotificationFilterPoolResult', 'GetLoadBalancerPoolOriginResult', 'GetLoadBalancerPoolOriginHeaderResult', 'GetLoadBalancerPoolOriginSteeringResult', 'GetLoadBalancerPoolsResultResult', 'GetLoadBalancerPoolsResultLoadSheddingResult', 'GetLoadBalancerPoolsResultNotificationFilterResult', 'GetLoadBalancerPoolsResultNotificationFilterOriginResult', 'GetLoadBalancerPoolsResultNotificationFilterPoolResult', 'GetLoadBalancerPoolsResultOriginResult', 'GetLoadBalancerPoolsResultOriginHeaderResult', 'GetLoadBalancerPoolsResultOriginSteeringResult', 'GetLoadBalancerRandomSteeringResult', 'GetLoadBalancerRuleResult', 'GetLoadBalancerRuleFixedResponseResult', 'GetLoadBalancerRuleOverridesResult', 'GetLoadBalancerRuleOverridesAdaptiveRoutingResult', 'GetLoadBalancerRuleOverridesLocationStrategyResult', 'GetLoadBalancerRuleOverridesRandomSteeringResult', 'GetLoadBalancerRuleOverridesSessionAffinityAttributesResult', 'GetLoadBalancerSessionAffinityAttributesResult', 'GetLoadBalancersResultResult', 'GetLoadBalancersResultAdaptiveRoutingResult', 'GetLoadBalancersResultLocationStrategyResult', 'GetLoadBalancersResultRandomSteeringResult', 'GetLoadBalancersResultRuleResult', 'GetLoadBalancersResultRuleFixedResponseResult', 'GetLoadBalancersResultRuleOverridesResult', 'GetLoadBalancersResultRuleOverridesAdaptiveRoutingResult', 'GetLoadBalancersResultRuleOverridesLocationStrategyResult', 'GetLoadBalancersResultRuleOverridesRandomSteeringResult', 'GetLoadBalancersResultRuleOverridesSessionAffinityAttributesResult', 'GetLoadBalancersResultSessionAffinityAttributesResult', 'GetLogExplorerDatasetsResultResult', 'GetLogpushDatasetJobOutputOptionsResult', 'GetLogpushJobOutputOptionsResult', 'GetLogpushJobsResultResult', 'GetLogpushJobsResultOutputOptionsResult', 'GetMagicNetworkMonitoringConfigurationWarpDeviceResult', 'GetMagicNetworkMonitoringRulesResultResult', 'GetMagicTransitCf1SiteLocationResult', 'GetMagicTransitCf1SitesResultResult', 'GetMagicTransitCf1SitesResultLocationResult', 'GetMagicTransitConnectorDeviceResult', 'GetMagicTransitConnectorFilterResult', 'GetMagicTransitConnectorsResultResult', 'GetMagicTransitConnectorsResultDeviceResult', 'GetMagicTransitSiteAclLan1Result', 'GetMagicTransitSiteAclLan2Result', 'GetMagicTransitSiteAclsResultResult', 'GetMagicTransitSiteAclsResultLan1Result', 'GetMagicTransitSiteAclsResultLan2Result', 'GetMagicTransitSiteFilterResult', 'GetMagicTransitSiteLanNatResult', 'GetMagicTransitSiteLanRemoteSubnetResult', 'GetMagicTransitSiteLanRoutedSubnetResult', 'GetMagicTransitSiteLanRoutedSubnetNatResult', 'GetMagicTransitSiteLanStaticAddressingResult', 'GetMagicTransitSiteLanStaticAddressingDhcpRelayResult', 'GetMagicTransitSiteLanStaticAddressingDhcpServerResult', 'GetMagicTransitSiteLanStaticAddressingDhcpServerDhcpOptionResult', 'GetMagicTransitSiteLansResultResult', 'GetMagicTransitSiteLansResultNatResult', 'GetMagicTransitSiteLansResultRemoteSubnetResult', 'GetMagicTransitSiteLansResultRoutedSubnetResult', 'GetMagicTransitSiteLansResultRoutedSubnetNatResult', 'GetMagicTransitSiteLansResultStaticAddressingResult', 'GetMagicTransitSiteLansResultStaticAddressingDhcpRelayResult', 'GetMagicTransitSiteLansResultStaticAddressingDhcpServerResult', 'GetMagicTransitSiteLansResultStaticAddressingDhcpServerDhcpOptionResult', 'GetMagicTransitSiteLocationResult', 'GetMagicTransitSiteWanStaticAddressingResult', 'GetMagicTransitSiteWansResultResult', 'GetMagicTransitSiteWansResultStaticAddressingResult', 'GetMagicTransitSitesResultResult', 'GetMagicTransitSitesResultLocationResult', 'GetMagicWanBgpFilterProfilesResultResult', 'GetMagicWanGreTunnelGreTunnelResult', 'GetMagicWanGreTunnelGreTunnelBgpResult', 'GetMagicWanGreTunnelGreTunnelBgpStatusResult', 'GetMagicWanGreTunnelGreTunnelHealthCheckResult', 'GetMagicWanGreTunnelGreTunnelHealthCheckTargetResult', 'GetMagicWanIpsecTunnelIpsecTunnelResult', 'GetMagicWanIpsecTunnelIpsecTunnelBgpResult', 'GetMagicWanIpsecTunnelIpsecTunnelBgpStatusResult', 'GetMagicWanIpsecTunnelIpsecTunnelCustomRemoteIdentitiesResult', 'GetMagicWanIpsecTunnelIpsecTunnelHealthCheckResult', 'GetMagicWanIpsecTunnelIpsecTunnelHealthCheckTargetResult', 'GetMagicWanIpsecTunnelIpsecTunnelPskMetadataResult', 'GetMagicWanStaticRouteRouteResult', 'GetMagicWanStaticRouteRouteScopeResult', 'GetManagedTransformsManagedRequestHeaderResult', 'GetManagedTransformsManagedResponseHeaderResult', 'GetMonetizationRulesRuleResult', 'GetMoqRelayConfigResult', 'GetMoqRelayConfigLingeringSubscribeResult', 'GetMoqRelayConfigUpstreamsResult', 'GetMoqRelayConfigUpstreamsUpstreamResult', 'GetMoqRelayFilterResult', 'GetMoqRelaysResultResult', 'GetMtlsCertificatesResultResult', 'GetNelSettingValueResult', 'GetNotificationPoliciesResultResult', 'GetNotificationPoliciesResultFiltersResult', 'GetNotificationPoliciesResultMechanismsResult', 'GetNotificationPoliciesResultMechanismsEmailResult', 'GetNotificationPoliciesResultMechanismsPagerdutyResult', 'GetNotificationPoliciesResultMechanismsWebhookResult', 'GetNotificationPolicyFiltersResult', 'GetNotificationPolicyMechanismsResult', 'GetNotificationPolicyMechanismsEmailResult', 'GetNotificationPolicyMechanismsPagerdutyResult', 'GetNotificationPolicyMechanismsWebhookResult', 'GetNotificationPolicyWebhooksListResultResult', 'GetOauthClientClientUriVerificationResult', 'GetOauthClientsResultResult', 'GetOauthClientsResultClientUriVerificationResult', 'GetOauthScopesResultResult', 'GetOrganizationFilterResult', 'GetOrganizationFilterContainingResult', 'GetOrganizationFilterMemberResult', 'GetOrganizationFilterNameResult', 'GetOrganizationFilterParentResult', 'GetOrganizationMetaResult', 'GetOrganizationMetaTenantFlagsResult', 'GetOrganizationParentResult', 'GetOrganizationProfileResult', 'GetOrganizationsContainingResult', 'GetOrganizationsMemberResult', 'GetOrganizationsNameResult', 'GetOrganizationsParentResult', 'GetOrganizationsResultResult', 'GetOrganizationsResultMetaResult', 'GetOrganizationsResultMetaTenantFlagsResult', 'GetOrganizationsResultParentResult', 'GetOrganizationsResultProfileResult', 'GetOriginCaCertificateFilterResult', 'GetOriginCaCertificatesResultResult', 'GetOriginCloudRegionsResultResult', 'GetPageShieldConnectionsListResultResult', 'GetPageShieldCookiesListResultResult', 'GetPageShieldPoliciesResultResult', 'GetPageShieldScriptsListResultResult', 'GetPageShieldScriptsVersionResult', 'GetPagesDomainValidationDataResult', 'GetPagesDomainVerificationDataResult', 'GetPagesDomainsResultResult', 'GetPagesDomainsResultValidationDataResult', 'GetPagesDomainsResultVerificationDataResult', 'GetPagesProjectBuildConfigResult', 'GetPagesProjectBuildImageAutoUpgradeResult', 'GetPagesProjectCanonicalDeploymentResult', 'GetPagesProjectCanonicalDeploymentBuildConfigResult', 'GetPagesProjectCanonicalDeploymentDeploymentTriggerResult', 'GetPagesProjectCanonicalDeploymentDeploymentTriggerMetadataResult', 'GetPagesProjectCanonicalDeploymentEnvVarsResult', 'GetPagesProjectCanonicalDeploymentLatestStageResult', 'GetPagesProjectCanonicalDeploymentSourceResult', 'GetPagesProjectCanonicalDeploymentSourceConfigResult', 'GetPagesProjectCanonicalDeploymentStageResult', 'GetPagesProjectDeploymentConfigsResult', 'GetPagesProjectDeploymentConfigsPreviewResult', 'GetPagesProjectDeploymentConfigsPreviewAiBindingsResult', 'GetPagesProjectDeploymentConfigsPreviewAnalyticsEngineDatasetsResult', 'GetPagesProjectDeploymentConfigsPreviewBrowsersResult', 'GetPagesProjectDeploymentConfigsPreviewD1DatabasesResult', 'GetPagesProjectDeploymentConfigsPreviewDurableObjectNamespacesResult', 'GetPagesProjectDeploymentConfigsPreviewEnvVarsResult', 'GetPagesProjectDeploymentConfigsPreviewHyperdriveBindingsResult', 'GetPagesProjectDeploymentConfigsPreviewKvNamespacesResult', 'GetPagesProjectDeploymentConfigsPreviewLimitsResult', 'GetPagesProjectDeploymentConfigsPreviewMtlsCertificatesResult', 'GetPagesProjectDeploymentConfigsPreviewPlacementResult', 'GetPagesProjectDeploymentConfigsPreviewQueueProducersResult', 'GetPagesProjectDeploymentConfigsPreviewR2BucketsResult', 'GetPagesProjectDeploymentConfigsPreviewServicesResult', 'GetPagesProjectDeploymentConfigsPreviewVectorizeBindingsResult', 'GetPagesProjectDeploymentConfigsProductionResult', 'GetPagesProjectDeploymentConfigsProductionAiBindingsResult', 'GetPagesProjectDeploymentConfigsProductionAnalyticsEngineDatasetsResult', 'GetPagesProjectDeploymentConfigsProductionBrowsersResult', 'GetPagesProjectDeploymentConfigsProductionD1DatabasesResult', 'GetPagesProjectDeploymentConfigsProductionDurableObjectNamespacesResult', 'GetPagesProjectDeploymentConfigsProductionEnvVarsResult', 'GetPagesProjectDeploymentConfigsProductionHyperdriveBindingsResult', 'GetPagesProjectDeploymentConfigsProductionKvNamespacesResult', 'GetPagesProjectDeploymentConfigsProductionLimitsResult', 'GetPagesProjectDeploymentConfigsProductionMtlsCertificatesResult', 'GetPagesProjectDeploymentConfigsProductionPlacementResult', 'GetPagesProjectDeploymentConfigsProductionQueueProducersResult', 'GetPagesProjectDeploymentConfigsProductionR2BucketsResult', 'GetPagesProjectDeploymentConfigsProductionServicesResult', 'GetPagesProjectDeploymentConfigsProductionVectorizeBindingsResult', 'GetPagesProjectLatestDeploymentResult', 'GetPagesProjectLatestDeploymentBuildConfigResult', 'GetPagesProjectLatestDeploymentDeploymentTriggerResult', 'GetPagesProjectLatestDeploymentDeploymentTriggerMetadataResult', 'GetPagesProjectLatestDeploymentEnvVarsResult', 'GetPagesProjectLatestDeploymentLatestStageResult', 'GetPagesProjectLatestDeploymentSourceResult', 'GetPagesProjectLatestDeploymentSourceConfigResult', 'GetPagesProjectLatestDeploymentStageResult', 'GetPagesProjectSourceResult', 'GetPagesProjectSourceConfigResult', 'GetPagesProjectsResultResult', 'GetPagesProjectsResultBuildConfigResult', 'GetPagesProjectsResultBuildImageAutoUpgradeResult', 'GetPagesProjectsResultCanonicalDeploymentResult', 'GetPagesProjectsResultCanonicalDeploymentBuildConfigResult', 'GetPagesProjectsResultCanonicalDeploymentDeploymentTriggerResult', 'GetPagesProjectsResultCanonicalDeploymentDeploymentTriggerMetadataResult', 'GetPagesProjectsResultCanonicalDeploymentEnvVarsResult', 'GetPagesProjectsResultCanonicalDeploymentLatestStageResult', 'GetPagesProjectsResultCanonicalDeploymentSourceResult', 'GetPagesProjectsResultCanonicalDeploymentSourceConfigResult', 'GetPagesProjectsResultCanonicalDeploymentStageResult', 'GetPagesProjectsResultDeploymentConfigsResult', 'GetPagesProjectsResultDeploymentConfigsPreviewResult', 'GetPagesProjectsResultDeploymentConfigsPreviewAiBindingsResult', 'GetPagesProjectsResultDeploymentConfigsPreviewAnalyticsEngineDatasetsResult', 'GetPagesProjectsResultDeploymentConfigsPreviewBrowsersResult', 'GetPagesProjectsResultDeploymentConfigsPreviewD1DatabasesResult', 'GetPagesProjectsResultDeploymentConfigsPreviewDurableObjectNamespacesResult', 'GetPagesProjectsResultDeploymentConfigsPreviewEnvVarsResult', 'GetPagesProjectsResultDeploymentConfigsPreviewHyperdriveBindingsResult', 'GetPagesProjectsResultDeploymentConfigsPreviewKvNamespacesResult', 'GetPagesProjectsResultDeploymentConfigsPreviewLimitsResult', 'GetPagesProjectsResultDeploymentConfigsPreviewMtlsCertificatesResult', 'GetPagesProjectsResultDeploymentConfigsPreviewPlacementResult', 'GetPagesProjectsResultDeploymentConfigsPreviewQueueProducersResult', 'GetPagesProjectsResultDeploymentConfigsPreviewR2BucketsResult', 'GetPagesProjectsResultDeploymentConfigsPreviewServicesResult', 'GetPagesProjectsResultDeploymentConfigsPreviewVectorizeBindingsResult', 'GetPagesProjectsResultDeploymentConfigsProductionResult', 'GetPagesProjectsResultDeploymentConfigsProductionAiBindingsResult', 'GetPagesProjectsResultDeploymentConfigsProductionAnalyticsEngineDatasetsResult', 'GetPagesProjectsResultDeploymentConfigsProductionBrowsersResult', 'GetPagesProjectsResultDeploymentConfigsProductionD1DatabasesResult', 'GetPagesProjectsResultDeploymentConfigsProductionDurableObjectNamespacesResult', 'GetPagesProjectsResultDeploymentConfigsProductionEnvVarsResult', 'GetPagesProjectsResultDeploymentConfigsProductionHyperdriveBindingsResult', 'GetPagesProjectsResultDeploymentConfigsProductionKvNamespacesResult', 'GetPagesProjectsResultDeploymentConfigsProductionLimitsResult', 'GetPagesProjectsResultDeploymentConfigsProductionMtlsCertificatesResult', 'GetPagesProjectsResultDeploymentConfigsProductionPlacementResult', 'GetPagesProjectsResultDeploymentConfigsProductionQueueProducersResult', 'GetPagesProjectsResultDeploymentConfigsProductionR2BucketsResult', 'GetPagesProjectsResultDeploymentConfigsProductionServicesResult', 'GetPagesProjectsResultDeploymentConfigsProductionVectorizeBindingsResult', 'GetPagesProjectsResultLatestDeploymentResult', 'GetPagesProjectsResultLatestDeploymentBuildConfigResult', 'GetPagesProjectsResultLatestDeploymentDeploymentTriggerResult', 'GetPagesProjectsResultLatestDeploymentDeploymentTriggerMetadataResult', 'GetPagesProjectsResultLatestDeploymentEnvVarsResult', 'GetPagesProjectsResultLatestDeploymentLatestStageResult', 'GetPagesProjectsResultLatestDeploymentSourceResult', 'GetPagesProjectsResultLatestDeploymentSourceConfigResult', 'GetPagesProjectsResultLatestDeploymentStageResult', 'GetPagesProjectsResultSourceResult', 'GetPagesProjectsResultSourceConfigResult', 'GetPipelineSinkConfigResult', 'GetPipelineSinkConfigFileNamingResult', 'GetPipelineSinkConfigPartitioningResult', 'GetPipelineSinkConfigRollingPolicyResult', 'GetPipelineSinkFilterResult', 'GetPipelineSinkFormatResult', 'GetPipelineSinkSchemaResult', 'GetPipelineSinkSchemaFieldResult', 'GetPipelineSinksResultResult', 'GetPipelineSinksResultConfigResult', 'GetPipelineSinksResultConfigFileNamingResult', 'GetPipelineSinksResultConfigPartitioningResult', 'GetPipelineSinksResultConfigRollingPolicyResult', 'GetPipelineSinksResultFormatResult', 'GetPipelineSinksResultSchemaResult', 'GetPipelineSinksResultSchemaFieldResult', 'GetPipelineStreamFilterResult', 'GetPipelineStreamFormatResult', 'GetPipelineStreamHttpResult', 'GetPipelineStreamHttpCorsResult', 'GetPipelineStreamSchemaResult', 'GetPipelineStreamSchemaFieldResult', 'GetPipelineStreamWorkerBindingResult', 'GetPipelineStreamsResultResult', 'GetPipelineStreamsResultFormatResult', 'GetPipelineStreamsResultHttpResult', 'GetPipelineStreamsResultHttpCorsResult', 'GetPipelineStreamsResultSchemaResult', 'GetPipelineStreamsResultSchemaFieldResult', 'GetPipelineStreamsResultWorkerBindingResult', 'GetPipelineTableResult', 'GetPrecursorRuleResult', 'GetQueueConsumerResult', 'GetQueueConsumerSettingsResult', 'GetQueueConsumersResultResult', 'GetQueueConsumersResultSettingsResult', 'GetQueueProducerResult', 'GetQueueSettingsResult', 'GetQueuesResultResult', 'GetQueuesResultConsumerResult', 'GetQueuesResultConsumerSettingsResult', 'GetQueuesResultProducerResult', 'GetQueuesResultSettingsResult', 'GetR2BucketCorsRuleResult', 'GetR2BucketCorsRuleAllowedResult', 'GetR2BucketEventNotificationRuleResult', 'GetR2BucketLifecycleRuleResult', 'GetR2BucketLifecycleRuleAbortMultipartUploadsTransitionResult', 'GetR2BucketLifecycleRuleAbortMultipartUploadsTransitionConditionResult', 'GetR2BucketLifecycleRuleConditionsResult', 'GetR2BucketLifecycleRuleDeleteObjectsTransitionResult', 'GetR2BucketLifecycleRuleDeleteObjectsTransitionConditionResult', 'GetR2BucketLifecycleRuleStorageClassTransitionResult', 'GetR2BucketLifecycleRuleStorageClassTransitionConditionResult', 'GetR2BucketLockRuleResult', 'GetR2BucketLockRuleConditionResult', 'GetR2BucketSippyDestinationResult', 'GetR2BucketSippySourceResult', 'GetR2CustomDomainStatusResult', 'GetR2DataCatalogMaintenanceConfigResult', 'GetR2DataCatalogMaintenanceConfigCompactionResult', 'GetR2DataCatalogMaintenanceConfigSnapshotExpirationResult', 'GetRateLimitActionResult', 'GetRateLimitActionResponseResult', 'GetRateLimitBypassResult', 'GetRateLimitMatchResult', 'GetRateLimitMatchHeaderResult', 'GetRateLimitMatchRequestResult', 'GetRateLimitMatchResponseResult', 'GetRegionalHostnamesResultResult', 'GetResourceGroupMetaResult', 'GetResourceGroupScopeResult', 'GetResourceGroupScopeObjectResult', 'GetResourceGroupsResultResult', 'GetResourceGroupsResultMetaResult', 'GetResourceGroupsResultScopeResult', 'GetResourceGroupsResultScopeObjectResult', 'GetRulesetRuleResult', 'GetRulesetRuleActionParametersResult', 'GetRulesetRuleActionParametersAlgorithmResult', 'GetRulesetRuleActionParametersAutominifyResult', 'GetRulesetRuleActionParametersBrowserTtlResult', 'GetRulesetRuleActionParametersCacheKeyResult', 'GetRulesetRuleActionParametersCacheKeyCustomKeyResult', 'GetRulesetRuleActionParametersCacheKeyCustomKeyCookieResult', 'GetRulesetRuleActionParametersCacheKeyCustomKeyHeaderResult', 'GetRulesetRuleActionParametersCacheKeyCustomKeyHostResult', 'GetRulesetRuleActionParametersCacheKeyCustomKeyQueryStringResult', 'GetRulesetRuleActionParametersCacheKeyCustomKeyQueryStringExcludeResult', 'GetRulesetRuleActionParametersCacheKeyCustomKeyQueryStringIncludeResult', 'GetRulesetRuleActionParametersCacheKeyCustomKeyUserResult', 'GetRulesetRuleActionParametersCacheReserveResult', 'GetRulesetRuleActionParametersCookieFieldResult', 'GetRulesetRuleActionParametersEdgeTtlResult', 'GetRulesetRuleActionParametersEdgeTtlStatusCodeTtlResult', 'GetRulesetRuleActionParametersEdgeTtlStatusCodeTtlStatusCodeRangeResult', 'GetRulesetRuleActionParametersFromListResult', 'GetRulesetRuleActionParametersFromValueResult', 'GetRulesetRuleActionParametersFromValueTargetUrlResult', 'GetRulesetRuleActionParametersHeadersResult', 'GetRulesetRuleActionParametersImmutableResult', 'GetRulesetRuleActionParametersMatchedDataResult', 'GetRulesetRuleActionParametersMaxAgeResult', 'GetRulesetRuleActionParametersMustRevalidateResult', 'GetRulesetRuleActionParametersMustUnderstandResult', 'GetRulesetRuleActionParametersNoCacheResult', 'GetRulesetRuleActionParametersNoStoreResult', 'GetRulesetRuleActionParametersNoTransformResult', 'GetRulesetRuleActionParametersOriginResult', 'GetRulesetRuleActionParametersOriginRangeRequestsResult', 'GetRulesetRuleActionParametersOverridesResult', 'GetRulesetRuleActionParametersOverridesCategoryResult', 'GetRulesetRuleActionParametersOverridesRuleResult', 'GetRulesetRuleActionParametersPrivateResult', 'GetRulesetRuleActionParametersProxyRevalidateResult', 'GetRulesetRuleActionParametersPublicResult', 'GetRulesetRuleActionParametersRawResponseFieldResult', 'GetRulesetRuleActionParametersRequestFieldResult', 'GetRulesetRuleActionParametersResponseResult', 'GetRulesetRuleActionParametersResponseFieldResult', 'GetRulesetRuleActionParametersSMaxageResult', 'GetRulesetRuleActionParametersServeStaleResult', 'GetRulesetRuleActionParametersSniResult', 'GetRulesetRuleActionParametersStaleIfErrorResult', 'GetRulesetRuleActionParametersStaleWhileRevalidateResult', 'GetRulesetRuleActionParametersTransformedRequestFieldResult', 'GetRulesetRuleActionParametersUriResult', 'GetRulesetRuleActionParametersUriPathResult', 'GetRulesetRuleActionParametersUriQueryResult', 'GetRulesetRuleActionParametersVaryResult', 'GetRulesetRuleActionParametersVaryDefaultResult', 'GetRulesetRuleActionParametersVaryHeadersResult', 'GetRulesetRuleExposedCredentialCheckResult', 'GetRulesetRuleLoggingResult', 'GetRulesetRuleRatelimitResult', 'GetRulesetsResultResult', 'GetRulesetsRulesetResult', 'GetSchemaValidationOperationSettingsListResultResult', 'GetSchemaValidationSchemasFilterResult', 'GetSchemaValidationSchemasListResultResult', 'GetSecretsStoreFilterResult', 'GetSecretsStoreSecretFilterResult', 'GetSecretsStoreSecretsResultResult', 'GetSecretsStoresResultResult', 'GetShareFilterResult', 'GetShareRecipientResourceResult', 'GetShareRecipientsResultResult', 'GetShareRecipientsResultResourceResult', 'GetShareResourceResult', 'GetShareResourceFilterResult', 'GetShareResourcesResultResult', 'GetSharesResultResult', 'GetSharesResultResourceResult', 'GetSnippetListResultResult', 'GetSnippetRulesListResultResult', 'GetSnippetsListResultResult', 'GetSpectrumApplicationDnsResult', 'GetSpectrumApplicationEdgeIpsResult', 'GetSpectrumApplicationFilterResult', 'GetSpectrumApplicationOriginDnsResult', 'GetSpectrumApplicationsResultResult', 'GetSpectrumApplicationsResultDnsResult', 'GetSpectrumApplicationsResultEdgeIpsResult', 'GetSpectrumApplicationsResultOriginDnsResult', 'GetSpectrumProtocolsResultResult', 'GetSsoConnectorVerificationResult', 'GetSsoConnectorsResultResult', 'GetSsoConnectorsResultVerificationResult', 'GetStreamAudioTrackAudioResult', 'GetStreamInputResult', 'GetStreamLiveInputPlaybackResult', 'GetStreamLiveInputRecordingResult', 'GetStreamLiveInputRtmpsResult', 'GetStreamLiveInputRtmpsPlaybackResult', 'GetStreamLiveInputSrtResult', 'GetStreamLiveInputSrtPlaybackResult', 'GetStreamLiveInputWebRtcResult', 'GetStreamLiveInputWebRtcPlaybackResult', 'GetStreamPlaybackResult', 'GetStreamPublicDetailsResult', 'GetStreamStatusResult', 'GetStreamWatermarkResult', 'GetStreamWatermarksResultResult', 'GetStreamsResultResult', 'GetStreamsResultInputResult', 'GetStreamsResultPlaybackResult', 'GetStreamsResultPublicDetailsResult', 'GetStreamsResultStatusResult', 'GetStreamsResultWatermarkResult', 'GetTokenValidationConfigCredentialsResult', 'GetTokenValidationConfigCredentialsKeyResult', 'GetTokenValidationConfigsResultResult', 'GetTokenValidationConfigsResultCredentialsResult', 'GetTokenValidationConfigsResultCredentialsKeyResult', 'GetTokenValidationRulesFilterResult', 'GetTokenValidationRulesListResultResult', 'GetTokenValidationRulesListResultSelectorResult', 'GetTokenValidationRulesListResultSelectorExcludeResult', 'GetTokenValidationRulesListResultSelectorIncludeResult', 'GetTokenValidationRulesSelectorResult', 'GetTokenValidationRulesSelectorExcludeResult', 'GetTokenValidationRulesSelectorIncludeResult', 'GetTurnstileWidgetFilterResult', 'GetTurnstileWidgetsResultResult', 'GetUserAgentBlockingRuleConfigurationResult', 'GetUserAgentBlockingRuleFilterResult', 'GetUserAgentBlockingRulesResultResult', 'GetUserAgentBlockingRulesResultConfigurationResult', 'GetUserGroupFilterResult', 'GetUserGroupMembersMemberResult', 'GetUserGroupPolicyResult', 'GetUserGroupPolicyPermissionGroupResult', 'GetUserGroupPolicyPermissionGroupMetaResult', 'GetUserGroupPolicyResourceGroupResult', 'GetUserGroupPolicyResourceGroupMetaResult', 'GetUserGroupPolicyResourceGroupScopeResult', 'GetUserGroupPolicyResourceGroupScopeObjectResult', 'GetUserGroupsResultResult', 'GetUserGroupsResultPolicyResult', 'GetUserGroupsResultPolicyPermissionGroupResult', 'GetUserGroupsResultPolicyPermissionGroupMetaResult', 'GetUserGroupsResultPolicyResourceGroupResult', 'GetUserGroupsResultPolicyResourceGroupMetaResult', 'GetUserGroupsResultPolicyResourceGroupScopeResult', 'GetUserGroupsResultPolicyResourceGroupScopeObjectResult', 'GetUserOrganizationResult', 'GetVulnerabilityScannerCredentialSetsResultResult', 'GetVulnerabilityScannerCredentialsResultResult', 'GetVulnerabilityScannerTargetEnvironmentTargetResult', 'GetVulnerabilityScannerTargetEnvironmentsResultResult', 'GetVulnerabilityScannerTargetEnvironmentsResultTargetResult', 'GetWaitingRoomAdditionalRouteResult', 'GetWaitingRoomCookieAttributesResult', 'GetWaitingRoomEventsResultResult', 'GetWaitingRoomsResultResult', 'GetWaitingRoomsResultAdditionalRouteResult', 'GetWaitingRoomsResultCookieAttributesResult', 'GetWeb3HostnamesResultResult', 'GetWebAnalyticsSiteFilterResult', 'GetWebAnalyticsSiteRuleResult', 'GetWebAnalyticsSiteRulesetResult', 'GetWebAnalyticsSitesResultResult', 'GetWebAnalyticsSitesResultRuleResult', 'GetWebAnalyticsSitesResultRulesetResult', 'GetWorkerFilterResult', 'GetWorkerObservabilityResult', 'GetWorkerObservabilityIssuesResult', 'GetWorkerObservabilityLogsResult', 'GetWorkerObservabilityTracesResult', 'GetWorkerPreviewsBaseConfigResult', 'GetWorkerPreviewsBaseConfigCacheOptionsResult', 'GetWorkerPreviewsBaseConfigEnvResult', 'GetWorkerPreviewsBaseConfigLimitsResult', 'GetWorkerPreviewsBaseConfigObservabilityResult', 'GetWorkerPreviewsBaseConfigObservabilityIssuesResult', 'GetWorkerPreviewsBaseConfigObservabilityLogsResult', 'GetWorkerPreviewsBaseConfigObservabilityTracesResult', 'GetWorkerPreviewsBaseConfigPlacementResult', 'GetWorkerPreviewsBaseConfigPlacementTargetResult', 'GetWorkerPreviewsBaseConfigTailConsumerResult', 'GetWorkerReferencesResult', 'GetWorkerReferencesDispatchNamespaceOutboundResult', 'GetWorkerReferencesDomainResult', 'GetWorkerReferencesDurableObjectResult', 'GetWorkerReferencesQueueResult', 'GetWorkerReferencesWorkerResult', 'GetWorkerSubdomainResult', 'GetWorkerTailConsumerResult', 'GetWorkerVersionAnnotationsResult', 'GetWorkerVersionAssetsResult', 'GetWorkerVersionAssetsConfigResult', 'GetWorkerVersionBindingResult', 'GetWorkerVersionBindingOutboundResult', 'GetWorkerVersionBindingOutboundParamResult', 'GetWorkerVersionBindingOutboundWorkerResult', 'GetWorkerVersionBindingSimpleResult', 'GetWorkerVersionCacheOptionsResult', 'GetWorkerVersionContainerResult', 'GetWorkerVersionExportsResult', 'GetWorkerVersionExportsCacheResult', 'GetWorkerVersionLimitsResult', 'GetWorkerVersionMigrationsResult', 'GetWorkerVersionMigrationsRenamedClassResult', 'GetWorkerVersionMigrationsStepResult', 'GetWorkerVersionMigrationsStepRenamedClassResult', 'GetWorkerVersionMigrationsStepTransferredClassResult', 'GetWorkerVersionMigrationsTransferredClassResult', 'GetWorkerVersionModuleResult', 'GetWorkerVersionPackageDependencyResult', 'GetWorkerVersionPlacementResult', 'GetWorkerVersionPlacementTargetResult', 'GetWorkerVersionsResultResult', 'GetWorkerVersionsResultAnnotationsResult', 'GetWorkerVersionsResultAssetsResult', 'GetWorkerVersionsResultAssetsConfigResult', 'GetWorkerVersionsResultBindingResult', 'GetWorkerVersionsResultBindingOutboundResult', 'GetWorkerVersionsResultBindingOutboundParamResult', 'GetWorkerVersionsResultBindingOutboundWorkerResult', 'GetWorkerVersionsResultBindingSimpleResult', 'GetWorkerVersionsResultCacheOptionsResult', 'GetWorkerVersionsResultContainerResult', 'GetWorkerVersionsResultExportsResult', 'GetWorkerVersionsResultExportsCacheResult', 'GetWorkerVersionsResultLimitsResult', 'GetWorkerVersionsResultMigrationsResult', 'GetWorkerVersionsResultMigrationsRenamedClassResult', 'GetWorkerVersionsResultMigrationsStepResult', 'GetWorkerVersionsResultMigrationsStepRenamedClassResult', 'GetWorkerVersionsResultMigrationsStepTransferredClassResult', 'GetWorkerVersionsResultMigrationsTransferredClassResult', 'GetWorkerVersionsResultModuleResult', 'GetWorkerVersionsResultPackageDependencyResult', 'GetWorkerVersionsResultPlacementResult', 'GetWorkerVersionsResultPlacementTargetResult', 'GetWorkersCronTriggerScheduleResult', 'GetWorkersCustomDomainFilterResult', 'GetWorkersCustomDomainsResultResult', 'GetWorkersDeploymentAnnotationsResult', 'GetWorkersDeploymentCodeUpdateStrategyResult', 'GetWorkersDeploymentVersionResult', 'GetWorkersDeploymentsResultResult', 'GetWorkersDeploymentsResultDeploymentResult', 'GetWorkersDeploymentsResultDeploymentAnnotationsResult', 'GetWorkersDeploymentsResultDeploymentCodeUpdateStrategyResult', 'GetWorkersDeploymentsResultDeploymentVersionResult', 'GetWorkersForPlatformsDispatchNamespacesResultResult', 'GetWorkersKvNamespaceFilterResult', 'GetWorkersKvNamespacesResultResult', 'GetWorkersResultResult', 'GetWorkersResultObservabilityResult', 'GetWorkersResultObservabilityIssuesResult', 'GetWorkersResultObservabilityLogsResult', 'GetWorkersResultObservabilityTracesResult', 'GetWorkersResultPreviewsBaseConfigResult', 'GetWorkersResultPreviewsBaseConfigCacheOptionsResult', 'GetWorkersResultPreviewsBaseConfigEnvResult', 'GetWorkersResultPreviewsBaseConfigLimitsResult', 'GetWorkersResultPreviewsBaseConfigObservabilityResult', 'GetWorkersResultPreviewsBaseConfigObservabilityIssuesResult', 'GetWorkersResultPreviewsBaseConfigObservabilityLogsResult', 'GetWorkersResultPreviewsBaseConfigObservabilityTracesResult', 'GetWorkersResultPreviewsBaseConfigPlacementResult', 'GetWorkersResultPreviewsBaseConfigPlacementTargetResult', 'GetWorkersResultPreviewsBaseConfigTailConsumerResult', 'GetWorkersResultReferencesResult', 'GetWorkersResultReferencesDispatchNamespaceOutboundResult', 'GetWorkersResultReferencesDomainResult', 'GetWorkersResultReferencesDurableObjectResult', 'GetWorkersResultReferencesQueueResult', 'GetWorkersResultReferencesWorkerResult', 'GetWorkersResultSubdomainResult', 'GetWorkersResultTailConsumerResult', 'GetWorkersRoutesResultResult', 'GetWorkersScriptFilterResult', 'GetWorkersScriptsResultResult', 'GetWorkersScriptsResultCacheOptionsResult', 'GetWorkersScriptsResultExportsResult', 'GetWorkersScriptsResultExportsCacheResult', 'GetWorkersScriptsResultNamedHandlerResult', 'GetWorkersScriptsResultObservabilityResult', 'GetWorkersScriptsResultObservabilityIssuesResult', 'GetWorkersScriptsResultObservabilityLogsResult', 'GetWorkersScriptsResultObservabilityTracesResult', 'GetWorkersScriptsResultPlacementResult', 'GetWorkersScriptsResultPlacementTargetResult', 'GetWorkersScriptsResultRouteResult', 'GetWorkersScriptsResultTailConsumerResult', 'GetWorkflowFilterResult', 'GetWorkflowScheduleResult', 'GetWorkflowsResultResult', 'GetWorkflowsResultScheduleResult', 'GetZeroTrustAccessAiControlsMcpPortalFilterResult', 'GetZeroTrustAccessAiControlsMcpPortalServerResult', 'GetZeroTrustAccessAiControlsMcpPortalServerAuthConfigSummaryResult', 'GetZeroTrustAccessAiControlsMcpPortalServerAuthConfigSummaryConfigResult', 'GetZeroTrustAccessAiControlsMcpPortalServerAuthConfigSummaryRegistrationInfoResult', 'GetZeroTrustAccessAiControlsMcpPortalServerErrorDetailsResult', 'GetZeroTrustAccessAiControlsMcpPortalServerUpdatedPromptResult', 'GetZeroTrustAccessAiControlsMcpPortalServerUpdatedToolResult', 'GetZeroTrustAccessAiControlsMcpPortalsResultResult', 'GetZeroTrustAccessAiControlsMcpPortalsResultServerResult', 'GetZeroTrustAccessAiControlsMcpPortalsResultServerAuthConfigSummaryResult', 'GetZeroTrustAccessAiControlsMcpPortalsResultServerAuthConfigSummaryConfigResult', 'GetZeroTrustAccessAiControlsMcpPortalsResultServerAuthConfigSummaryRegistrationInfoResult', 'GetZeroTrustAccessAiControlsMcpPortalsResultServerErrorDetailsResult', 'GetZeroTrustAccessAiControlsMcpPortalsResultServerUpdatedPromptResult', 'GetZeroTrustAccessAiControlsMcpPortalsResultServerUpdatedToolResult', 'GetZeroTrustAccessAiControlsMcpServerAuthConfigSummaryResult', 'GetZeroTrustAccessAiControlsMcpServerAuthConfigSummaryConfigResult', 'GetZeroTrustAccessAiControlsMcpServerAuthConfigSummaryRegistrationInfoResult', 'GetZeroTrustAccessAiControlsMcpServerErrorDetailsResult', 'GetZeroTrustAccessAiControlsMcpServerFilterResult', 'GetZeroTrustAccessAiControlsMcpServerUpdatedPromptResult', 'GetZeroTrustAccessAiControlsMcpServerUpdatedToolResult', 'GetZeroTrustAccessAiControlsMcpServersResultResult', 'GetZeroTrustAccessAiControlsMcpServersResultAuthConfigSummaryResult', 'GetZeroTrustAccessAiControlsMcpServersResultAuthConfigSummaryConfigResult', 'GetZeroTrustAccessAiControlsMcpServersResultAuthConfigSummaryRegistrationInfoResult', 'GetZeroTrustAccessAiControlsMcpServersResultErrorDetailsResult', 'GetZeroTrustAccessAiControlsMcpServersResultUpdatedPromptResult', 'GetZeroTrustAccessAiControlsMcpServersResultUpdatedToolResult', 'GetZeroTrustAccessApplicationCorsHeadersResult', 'GetZeroTrustAccessApplicationDestinationResult', 'GetZeroTrustAccessApplicationFilterResult', 'GetZeroTrustAccessApplicationFooterLinkResult', 'GetZeroTrustAccessApplicationLandingPageDesignResult', 'GetZeroTrustAccessApplicationMfaConfigResult', 'GetZeroTrustAccessApplicationPolicyResult', 'GetZeroTrustAccessApplicationPolicyApprovalGroupResult', 'GetZeroTrustAccessApplicationPolicyConnectionRulesResult', 'GetZeroTrustAccessApplicationPolicyConnectionRulesSshResult', 'GetZeroTrustAccessApplicationPolicyExcludeResult', 'GetZeroTrustAccessApplicationPolicyExcludeAnyValidServiceTokenResult', 'GetZeroTrustAccessApplicationPolicyExcludeAuthContextResult', 'GetZeroTrustAccessApplicationPolicyExcludeAuthMethodResult', 'GetZeroTrustAccessApplicationPolicyExcludeAzureAdResult', 'GetZeroTrustAccessApplicationPolicyExcludeCertificateResult', 'GetZeroTrustAccessApplicationPolicyExcludeCommonNameResult', 'GetZeroTrustAccessApplicationPolicyExcludeDevicePostureResult', 'GetZeroTrustAccessApplicationPolicyExcludeEmailResult', 'GetZeroTrustAccessApplicationPolicyExcludeEmailDomainResult', 'GetZeroTrustAccessApplicationPolicyExcludeEmailListResult', 'GetZeroTrustAccessApplicationPolicyExcludeEveryoneResult', 'GetZeroTrustAccessApplicationPolicyExcludeExternalEvaluationResult', 'GetZeroTrustAccessApplicationPolicyExcludeGeoResult', 'GetZeroTrustAccessApplicationPolicyExcludeGithubOrganizationResult', 'GetZeroTrustAccessApplicationPolicyExcludeGroupResult', 'GetZeroTrustAccessApplicationPolicyExcludeGsuiteResult', 'GetZeroTrustAccessApplicationPolicyExcludeIpResult', 'GetZeroTrustAccessApplicationPolicyExcludeIpListResult', 'GetZeroTrustAccessApplicationPolicyExcludeLinkedAppTokenResult', 'GetZeroTrustAccessApplicationPolicyExcludeLoginMethodResult', 'GetZeroTrustAccessApplicationPolicyExcludeOidcResult', 'GetZeroTrustAccessApplicationPolicyExcludeOktaResult', 'GetZeroTrustAccessApplicationPolicyExcludeSamlResult', 'GetZeroTrustAccessApplicationPolicyExcludeServiceTokenResult', 'GetZeroTrustAccessApplicationPolicyIncludeResult', 'GetZeroTrustAccessApplicationPolicyIncludeAnyValidServiceTokenResult', 'GetZeroTrustAccessApplicationPolicyIncludeAuthContextResult', 'GetZeroTrustAccessApplicationPolicyIncludeAuthMethodResult', 'GetZeroTrustAccessApplicationPolicyIncludeAzureAdResult', 'GetZeroTrustAccessApplicationPolicyIncludeCertificateResult', 'GetZeroTrustAccessApplicationPolicyIncludeCommonNameResult', 'GetZeroTrustAccessApplicationPolicyIncludeDevicePostureResult', 'GetZeroTrustAccessApplicationPolicyIncludeEmailResult', 'GetZeroTrustAccessApplicationPolicyIncludeEmailDomainResult', 'GetZeroTrustAccessApplicationPolicyIncludeEmailListResult', 'GetZeroTrustAccessApplicationPolicyIncludeEveryoneResult', 'GetZeroTrustAccessApplicationPolicyIncludeExternalEvaluationResult', 'GetZeroTrustAccessApplicationPolicyIncludeGeoResult', 'GetZeroTrustAccessApplicationPolicyIncludeGithubOrganizationResult', 'GetZeroTrustAccessApplicationPolicyIncludeGroupResult', 'GetZeroTrustAccessApplicationPolicyIncludeGsuiteResult', 'GetZeroTrustAccessApplicationPolicyIncludeIpResult', 'GetZeroTrustAccessApplicationPolicyIncludeIpListResult', 'GetZeroTrustAccessApplicationPolicyIncludeLinkedAppTokenResult', 'GetZeroTrustAccessApplicationPolicyIncludeLoginMethodResult', 'GetZeroTrustAccessApplicationPolicyIncludeOidcResult', 'GetZeroTrustAccessApplicationPolicyIncludeOktaResult', 'GetZeroTrustAccessApplicationPolicyIncludeSamlResult', 'GetZeroTrustAccessApplicationPolicyIncludeServiceTokenResult', 'GetZeroTrustAccessApplicationPolicyMfaConfigResult', 'GetZeroTrustAccessApplicationPolicyRequireResult', 'GetZeroTrustAccessApplicationPolicyRequireAnyValidServiceTokenResult', 'GetZeroTrustAccessApplicationPolicyRequireAuthContextResult', 'GetZeroTrustAccessApplicationPolicyRequireAuthMethodResult', 'GetZeroTrustAccessApplicationPolicyRequireAzureAdResult', 'GetZeroTrustAccessApplicationPolicyRequireCertificateResult', 'GetZeroTrustAccessApplicationPolicyRequireCommonNameResult', 'GetZeroTrustAccessApplicationPolicyRequireDevicePostureResult', 'GetZeroTrustAccessApplicationPolicyRequireEmailResult', 'GetZeroTrustAccessApplicationPolicyRequireEmailDomainResult', 'GetZeroTrustAccessApplicationPolicyRequireEmailListResult', 'GetZeroTrustAccessApplicationPolicyRequireEveryoneResult', 'GetZeroTrustAccessApplicationPolicyRequireExternalEvaluationResult', 'GetZeroTrustAccessApplicationPolicyRequireGeoResult', 'GetZeroTrustAccessApplicationPolicyRequireGithubOrganizationResult', 'GetZeroTrustAccessApplicationPolicyRequireGroupResult', 'GetZeroTrustAccessApplicationPolicyRequireGsuiteResult', 'GetZeroTrustAccessApplicationPolicyRequireIpResult', 'GetZeroTrustAccessApplicationPolicyRequireIpListResult', 'GetZeroTrustAccessApplicationPolicyRequireLinkedAppTokenResult', 'GetZeroTrustAccessApplicationPolicyRequireLoginMethodResult', 'GetZeroTrustAccessApplicationPolicyRequireOidcResult', 'GetZeroTrustAccessApplicationPolicyRequireOktaResult', 'GetZeroTrustAccessApplicationPolicyRequireSamlResult', 'GetZeroTrustAccessApplicationPolicyRequireServiceTokenResult', 'GetZeroTrustAccessApplicationSaasAppResult', 'GetZeroTrustAccessApplicationSaasAppCustomAttributeResult', 'GetZeroTrustAccessApplicationSaasAppCustomAttributeSourceResult', 'GetZeroTrustAccessApplicationSaasAppCustomAttributeSourceNameByIdpResult', 'GetZeroTrustAccessApplicationSaasAppCustomClaimResult', 'GetZeroTrustAccessApplicationSaasAppCustomClaimSourceResult', 'GetZeroTrustAccessApplicationSaasAppHybridAndImplicitOptionsResult', 'GetZeroTrustAccessApplicationSaasAppRefreshTokenOptionsResult', 'GetZeroTrustAccessApplicationScimConfigResult', 'GetZeroTrustAccessApplicationScimConfigAuthenticationResult', 'GetZeroTrustAccessApplicationScimConfigMappingResult', 'GetZeroTrustAccessApplicationScimConfigMappingOperationsResult', 'GetZeroTrustAccessApplicationTargetCriteriaResult', 'GetZeroTrustAccessApplicationTargetCriteriaExcludeResult', 'GetZeroTrustAccessApplicationTargetCriteriaExcludeTargetAttributesResult', 'GetZeroTrustAccessApplicationTargetCriteriaIncludeResult', 'GetZeroTrustAccessApplicationTargetCriteriaIncludeTargetAttributesResult', 'GetZeroTrustAccessApplicationTargetCriteriaRequireResult', 'GetZeroTrustAccessApplicationTargetCriteriaRequireTargetAttributesResult', 'GetZeroTrustAccessApplicationsResultResult', 'GetZeroTrustAccessApplicationsResultCorsHeadersResult', 'GetZeroTrustAccessApplicationsResultDestinationResult', 'GetZeroTrustAccessApplicationsResultFooterLinkResult', 'GetZeroTrustAccessApplicationsResultLandingPageDesignResult', 'GetZeroTrustAccessApplicationsResultMfaConfigResult', 'GetZeroTrustAccessApplicationsResultPolicyResult', 'GetZeroTrustAccessApplicationsResultPolicyApprovalGroupResult', 'GetZeroTrustAccessApplicationsResultPolicyConnectionRulesResult', 'GetZeroTrustAccessApplicationsResultPolicyConnectionRulesSshResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeAnyValidServiceTokenResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeAuthContextResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeAuthMethodResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeAzureAdResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeCertificateResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeCommonNameResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeDevicePostureResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeEmailResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeEmailDomainResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeEmailListResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeEveryoneResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeExternalEvaluationResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeGeoResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeGithubOrganizationResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeGroupResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeGsuiteResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeIpResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeIpListResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeLinkedAppTokenResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeLoginMethodResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeOidcResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeOktaResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeSamlResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeServiceTokenResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeAnyValidServiceTokenResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeAuthContextResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeAuthMethodResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeAzureAdResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeCertificateResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeCommonNameResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeDevicePostureResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeEmailResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeEmailDomainResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeEmailListResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeEveryoneResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeExternalEvaluationResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeGeoResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeGithubOrganizationResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeGroupResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeGsuiteResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeIpResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeIpListResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeLinkedAppTokenResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeLoginMethodResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeOidcResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeOktaResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeSamlResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeServiceTokenResult', 'GetZeroTrustAccessApplicationsResultPolicyMfaConfigResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireAnyValidServiceTokenResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireAuthContextResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireAuthMethodResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireAzureAdResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireCertificateResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireCommonNameResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireDevicePostureResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireEmailResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireEmailDomainResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireEmailListResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireEveryoneResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireExternalEvaluationResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireGeoResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireGithubOrganizationResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireGroupResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireGsuiteResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireIpResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireIpListResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireLinkedAppTokenResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireLoginMethodResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireOidcResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireOktaResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireSamlResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireServiceTokenResult', 'GetZeroTrustAccessApplicationsResultSaasAppResult', 'GetZeroTrustAccessApplicationsResultSaasAppCustomAttributeResult', 'GetZeroTrustAccessApplicationsResultSaasAppCustomAttributeSourceResult', 'GetZeroTrustAccessApplicationsResultSaasAppCustomAttributeSourceNameByIdpResult', 'GetZeroTrustAccessApplicationsResultSaasAppCustomClaimResult', 'GetZeroTrustAccessApplicationsResultSaasAppCustomClaimSourceResult', 'GetZeroTrustAccessApplicationsResultSaasAppHybridAndImplicitOptionsResult', 'GetZeroTrustAccessApplicationsResultSaasAppRefreshTokenOptionsResult', 'GetZeroTrustAccessApplicationsResultScimConfigResult', 'GetZeroTrustAccessApplicationsResultScimConfigAuthenticationResult', 'GetZeroTrustAccessApplicationsResultScimConfigMappingResult', 'GetZeroTrustAccessApplicationsResultScimConfigMappingOperationsResult', 'GetZeroTrustAccessApplicationsResultTargetCriteriaResult', 'GetZeroTrustAccessApplicationsResultTargetCriteriaExcludeResult', 'GetZeroTrustAccessApplicationsResultTargetCriteriaExcludeTargetAttributesResult', 'GetZeroTrustAccessApplicationsResultTargetCriteriaIncludeResult', 'GetZeroTrustAccessApplicationsResultTargetCriteriaIncludeTargetAttributesResult', 'GetZeroTrustAccessApplicationsResultTargetCriteriaRequireResult', 'GetZeroTrustAccessApplicationsResultTargetCriteriaRequireTargetAttributesResult', 'GetZeroTrustAccessCustomPagesResultResult', 'GetZeroTrustAccessCustomPagesResultWarningResult', 'GetZeroTrustAccessGroupExcludeResult', 'GetZeroTrustAccessGroupExcludeAnyValidServiceTokenResult', 'GetZeroTrustAccessGroupExcludeAuthContextResult', 'GetZeroTrustAccessGroupExcludeAuthMethodResult', 'GetZeroTrustAccessGroupExcludeAzureAdResult', 'GetZeroTrustAccessGroupExcludeCertificateResult', 'GetZeroTrustAccessGroupExcludeCloudflareAccountMemberResult', 'GetZeroTrustAccessGroupExcludeCommonNameResult', 'GetZeroTrustAccessGroupExcludeDevicePostureResult', 'GetZeroTrustAccessGroupExcludeEmailResult', 'GetZeroTrustAccessGroupExcludeEmailDomainResult', 'GetZeroTrustAccessGroupExcludeEmailListResult', 'GetZeroTrustAccessGroupExcludeEveryoneResult', 'GetZeroTrustAccessGroupExcludeExternalEvaluationResult', 'GetZeroTrustAccessGroupExcludeGeoResult', 'GetZeroTrustAccessGroupExcludeGithubOrganizationResult', 'GetZeroTrustAccessGroupExcludeGroupResult', 'GetZeroTrustAccessGroupExcludeGsuiteResult', 'GetZeroTrustAccessGroupExcludeIpResult', 'GetZeroTrustAccessGroupExcludeIpListResult', 'GetZeroTrustAccessGroupExcludeLinkedAppTokenResult', 'GetZeroTrustAccessGroupExcludeLoginMethodResult', 'GetZeroTrustAccessGroupExcludeOidcResult', 'GetZeroTrustAccessGroupExcludeOktaResult', 'GetZeroTrustAccessGroupExcludeSamlResult', 'GetZeroTrustAccessGroupExcludeServiceTokenResult', 'GetZeroTrustAccessGroupExcludeServiceTokenTagResult', 'GetZeroTrustAccessGroupExcludeUserRiskScoreResult', 'GetZeroTrustAccessGroupFilterResult', 'GetZeroTrustAccessGroupIncludeResult', 'GetZeroTrustAccessGroupIncludeAnyValidServiceTokenResult', 'GetZeroTrustAccessGroupIncludeAuthContextResult', 'GetZeroTrustAccessGroupIncludeAuthMethodResult', 'GetZeroTrustAccessGroupIncludeAzureAdResult', 'GetZeroTrustAccessGroupIncludeCertificateResult', 'GetZeroTrustAccessGroupIncludeCloudflareAccountMemberResult', 'GetZeroTrustAccessGroupIncludeCommonNameResult', 'GetZeroTrustAccessGroupIncludeDevicePostureResult', 'GetZeroTrustAccessGroupIncludeEmailResult', 'GetZeroTrustAccessGroupIncludeEmailDomainResult', 'GetZeroTrustAccessGroupIncludeEmailListResult', 'GetZeroTrustAccessGroupIncludeEveryoneResult', 'GetZeroTrustAccessGroupIncludeExternalEvaluationResult', 'GetZeroTrustAccessGroupIncludeGeoResult', 'GetZeroTrustAccessGroupIncludeGithubOrganizationResult', 'GetZeroTrustAccessGroupIncludeGroupResult', 'GetZeroTrustAccessGroupIncludeGsuiteResult', 'GetZeroTrustAccessGroupIncludeIpResult', 'GetZeroTrustAccessGroupIncludeIpListResult', 'GetZeroTrustAccessGroupIncludeLinkedAppTokenResult', 'GetZeroTrustAccessGroupIncludeLoginMethodResult', 'GetZeroTrustAccessGroupIncludeOidcResult', 'GetZeroTrustAccessGroupIncludeOktaResult', 'GetZeroTrustAccessGroupIncludeSamlResult', 'GetZeroTrustAccessGroupIncludeServiceTokenResult', 'GetZeroTrustAccessGroupIncludeServiceTokenTagResult', 'GetZeroTrustAccessGroupIncludeUserRiskScoreResult', 'GetZeroTrustAccessGroupIsDefaultResult', 'GetZeroTrustAccessGroupIsDefaultAnyValidServiceTokenResult', 'GetZeroTrustAccessGroupIsDefaultAuthContextResult', 'GetZeroTrustAccessGroupIsDefaultAuthMethodResult', 'GetZeroTrustAccessGroupIsDefaultAzureAdResult', 'GetZeroTrustAccessGroupIsDefaultCertificateResult', 'GetZeroTrustAccessGroupIsDefaultCloudflareAccountMemberResult', 'GetZeroTrustAccessGroupIsDefaultCommonNameResult', 'GetZeroTrustAccessGroupIsDefaultDevicePostureResult', 'GetZeroTrustAccessGroupIsDefaultEmailResult', 'GetZeroTrustAccessGroupIsDefaultEmailDomainResult', 'GetZeroTrustAccessGroupIsDefaultEmailListResult', 'GetZeroTrustAccessGroupIsDefaultEveryoneResult', 'GetZeroTrustAccessGroupIsDefaultExternalEvaluationResult', 'GetZeroTrustAccessGroupIsDefaultGeoResult', 'GetZeroTrustAccessGroupIsDefaultGithubOrganizationResult', 'GetZeroTrustAccessGroupIsDefaultGroupResult', 'GetZeroTrustAccessGroupIsDefaultGsuiteResult', 'GetZeroTrustAccessGroupIsDefaultIpResult', 'GetZeroTrustAccessGroupIsDefaultIpListResult', 'GetZeroTrustAccessGroupIsDefaultLinkedAppTokenResult', 'GetZeroTrustAccessGroupIsDefaultLoginMethodResult', 'GetZeroTrustAccessGroupIsDefaultOidcResult', 'GetZeroTrustAccessGroupIsDefaultOktaResult', 'GetZeroTrustAccessGroupIsDefaultSamlResult', 'GetZeroTrustAccessGroupIsDefaultServiceTokenResult', 'GetZeroTrustAccessGroupIsDefaultServiceTokenTagResult', 'GetZeroTrustAccessGroupIsDefaultUserRiskScoreResult', 'GetZeroTrustAccessGroupRequireResult', 'GetZeroTrustAccessGroupRequireAnyValidServiceTokenResult', 'GetZeroTrustAccessGroupRequireAuthContextResult', 'GetZeroTrustAccessGroupRequireAuthMethodResult', 'GetZeroTrustAccessGroupRequireAzureAdResult', 'GetZeroTrustAccessGroupRequireCertificateResult', 'GetZeroTrustAccessGroupRequireCloudflareAccountMemberResult', 'GetZeroTrustAccessGroupRequireCommonNameResult', 'GetZeroTrustAccessGroupRequireDevicePostureResult', 'GetZeroTrustAccessGroupRequireEmailResult', 'GetZeroTrustAccessGroupRequireEmailDomainResult', 'GetZeroTrustAccessGroupRequireEmailListResult', 'GetZeroTrustAccessGroupRequireEveryoneResult', 'GetZeroTrustAccessGroupRequireExternalEvaluationResult', 'GetZeroTrustAccessGroupRequireGeoResult', 'GetZeroTrustAccessGroupRequireGithubOrganizationResult', 'GetZeroTrustAccessGroupRequireGroupResult', 'GetZeroTrustAccessGroupRequireGsuiteResult', 'GetZeroTrustAccessGroupRequireIpResult', 'GetZeroTrustAccessGroupRequireIpListResult', 'GetZeroTrustAccessGroupRequireLinkedAppTokenResult', 'GetZeroTrustAccessGroupRequireLoginMethodResult', 'GetZeroTrustAccessGroupRequireOidcResult', 'GetZeroTrustAccessGroupRequireOktaResult', 'GetZeroTrustAccessGroupRequireSamlResult', 'GetZeroTrustAccessGroupRequireServiceTokenResult', 'GetZeroTrustAccessGroupRequireServiceTokenTagResult', 'GetZeroTrustAccessGroupRequireUserRiskScoreResult', 'GetZeroTrustAccessGroupsResultResult', 'GetZeroTrustAccessGroupsResultExcludeResult', 'GetZeroTrustAccessGroupsResultExcludeAnyValidServiceTokenResult', 'GetZeroTrustAccessGroupsResultExcludeAuthContextResult', 'GetZeroTrustAccessGroupsResultExcludeAuthMethodResult', 'GetZeroTrustAccessGroupsResultExcludeAzureAdResult', 'GetZeroTrustAccessGroupsResultExcludeCertificateResult', 'GetZeroTrustAccessGroupsResultExcludeCloudflareAccountMemberResult', 'GetZeroTrustAccessGroupsResultExcludeCommonNameResult', 'GetZeroTrustAccessGroupsResultExcludeDevicePostureResult', 'GetZeroTrustAccessGroupsResultExcludeEmailResult', 'GetZeroTrustAccessGroupsResultExcludeEmailDomainResult', 'GetZeroTrustAccessGroupsResultExcludeEmailListResult', 'GetZeroTrustAccessGroupsResultExcludeEveryoneResult', 'GetZeroTrustAccessGroupsResultExcludeExternalEvaluationResult', 'GetZeroTrustAccessGroupsResultExcludeGeoResult', 'GetZeroTrustAccessGroupsResultExcludeGithubOrganizationResult', 'GetZeroTrustAccessGroupsResultExcludeGroupResult', 'GetZeroTrustAccessGroupsResultExcludeGsuiteResult', 'GetZeroTrustAccessGroupsResultExcludeIpResult', 'GetZeroTrustAccessGroupsResultExcludeIpListResult', 'GetZeroTrustAccessGroupsResultExcludeLinkedAppTokenResult', 'GetZeroTrustAccessGroupsResultExcludeLoginMethodResult', 'GetZeroTrustAccessGroupsResultExcludeOidcResult', 'GetZeroTrustAccessGroupsResultExcludeOktaResult', 'GetZeroTrustAccessGroupsResultExcludeSamlResult', 'GetZeroTrustAccessGroupsResultExcludeServiceTokenResult', 'GetZeroTrustAccessGroupsResultExcludeServiceTokenTagResult', 'GetZeroTrustAccessGroupsResultExcludeUserRiskScoreResult', 'GetZeroTrustAccessGroupsResultIncludeResult', 'GetZeroTrustAccessGroupsResultIncludeAnyValidServiceTokenResult', 'GetZeroTrustAccessGroupsResultIncludeAuthContextResult', 'GetZeroTrustAccessGroupsResultIncludeAuthMethodResult', 'GetZeroTrustAccessGroupsResultIncludeAzureAdResult', 'GetZeroTrustAccessGroupsResultIncludeCertificateResult', 'GetZeroTrustAccessGroupsResultIncludeCloudflareAccountMemberResult', 'GetZeroTrustAccessGroupsResultIncludeCommonNameResult', 'GetZeroTrustAccessGroupsResultIncludeDevicePostureResult', 'GetZeroTrustAccessGroupsResultIncludeEmailResult', 'GetZeroTrustAccessGroupsResultIncludeEmailDomainResult', 'GetZeroTrustAccessGroupsResultIncludeEmailListResult', 'GetZeroTrustAccessGroupsResultIncludeEveryoneResult', 'GetZeroTrustAccessGroupsResultIncludeExternalEvaluationResult', 'GetZeroTrustAccessGroupsResultIncludeGeoResult', 'GetZeroTrustAccessGroupsResultIncludeGithubOrganizationResult', 'GetZeroTrustAccessGroupsResultIncludeGroupResult', 'GetZeroTrustAccessGroupsResultIncludeGsuiteResult', 'GetZeroTrustAccessGroupsResultIncludeIpResult', 'GetZeroTrustAccessGroupsResultIncludeIpListResult', 'GetZeroTrustAccessGroupsResultIncludeLinkedAppTokenResult', 'GetZeroTrustAccessGroupsResultIncludeLoginMethodResult', 'GetZeroTrustAccessGroupsResultIncludeOidcResult', 'GetZeroTrustAccessGroupsResultIncludeOktaResult', 'GetZeroTrustAccessGroupsResultIncludeSamlResult', 'GetZeroTrustAccessGroupsResultIncludeServiceTokenResult', 'GetZeroTrustAccessGroupsResultIncludeServiceTokenTagResult', 'GetZeroTrustAccessGroupsResultIncludeUserRiskScoreResult', 'GetZeroTrustAccessGroupsResultIsDefaultResult', 'GetZeroTrustAccessGroupsResultIsDefaultAnyValidServiceTokenResult', 'GetZeroTrustAccessGroupsResultIsDefaultAuthContextResult', 'GetZeroTrustAccessGroupsResultIsDefaultAuthMethodResult', 'GetZeroTrustAccessGroupsResultIsDefaultAzureAdResult', 'GetZeroTrustAccessGroupsResultIsDefaultCertificateResult', 'GetZeroTrustAccessGroupsResultIsDefaultCloudflareAccountMemberResult', 'GetZeroTrustAccessGroupsResultIsDefaultCommonNameResult', 'GetZeroTrustAccessGroupsResultIsDefaultDevicePostureResult', 'GetZeroTrustAccessGroupsResultIsDefaultEmailResult', 'GetZeroTrustAccessGroupsResultIsDefaultEmailDomainResult', 'GetZeroTrustAccessGroupsResultIsDefaultEmailListResult', 'GetZeroTrustAccessGroupsResultIsDefaultEveryoneResult', 'GetZeroTrustAccessGroupsResultIsDefaultExternalEvaluationResult', 'GetZeroTrustAccessGroupsResultIsDefaultGeoResult', 'GetZeroTrustAccessGroupsResultIsDefaultGithubOrganizationResult', 'GetZeroTrustAccessGroupsResultIsDefaultGroupResult', 'GetZeroTrustAccessGroupsResultIsDefaultGsuiteResult', 'GetZeroTrustAccessGroupsResultIsDefaultIpResult', 'GetZeroTrustAccessGroupsResultIsDefaultIpListResult', 'GetZeroTrustAccessGroupsResultIsDefaultLinkedAppTokenResult', 'GetZeroTrustAccessGroupsResultIsDefaultLoginMethodResult', 'GetZeroTrustAccessGroupsResultIsDefaultOidcResult', 'GetZeroTrustAccessGroupsResultIsDefaultOktaResult', 'GetZeroTrustAccessGroupsResultIsDefaultSamlResult', 'GetZeroTrustAccessGroupsResultIsDefaultServiceTokenResult', 'GetZeroTrustAccessGroupsResultIsDefaultServiceTokenTagResult', 'GetZeroTrustAccessGroupsResultIsDefaultUserRiskScoreResult', 'GetZeroTrustAccessGroupsResultRequireResult', 'GetZeroTrustAccessGroupsResultRequireAnyValidServiceTokenResult', 'GetZeroTrustAccessGroupsResultRequireAuthContextResult', 'GetZeroTrustAccessGroupsResultRequireAuthMethodResult', 'GetZeroTrustAccessGroupsResultRequireAzureAdResult', 'GetZeroTrustAccessGroupsResultRequireCertificateResult', 'GetZeroTrustAccessGroupsResultRequireCloudflareAccountMemberResult', 'GetZeroTrustAccessGroupsResultRequireCommonNameResult', 'GetZeroTrustAccessGroupsResultRequireDevicePostureResult', 'GetZeroTrustAccessGroupsResultRequireEmailResult', 'GetZeroTrustAccessGroupsResultRequireEmailDomainResult', 'GetZeroTrustAccessGroupsResultRequireEmailListResult', 'GetZeroTrustAccessGroupsResultRequireEveryoneResult', 'GetZeroTrustAccessGroupsResultRequireExternalEvaluationResult', 'GetZeroTrustAccessGroupsResultRequireGeoResult', 'GetZeroTrustAccessGroupsResultRequireGithubOrganizationResult', 'GetZeroTrustAccessGroupsResultRequireGroupResult', 'GetZeroTrustAccessGroupsResultRequireGsuiteResult', 'GetZeroTrustAccessGroupsResultRequireIpResult', 'GetZeroTrustAccessGroupsResultRequireIpListResult', 'GetZeroTrustAccessGroupsResultRequireLinkedAppTokenResult', 'GetZeroTrustAccessGroupsResultRequireLoginMethodResult', 'GetZeroTrustAccessGroupsResultRequireOidcResult', 'GetZeroTrustAccessGroupsResultRequireOktaResult', 'GetZeroTrustAccessGroupsResultRequireSamlResult', 'GetZeroTrustAccessGroupsResultRequireServiceTokenResult', 'GetZeroTrustAccessGroupsResultRequireServiceTokenTagResult', 'GetZeroTrustAccessGroupsResultRequireUserRiskScoreResult', 'GetZeroTrustAccessIdentityProviderConfigResult', 'GetZeroTrustAccessIdentityProviderConfigHeaderAttributeResult', 'GetZeroTrustAccessIdentityProviderFilterResult', 'GetZeroTrustAccessIdentityProviderSamlCertificateSetResult', 'GetZeroTrustAccessIdentityProviderSamlCertificateSetCurrentCertificateResult', 'GetZeroTrustAccessIdentityProviderScimConfigResult', 'GetZeroTrustAccessIdentityProvidersResultResult', 'GetZeroTrustAccessIdentityProvidersResultConfigResult', 'GetZeroTrustAccessIdentityProvidersResultConfigHeaderAttributeResult', 'GetZeroTrustAccessIdentityProvidersResultSamlCertificateSetResult', 'GetZeroTrustAccessIdentityProvidersResultSamlCertificateSetCurrentCertificateResult', 'GetZeroTrustAccessIdentityProvidersResultScimConfigResult', 'GetZeroTrustAccessInfrastructureTargetFilterResult', 'GetZeroTrustAccessInfrastructureTargetIpResult', 'GetZeroTrustAccessInfrastructureTargetIpIpv4Result', 'GetZeroTrustAccessInfrastructureTargetIpIpv6Result', 'GetZeroTrustAccessInfrastructureTargetsResultResult', 'GetZeroTrustAccessInfrastructureTargetsResultIpResult', 'GetZeroTrustAccessInfrastructureTargetsResultIpIpv4Result', 'GetZeroTrustAccessInfrastructureTargetsResultIpIpv6Result', 'GetZeroTrustAccessMtlsCertificatesResultResult', 'GetZeroTrustAccessPoliciesResultResult', 'GetZeroTrustAccessPoliciesResultApprovalGroupResult', 'GetZeroTrustAccessPoliciesResultConnectionRulesResult', 'GetZeroTrustAccessPoliciesResultConnectionRulesRdpResult', 'GetZeroTrustAccessPoliciesResultExcludeResult', 'GetZeroTrustAccessPoliciesResultExcludeAnyValidServiceTokenResult', 'GetZeroTrustAccessPoliciesResultExcludeAuthContextResult', 'GetZeroTrustAccessPoliciesResultExcludeAuthMethodResult', 'GetZeroTrustAccessPoliciesResultExcludeAzureAdResult', 'GetZeroTrustAccessPoliciesResultExcludeCertificateResult', 'GetZeroTrustAccessPoliciesResultExcludeCloudflareAccountMemberResult', 'GetZeroTrustAccessPoliciesResultExcludeCommonNameResult', 'GetZeroTrustAccessPoliciesResultExcludeDevicePostureResult', 'GetZeroTrustAccessPoliciesResultExcludeEmailResult', 'GetZeroTrustAccessPoliciesResultExcludeEmailDomainResult', 'GetZeroTrustAccessPoliciesResultExcludeEmailListResult', 'GetZeroTrustAccessPoliciesResultExcludeEveryoneResult', 'GetZeroTrustAccessPoliciesResultExcludeExternalEvaluationResult', 'GetZeroTrustAccessPoliciesResultExcludeGeoResult', 'GetZeroTrustAccessPoliciesResultExcludeGithubOrganizationResult', 'GetZeroTrustAccessPoliciesResultExcludeGroupResult', 'GetZeroTrustAccessPoliciesResultExcludeGsuiteResult', 'GetZeroTrustAccessPoliciesResultExcludeIpResult', 'GetZeroTrustAccessPoliciesResultExcludeIpListResult', 'GetZeroTrustAccessPoliciesResultExcludeLinkedAppTokenResult', 'GetZeroTrustAccessPoliciesResultExcludeLoginMethodResult', 'GetZeroTrustAccessPoliciesResultExcludeOidcResult', 'GetZeroTrustAccessPoliciesResultExcludeOktaResult', 'GetZeroTrustAccessPoliciesResultExcludeSamlResult', 'GetZeroTrustAccessPoliciesResultExcludeServiceTokenResult', 'GetZeroTrustAccessPoliciesResultExcludeServiceTokenTagResult', 'GetZeroTrustAccessPoliciesResultExcludeUserRiskScoreResult', 'GetZeroTrustAccessPoliciesResultIncludeResult', 'GetZeroTrustAccessPoliciesResultIncludeAnyValidServiceTokenResult', 'GetZeroTrustAccessPoliciesResultIncludeAuthContextResult', 'GetZeroTrustAccessPoliciesResultIncludeAuthMethodResult', 'GetZeroTrustAccessPoliciesResultIncludeAzureAdResult', 'GetZeroTrustAccessPoliciesResultIncludeCertificateResult', 'GetZeroTrustAccessPoliciesResultIncludeCloudflareAccountMemberResult', 'GetZeroTrustAccessPoliciesResultIncludeCommonNameResult', 'GetZeroTrustAccessPoliciesResultIncludeDevicePostureResult', 'GetZeroTrustAccessPoliciesResultIncludeEmailResult', 'GetZeroTrustAccessPoliciesResultIncludeEmailDomainResult', 'GetZeroTrustAccessPoliciesResultIncludeEmailListResult', 'GetZeroTrustAccessPoliciesResultIncludeEveryoneResult', 'GetZeroTrustAccessPoliciesResultIncludeExternalEvaluationResult', 'GetZeroTrustAccessPoliciesResultIncludeGeoResult', 'GetZeroTrustAccessPoliciesResultIncludeGithubOrganizationResult', 'GetZeroTrustAccessPoliciesResultIncludeGroupResult', 'GetZeroTrustAccessPoliciesResultIncludeGsuiteResult', 'GetZeroTrustAccessPoliciesResultIncludeIpResult', 'GetZeroTrustAccessPoliciesResultIncludeIpListResult', 'GetZeroTrustAccessPoliciesResultIncludeLinkedAppTokenResult', 'GetZeroTrustAccessPoliciesResultIncludeLoginMethodResult', 'GetZeroTrustAccessPoliciesResultIncludeOidcResult', 'GetZeroTrustAccessPoliciesResultIncludeOktaResult', 'GetZeroTrustAccessPoliciesResultIncludeSamlResult', 'GetZeroTrustAccessPoliciesResultIncludeServiceTokenResult', 'GetZeroTrustAccessPoliciesResultIncludeServiceTokenTagResult', 'GetZeroTrustAccessPoliciesResultIncludeUserRiskScoreResult', 'GetZeroTrustAccessPoliciesResultMfaConfigResult', 'GetZeroTrustAccessPoliciesResultRequireResult', 'GetZeroTrustAccessPoliciesResultRequireAnyValidServiceTokenResult', 'GetZeroTrustAccessPoliciesResultRequireAuthContextResult', 'GetZeroTrustAccessPoliciesResultRequireAuthMethodResult', 'GetZeroTrustAccessPoliciesResultRequireAzureAdResult', 'GetZeroTrustAccessPoliciesResultRequireCertificateResult', 'GetZeroTrustAccessPoliciesResultRequireCloudflareAccountMemberResult', 'GetZeroTrustAccessPoliciesResultRequireCommonNameResult', 'GetZeroTrustAccessPoliciesResultRequireDevicePostureResult', 'GetZeroTrustAccessPoliciesResultRequireEmailResult', 'GetZeroTrustAccessPoliciesResultRequireEmailDomainResult', 'GetZeroTrustAccessPoliciesResultRequireEmailListResult', 'GetZeroTrustAccessPoliciesResultRequireEveryoneResult', 'GetZeroTrustAccessPoliciesResultRequireExternalEvaluationResult', 'GetZeroTrustAccessPoliciesResultRequireGeoResult', 'GetZeroTrustAccessPoliciesResultRequireGithubOrganizationResult', 'GetZeroTrustAccessPoliciesResultRequireGroupResult', 'GetZeroTrustAccessPoliciesResultRequireGsuiteResult', 'GetZeroTrustAccessPoliciesResultRequireIpResult', 'GetZeroTrustAccessPoliciesResultRequireIpListResult', 'GetZeroTrustAccessPoliciesResultRequireLinkedAppTokenResult', 'GetZeroTrustAccessPoliciesResultRequireLoginMethodResult', 'GetZeroTrustAccessPoliciesResultRequireOidcResult', 'GetZeroTrustAccessPoliciesResultRequireOktaResult', 'GetZeroTrustAccessPoliciesResultRequireSamlResult', 'GetZeroTrustAccessPoliciesResultRequireServiceTokenResult', 'GetZeroTrustAccessPoliciesResultRequireServiceTokenTagResult', 'GetZeroTrustAccessPoliciesResultRequireUserRiskScoreResult', 'GetZeroTrustAccessPolicyApprovalGroupResult', 'GetZeroTrustAccessPolicyConnectionRulesResult', 'GetZeroTrustAccessPolicyConnectionRulesRdpResult', 'GetZeroTrustAccessPolicyExcludeResult', 'GetZeroTrustAccessPolicyExcludeAnyValidServiceTokenResult', 'GetZeroTrustAccessPolicyExcludeAuthContextResult', 'GetZeroTrustAccessPolicyExcludeAuthMethodResult', 'GetZeroTrustAccessPolicyExcludeAzureAdResult', 'GetZeroTrustAccessPolicyExcludeCertificateResult', 'GetZeroTrustAccessPolicyExcludeCloudflareAccountMemberResult', 'GetZeroTrustAccessPolicyExcludeCommonNameResult', 'GetZeroTrustAccessPolicyExcludeDevicePostureResult', 'GetZeroTrustAccessPolicyExcludeEmailResult', 'GetZeroTrustAccessPolicyExcludeEmailDomainResult', 'GetZeroTrustAccessPolicyExcludeEmailListResult', 'GetZeroTrustAccessPolicyExcludeEveryoneResult', 'GetZeroTrustAccessPolicyExcludeExternalEvaluationResult', 'GetZeroTrustAccessPolicyExcludeGeoResult', 'GetZeroTrustAccessPolicyExcludeGithubOrganizationResult', 'GetZeroTrustAccessPolicyExcludeGroupResult', 'GetZeroTrustAccessPolicyExcludeGsuiteResult', 'GetZeroTrustAccessPolicyExcludeIpResult', 'GetZeroTrustAccessPolicyExcludeIpListResult', 'GetZeroTrustAccessPolicyExcludeLinkedAppTokenResult', 'GetZeroTrustAccessPolicyExcludeLoginMethodResult', 'GetZeroTrustAccessPolicyExcludeOidcResult', 'GetZeroTrustAccessPolicyExcludeOktaResult', 'GetZeroTrustAccessPolicyExcludeSamlResult', 'GetZeroTrustAccessPolicyExcludeServiceTokenResult', 'GetZeroTrustAccessPolicyExcludeServiceTokenTagResult', 'GetZeroTrustAccessPolicyExcludeUserRiskScoreResult', 'GetZeroTrustAccessPolicyIncludeResult', 'GetZeroTrustAccessPolicyIncludeAnyValidServiceTokenResult', 'GetZeroTrustAccessPolicyIncludeAuthContextResult', 'GetZeroTrustAccessPolicyIncludeAuthMethodResult', 'GetZeroTrustAccessPolicyIncludeAzureAdResult', 'GetZeroTrustAccessPolicyIncludeCertificateResult', 'GetZeroTrustAccessPolicyIncludeCloudflareAccountMemberResult', 'GetZeroTrustAccessPolicyIncludeCommonNameResult', 'GetZeroTrustAccessPolicyIncludeDevicePostureResult', 'GetZeroTrustAccessPolicyIncludeEmailResult', 'GetZeroTrustAccessPolicyIncludeEmailDomainResult', 'GetZeroTrustAccessPolicyIncludeEmailListResult', 'GetZeroTrustAccessPolicyIncludeEveryoneResult', 'GetZeroTrustAccessPolicyIncludeExternalEvaluationResult', 'GetZeroTrustAccessPolicyIncludeGeoResult', 'GetZeroTrustAccessPolicyIncludeGithubOrganizationResult', 'GetZeroTrustAccessPolicyIncludeGroupResult', 'GetZeroTrustAccessPolicyIncludeGsuiteResult', 'GetZeroTrustAccessPolicyIncludeIpResult', 'GetZeroTrustAccessPolicyIncludeIpListResult', 'GetZeroTrustAccessPolicyIncludeLinkedAppTokenResult', 'GetZeroTrustAccessPolicyIncludeLoginMethodResult', 'GetZeroTrustAccessPolicyIncludeOidcResult', 'GetZeroTrustAccessPolicyIncludeOktaResult', 'GetZeroTrustAccessPolicyIncludeSamlResult', 'GetZeroTrustAccessPolicyIncludeServiceTokenResult', 'GetZeroTrustAccessPolicyIncludeServiceTokenTagResult', 'GetZeroTrustAccessPolicyIncludeUserRiskScoreResult', 'GetZeroTrustAccessPolicyMfaConfigResult', 'GetZeroTrustAccessPolicyRequireResult', 'GetZeroTrustAccessPolicyRequireAnyValidServiceTokenResult', 'GetZeroTrustAccessPolicyRequireAuthContextResult', 'GetZeroTrustAccessPolicyRequireAuthMethodResult', 'GetZeroTrustAccessPolicyRequireAzureAdResult', 'GetZeroTrustAccessPolicyRequireCertificateResult', 'GetZeroTrustAccessPolicyRequireCloudflareAccountMemberResult', 'GetZeroTrustAccessPolicyRequireCommonNameResult', 'GetZeroTrustAccessPolicyRequireDevicePostureResult', 'GetZeroTrustAccessPolicyRequireEmailResult', 'GetZeroTrustAccessPolicyRequireEmailDomainResult', 'GetZeroTrustAccessPolicyRequireEmailListResult', 'GetZeroTrustAccessPolicyRequireEveryoneResult', 'GetZeroTrustAccessPolicyRequireExternalEvaluationResult', 'GetZeroTrustAccessPolicyRequireGeoResult', 'GetZeroTrustAccessPolicyRequireGithubOrganizationResult', 'GetZeroTrustAccessPolicyRequireGroupResult', 'GetZeroTrustAccessPolicyRequireGsuiteResult', 'GetZeroTrustAccessPolicyRequireIpResult', 'GetZeroTrustAccessPolicyRequireIpListResult', 'GetZeroTrustAccessPolicyRequireLinkedAppTokenResult', 'GetZeroTrustAccessPolicyRequireLoginMethodResult', 'GetZeroTrustAccessPolicyRequireOidcResult', 'GetZeroTrustAccessPolicyRequireOktaResult', 'GetZeroTrustAccessPolicyRequireSamlResult', 'GetZeroTrustAccessPolicyRequireServiceTokenResult', 'GetZeroTrustAccessPolicyRequireServiceTokenTagResult', 'GetZeroTrustAccessPolicyRequireUserRiskScoreResult', 'GetZeroTrustAccessServiceTokenFilterResult', 'GetZeroTrustAccessServiceTokensResultResult', 'GetZeroTrustAccessShortLivedCertificatesResultResult', 'GetZeroTrustAccessTagsResultResult', 'GetZeroTrustCasbFindingTypeCategoryResult', 'GetZeroTrustCasbFindingTypeFilterResult', 'GetZeroTrustCasbFindingTypesResultResult', 'GetZeroTrustCasbFindingTypesResultCategoryResult', 'GetZeroTrustCasbIntegrationAuthorizationLinkResult', 'GetZeroTrustCasbIntegrationFilterResult', 'GetZeroTrustCasbIntegrationsResultResult', 'GetZeroTrustCasbPoliciesResultResult', 'GetZeroTrustCasbPoliciesResultActionsResult', 'GetZeroTrustCasbPoliciesResultActionsRemediationTypeResult', 'GetZeroTrustCasbPoliciesResultActionsWebhookConfigResult', 'GetZeroTrustCasbPolicyActionsResult', 'GetZeroTrustCasbPolicyActionsRemediationTypeResult', 'GetZeroTrustCasbPolicyActionsWebhookConfigResult', 'GetZeroTrustCasbWebhookHeaderResult', 'GetZeroTrustCasbWebhooksResultResult', 'GetZeroTrustCasbWebhooksResultHeaderResult', 'GetZeroTrustCwsBasicAuthCredentialFilterResult', 'GetZeroTrustCwsBasicAuthCredentialsResultResult', 'GetZeroTrustCwsBasicAuthSecretFilterResult', 'GetZeroTrustCwsBasicAuthSecretsResultResult', 'GetZeroTrustCwsDeploymentFilterResult', 'GetZeroTrustCwsDeploymentsResultResult', 'GetZeroTrustCwsDomainAclEntryResult', 'GetZeroTrustCwsDomainAclFilterResult', 'GetZeroTrustCwsDomainAclsResultResult', 'GetZeroTrustCwsDomainAclsResultEntryResult', 'GetZeroTrustCwsPoliciesResultResult', 'GetZeroTrustCwsPolicyFindOneByResult', 'GetZeroTrustCwsPolicySetFilterResult', 'GetZeroTrustCwsPolicySetPolicyResult', 'GetZeroTrustCwsPolicySetsResultResult', 'GetZeroTrustCwsPolicySetsResultPolicyResult', 'GetZeroTrustCwsRegoMetadataFilterResult', 'GetZeroTrustCwsRegoMetadataListResultResult', 'GetZeroTrustCwsRegoModuleFilterResult', 'GetZeroTrustCwsRegoModulesResultResult', 'GetZeroTrustCwsTenantStructureFilterResult', 'GetZeroTrustCwsTenantStructureNodeFilterResult', 'GetZeroTrustCwsTenantStructureNodesResultResult', 'GetZeroTrustCwsTenantStructuresResultResult', 'GetZeroTrustCwsWorkloadFindOneByResult', 'GetZeroTrustCwsWorkloadsResultResult', 'GetZeroTrustDeviceCustomProfileBrowserExtensionConfigResult', 'GetZeroTrustDeviceCustomProfileDnsSearchSuffixResult', 'GetZeroTrustDeviceCustomProfileExcludeResult', 'GetZeroTrustDeviceCustomProfileFallbackDomainResult', 'GetZeroTrustDeviceCustomProfileFilterResult', 'GetZeroTrustDeviceCustomProfileIncludeResult', 'GetZeroTrustDeviceCustomProfileServiceModeV2Result', 'GetZeroTrustDeviceCustomProfileTargetTestResult', 'GetZeroTrustDeviceCustomProfileVirtualNetworksResult', 'GetZeroTrustDeviceCustomProfilesResultResult', 'GetZeroTrustDeviceCustomProfilesResultBrowserExtensionConfigResult', 'GetZeroTrustDeviceCustomProfilesResultDnsSearchSuffixResult', 'GetZeroTrustDeviceCustomProfilesResultExcludeResult', 'GetZeroTrustDeviceCustomProfilesResultFallbackDomainResult', 'GetZeroTrustDeviceCustomProfilesResultIncludeResult', 'GetZeroTrustDeviceCustomProfilesResultServiceModeV2Result', 'GetZeroTrustDeviceCustomProfilesResultTargetTestResult', 'GetZeroTrustDeviceCustomProfilesResultVirtualNetworksResult', 'GetZeroTrustDeviceDefaultProfileDnsSearchSuffixResult', 'GetZeroTrustDeviceDefaultProfileExcludeResult', 'GetZeroTrustDeviceDefaultProfileFallbackDomainResult', 'GetZeroTrustDeviceDefaultProfileIncludeResult', 'GetZeroTrustDeviceDefaultProfileServiceModeV2Result', 'GetZeroTrustDeviceDefaultProfileVirtualNetworksResult', 'GetZeroTrustDeviceDeploymentGroupsListResultResult', 'GetZeroTrustDeviceDeploymentGroupsListResultVersionConfigResult', 'GetZeroTrustDeviceDeploymentGroupsVersionConfigResult', 'GetZeroTrustDeviceIpProfileFilterResult', 'GetZeroTrustDeviceIpProfilesResultResult', 'GetZeroTrustDeviceManagedNetworksConfigResult', 'GetZeroTrustDeviceManagedNetworksListResultResult', 'GetZeroTrustDeviceManagedNetworksListResultConfigResult', 'GetZeroTrustDevicePostureIntegrationConfigResult', 'GetZeroTrustDevicePostureIntegrationsResultResult', 'GetZeroTrustDevicePostureIntegrationsResultConfigResult', 'GetZeroTrustDevicePostureRuleInputResult', 'GetZeroTrustDevicePostureRuleInputLocationsResult', 'GetZeroTrustDevicePostureRuleMatchResult', 'GetZeroTrustDevicePostureRulesResultResult', 'GetZeroTrustDevicePostureRulesResultInputResult', 'GetZeroTrustDevicePostureRulesResultInputLocationsResult', 'GetZeroTrustDevicePostureRulesResultMatchResult', 'GetZeroTrustDeviceSubnetCapacityResult', 'GetZeroTrustDexRuleTargetedTestResult', 'GetZeroTrustDexRuleTargetedTestDataResult', 'GetZeroTrustDexRulesResultResult', 'GetZeroTrustDexRulesResultRuleResult', 'GetZeroTrustDexRulesResultRuleTargetedTestResult', 'GetZeroTrustDexRulesResultRuleTargetedTestDataResult', 'GetZeroTrustDexTestDataResult', 'GetZeroTrustDexTestFilterResult', 'GetZeroTrustDexTestTargetPolicyResult', 'GetZeroTrustDexTestsResultResult', 'GetZeroTrustDexTestsResultDataResult', 'GetZeroTrustDexTestsResultTargetPolicyResult', 'GetZeroTrustDlpCustomEntriesResultResult', 'GetZeroTrustDlpCustomEntriesResultConfidenceResult', 'GetZeroTrustDlpCustomEntriesResultPatternResult', 'GetZeroTrustDlpCustomEntriesResultVariantResult', 'GetZeroTrustDlpCustomEntryConfidenceResult', 'GetZeroTrustDlpCustomEntryPatternResult', 'GetZeroTrustDlpCustomEntryProfileResult', 'GetZeroTrustDlpCustomEntryVariantResult', 'GetZeroTrustDlpCustomProfileContextAwarenessResult', 'GetZeroTrustDlpCustomProfileContextAwarenessSkipResult', 'GetZeroTrustDlpCustomProfileEntryResult', 'GetZeroTrustDlpCustomProfileEntryConfidenceResult', 'GetZeroTrustDlpCustomProfileEntryPatternResult', 'GetZeroTrustDlpCustomProfileEntryVariantResult', 'GetZeroTrustDlpCustomProfileSensitivityLevelResult', 'GetZeroTrustDlpCustomProfileSharedEntryResult', 'GetZeroTrustDlpCustomProfileSharedEntryConfidenceResult', 'GetZeroTrustDlpCustomProfileSharedEntryPatternResult', 'GetZeroTrustDlpCustomProfileSharedEntryVariantResult', 'GetZeroTrustDlpCustomPromptTopicsResultResult', 'GetZeroTrustDlpDataClassSensitivityLevelResult', 'GetZeroTrustDlpDataClassesResultResult', 'GetZeroTrustDlpDataClassesResultSensitivityLevelResult', 'GetZeroTrustDlpDataTagCategoriesResultResult', 'GetZeroTrustDlpDataTagCategoriesResultTagResult', 'GetZeroTrustDlpDataTagCategoryTagResult', 'GetZeroTrustDlpDataTagsResultResult', 'GetZeroTrustDlpDatasetColumnResult', 'GetZeroTrustDlpDatasetUploadResult', 'GetZeroTrustDlpDatasetsResultResult', 'GetZeroTrustDlpDatasetsResultColumnResult', 'GetZeroTrustDlpDatasetsResultUploadResult', 'GetZeroTrustDlpEntriesResultResult', 'GetZeroTrustDlpEntriesResultConfidenceResult', 'GetZeroTrustDlpEntriesResultPatternResult', 'GetZeroTrustDlpEntriesResultVariantResult', 'GetZeroTrustDlpEntryConfidenceResult', 'GetZeroTrustDlpEntryPatternResult', 'GetZeroTrustDlpEntryProfileResult', 'GetZeroTrustDlpEntryVariantResult', 'GetZeroTrustDlpIntegrationEntriesResultResult', 'GetZeroTrustDlpIntegrationEntriesResultConfidenceResult', 'GetZeroTrustDlpIntegrationEntriesResultPatternResult', 'GetZeroTrustDlpIntegrationEntriesResultVariantResult', 'GetZeroTrustDlpIntegrationEntryConfidenceResult', 'GetZeroTrustDlpIntegrationEntryPatternResult', 'GetZeroTrustDlpIntegrationEntryProfileResult', 'GetZeroTrustDlpIntegrationEntryVariantResult', 'GetZeroTrustDlpPredefinedEntriesResultResult', 'GetZeroTrustDlpPredefinedEntriesResultConfidenceResult', 'GetZeroTrustDlpPredefinedEntriesResultPatternResult', 'GetZeroTrustDlpPredefinedEntriesResultVariantResult', 'GetZeroTrustDlpPredefinedEntryConfidenceResult', 'GetZeroTrustDlpPredefinedEntryPatternResult', 'GetZeroTrustDlpPredefinedEntryProfileResult', 'GetZeroTrustDlpPredefinedEntryVariantResult', 'GetZeroTrustDlpPredefinedProfileEntryResult', 'GetZeroTrustDlpPredefinedProfileEntryConfidenceResult', 'GetZeroTrustDlpPredefinedProfileEntryPatternResult', 'GetZeroTrustDlpPredefinedProfileEntryVariantResult', 'GetZeroTrustDlpProximityValidatorReferencedByResult', 'GetZeroTrustDlpProximityValidatorReferencedByEntryResult', 'GetZeroTrustDlpProximityValidatorWordResult', 'GetZeroTrustDlpProximityValidatorsResultResult', 'GetZeroTrustDlpProximityValidatorsResultReferencedByResult', 'GetZeroTrustDlpProximityValidatorsResultReferencedByEntryResult', 'GetZeroTrustDlpProximityValidatorsResultWordResult', 'GetZeroTrustDlpSensitivityGroupLevelResult', 'GetZeroTrustDlpSensitivityGroupsResultResult', 'GetZeroTrustDlpSensitivityGroupsResultLevelResult', 'GetZeroTrustDlpSensitivityLevelsResultResult', 'GetZeroTrustDlpSettingsPayloadLoggingResult', 'GetZeroTrustDnsLocationEndpointsResult', 'GetZeroTrustDnsLocationEndpointsDohResult', 'GetZeroTrustDnsLocationEndpointsDohNetworkResult', 'GetZeroTrustDnsLocationEndpointsDotResult', 'GetZeroTrustDnsLocationEndpointsDotNetworkResult', 'GetZeroTrustDnsLocationEndpointsIpv4Result', 'GetZeroTrustDnsLocationEndpointsIpv6Result', 'GetZeroTrustDnsLocationEndpointsIpv6NetworkResult', 'GetZeroTrustDnsLocationFilterResult', 'GetZeroTrustDnsLocationMaxTtlResult', 'GetZeroTrustDnsLocationNetworkResult', 'GetZeroTrustDnsLocationsResultResult', 'GetZeroTrustDnsLocationsResultEndpointsResult', 'GetZeroTrustDnsLocationsResultEndpointsDohResult', 'GetZeroTrustDnsLocationsResultEndpointsDohNetworkResult', 'GetZeroTrustDnsLocationsResultEndpointsDotResult', 'GetZeroTrustDnsLocationsResultEndpointsDotNetworkResult', 'GetZeroTrustDnsLocationsResultEndpointsIpv4Result', 'GetZeroTrustDnsLocationsResultEndpointsIpv6Result', 'GetZeroTrustDnsLocationsResultEndpointsIpv6NetworkResult', 'GetZeroTrustDnsLocationsResultMaxTtlResult', 'GetZeroTrustDnsLocationsResultNetworkResult', 'GetZeroTrustGatewayAppTypesListResultResult', 'GetZeroTrustGatewayCategoriesListResultResult', 'GetZeroTrustGatewayCategoriesListResultSubcategoryResult', 'GetZeroTrustGatewayCertificatesResultResult', 'GetZeroTrustGatewayDnsDestinationIpsListResultResult', 'GetZeroTrustGatewayLoggingSettingsByRuleTypeResult', 'GetZeroTrustGatewayLoggingSettingsByRuleTypeDnsResult', 'GetZeroTrustGatewayLoggingSettingsByRuleTypeHttpResult', 'GetZeroTrustGatewayLoggingSettingsByRuleTypeL4Result', 'GetZeroTrustGatewayPacfilesResultResult', 'GetZeroTrustGatewayPoliciesResultResult', 'GetZeroTrustGatewayPoliciesResultExpirationResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsBisoAdminControlsResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsBlockPageResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsCheckSessionResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsDnsResolversResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsDnsResolversIpv4Result', 'GetZeroTrustGatewayPoliciesResultRuleSettingsDnsResolversIpv6Result', 'GetZeroTrustGatewayPoliciesResultRuleSettingsEgressResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsForensicCopyResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsForwardResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsL4overrideResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsNotificationSettingsResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsPayloadLogResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsQuarantineResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsRedirectResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsResolveDnsInternallyResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsUntrustedCertResult', 'GetZeroTrustGatewayPoliciesResultScheduleResult', 'GetZeroTrustGatewayPolicyExpirationResult', 'GetZeroTrustGatewayPolicyFilterResult', 'GetZeroTrustGatewayPolicyRuleSettingsResult', 'GetZeroTrustGatewayPolicyRuleSettingsBisoAdminControlsResult', 'GetZeroTrustGatewayPolicyRuleSettingsBlockPageResult', 'GetZeroTrustGatewayPolicyRuleSettingsCheckSessionResult', 'GetZeroTrustGatewayPolicyRuleSettingsDnsResolversResult', 'GetZeroTrustGatewayPolicyRuleSettingsDnsResolversIpv4Result', 'GetZeroTrustGatewayPolicyRuleSettingsDnsResolversIpv6Result', 'GetZeroTrustGatewayPolicyRuleSettingsEgressResult', 'GetZeroTrustGatewayPolicyRuleSettingsForensicCopyResult', 'GetZeroTrustGatewayPolicyRuleSettingsForwardResult', 'GetZeroTrustGatewayPolicyRuleSettingsL4overrideResult', 'GetZeroTrustGatewayPolicyRuleSettingsNotificationSettingsResult', 'GetZeroTrustGatewayPolicyRuleSettingsPayloadLogResult', 'GetZeroTrustGatewayPolicyRuleSettingsQuarantineResult', 'GetZeroTrustGatewayPolicyRuleSettingsRedirectResult', 'GetZeroTrustGatewayPolicyRuleSettingsResolveDnsInternallyResult', 'GetZeroTrustGatewayPolicyRuleSettingsUntrustedCertResult', 'GetZeroTrustGatewayPolicyScheduleResult', 'GetZeroTrustGatewayProxyEndpointFilterResult', 'GetZeroTrustGatewayProxyEndpointsResultResult', 'GetZeroTrustGatewaySettingsSettingsResult', 'GetZeroTrustGatewaySettingsSettingsActivityLogResult', 'GetZeroTrustGatewaySettingsSettingsAntivirusResult', 'GetZeroTrustGatewaySettingsSettingsAntivirusNotificationSettingsResult', 'GetZeroTrustGatewaySettingsSettingsBlockPageResult', 'GetZeroTrustGatewaySettingsSettingsBodyScanningResult', 'GetZeroTrustGatewaySettingsSettingsBrowserIsolationResult', 'GetZeroTrustGatewaySettingsSettingsCertificateResult', 'GetZeroTrustGatewaySettingsSettingsCustomCertificateResult', 'GetZeroTrustGatewaySettingsSettingsExtendedEmailMatchingResult', 'GetZeroTrustGatewaySettingsSettingsFipsResult', 'GetZeroTrustGatewaySettingsSettingsHostSelectorResult', 'GetZeroTrustGatewaySettingsSettingsInspectionResult', 'GetZeroTrustGatewaySettingsSettingsProtocolDetectionResult', 'GetZeroTrustGatewaySettingsSettingsSandboxResult', 'GetZeroTrustGatewaySettingsSettingsTlsDecryptResult', 'GetZeroTrustListFilterResult', 'GetZeroTrustListItemResult', 'GetZeroTrustListsResultResult', 'GetZeroTrustListsResultItemResult', 'GetZeroTrustNetworkHostnameRouteFilterResult', 'GetZeroTrustNetworkHostnameRoutesResultResult', 'GetZeroTrustOrganizationCustomPagesResult', 'GetZeroTrustOrganizationLoginDesignResult', 'GetZeroTrustOrganizationMfaConfigResult', 'GetZeroTrustOrganizationMfaPivKeyRequirementsResult', 'GetZeroTrustOrganizationServiceTokenInactivityResult', 'GetZeroTrustResourceLibraryApplicationFilterResult', 'GetZeroTrustResourceLibraryApplicationsResultResult', 'GetZeroTrustResourceLibraryCategoriesResultResult', 'GetZeroTrustRiskBehaviorBehaviorsResult', 'GetZeroTrustRiskScoringIntegrationsResultResult', 'GetZeroTrustTunnelCloudflaredConfigConfigResult', 'GetZeroTrustTunnelCloudflaredConfigConfigIngressResult', 'GetZeroTrustTunnelCloudflaredConfigConfigIngressOriginRequestResult', 'GetZeroTrustTunnelCloudflaredConfigConfigIngressOriginRequestAccessResult', 'GetZeroTrustTunnelCloudflaredConfigConfigOriginRequestResult', 'GetZeroTrustTunnelCloudflaredConfigConfigOriginRequestAccessResult', 'GetZeroTrustTunnelCloudflaredConnectionResult', 'GetZeroTrustTunnelCloudflaredFilterResult', 'GetZeroTrustTunnelCloudflaredRouteFilterResult', 'GetZeroTrustTunnelCloudflaredRoutesResultResult', 'GetZeroTrustTunnelCloudflaredVirtualNetworkFilterResult', 'GetZeroTrustTunnelCloudflaredVirtualNetworksResultResult', 'GetZeroTrustTunnelCloudflaredsResultResult', 'GetZeroTrustTunnelCloudflaredsResultConnectionResult', 'GetZeroTrustTunnelWarpConnectorConfigConfigResult', 'GetZeroTrustTunnelWarpConnectorConfigConfigVipResult', 'GetZeroTrustTunnelWarpConnectorConfigConfigVipsPreviouseResult', 'GetZeroTrustTunnelWarpConnectorConnectionResult', 'GetZeroTrustTunnelWarpConnectorFilterResult', 'GetZeroTrustTunnelWarpConnectorsResultResult', 'GetZeroTrustTunnelWarpConnectorsResultConnectionResult', 'GetZoneAccountResult', 'GetZoneCacheVariantsValueResult', 'GetZoneDnsSettingsInternalDnsResult', 'GetZoneDnsSettingsNameserversResult', 'GetZoneDnsSettingsSoaResult', 'GetZoneFilterResult', 'GetZoneFilterAccountResult', 'GetZoneLockdownConfigurationResult', 'GetZoneLockdownFilterResult', 'GetZoneLockdownsResultResult', 'GetZoneLockdownsResultConfigurationResult', 'GetZoneMetaResult', 'GetZoneOwnerResult', 'GetZonePlanResult', 'GetZoneSubscriptionRatePlanResult', 'GetZoneTenantResult', 'GetZoneTenantUnitResult', 'GetZoneTracingRulesRuleResult', 'GetZoneTracingRulesRuleActionParametersResult', 'GetZonesAccountResult', 'GetZonesResultResult', 'GetZonesResultAccountResult', 'GetZonesResultMetaResult', 'GetZonesResultOwnerResult', 'GetZonesResultPlanResult', 'GetZonesResultTenantResult', 'GetZonesResultTenantUnitResult']
+__all__ = ['AccessApplicationCorsHeaders', 'AccessApplicationDestination', 'AccessApplicationDestinationOverride', 'AccessApplicationFooterLink', 'AccessApplicationLandingPageDesign', 'AccessApplicationMfaConfig', 'AccessApplicationOauthConfiguration', 'AccessApplicationOauthConfigurationDynamicClientRegistration', 'AccessApplicationOauthConfigurationGrant', 'AccessApplicationPolicy', 'AccessApplicationPolicyConnectionRules', 'AccessApplicationPolicyConnectionRulesRdp', 'AccessApplicationPolicyConnectionRulesSsh', 'AccessApplicationPolicyExclude', 'AccessApplicationPolicyExcludeAnyValidServiceToken', 'AccessApplicationPolicyExcludeAuthContext', 'AccessApplicationPolicyExcludeAuthMethod', 'AccessApplicationPolicyExcludeAzureAd', 'AccessApplicationPolicyExcludeCertificate', 'AccessApplicationPolicyExcludeCommonName', 'AccessApplicationPolicyExcludeDevicePosture', 'AccessApplicationPolicyExcludeEmail', 'AccessApplicationPolicyExcludeEmailDomain', 'AccessApplicationPolicyExcludeEmailList', 'AccessApplicationPolicyExcludeEveryone', 'AccessApplicationPolicyExcludeExternalEvaluation', 'AccessApplicationPolicyExcludeGeo', 'AccessApplicationPolicyExcludeGithubOrganization', 'AccessApplicationPolicyExcludeGroup', 'AccessApplicationPolicyExcludeGsuite', 'AccessApplicationPolicyExcludeIp', 'AccessApplicationPolicyExcludeIpList', 'AccessApplicationPolicyExcludeLinkedAppToken', 'AccessApplicationPolicyExcludeLoginMethod', 'AccessApplicationPolicyExcludeOidc', 'AccessApplicationPolicyExcludeOkta', 'AccessApplicationPolicyExcludeSaml', 'AccessApplicationPolicyExcludeServiceToken', 'AccessApplicationPolicyInclude', 'AccessApplicationPolicyIncludeAnyValidServiceToken', 'AccessApplicationPolicyIncludeAuthContext', 'AccessApplicationPolicyIncludeAuthMethod', 'AccessApplicationPolicyIncludeAzureAd', 'AccessApplicationPolicyIncludeCertificate', 'AccessApplicationPolicyIncludeCommonName', 'AccessApplicationPolicyIncludeDevicePosture', 'AccessApplicationPolicyIncludeEmail', 'AccessApplicationPolicyIncludeEmailDomain', 'AccessApplicationPolicyIncludeEmailList', 'AccessApplicationPolicyIncludeEveryone', 'AccessApplicationPolicyIncludeExternalEvaluation', 'AccessApplicationPolicyIncludeGeo', 'AccessApplicationPolicyIncludeGithubOrganization', 'AccessApplicationPolicyIncludeGroup', 'AccessApplicationPolicyIncludeGsuite', 'AccessApplicationPolicyIncludeIp', 'AccessApplicationPolicyIncludeIpList', 'AccessApplicationPolicyIncludeLinkedAppToken', 'AccessApplicationPolicyIncludeLoginMethod', 'AccessApplicationPolicyIncludeOidc', 'AccessApplicationPolicyIncludeOkta', 'AccessApplicationPolicyIncludeSaml', 'AccessApplicationPolicyIncludeServiceToken', 'AccessApplicationPolicyMfaConfig', 'AccessApplicationPolicyRequire', 'AccessApplicationPolicyRequireAnyValidServiceToken', 'AccessApplicationPolicyRequireAuthContext', 'AccessApplicationPolicyRequireAuthMethod', 'AccessApplicationPolicyRequireAzureAd', 'AccessApplicationPolicyRequireCertificate', 'AccessApplicationPolicyRequireCommonName', 'AccessApplicationPolicyRequireDevicePosture', 'AccessApplicationPolicyRequireEmail', 'AccessApplicationPolicyRequireEmailDomain', 'AccessApplicationPolicyRequireEmailList', 'AccessApplicationPolicyRequireEveryone', 'AccessApplicationPolicyRequireExternalEvaluation', 'AccessApplicationPolicyRequireGeo', 'AccessApplicationPolicyRequireGithubOrganization', 'AccessApplicationPolicyRequireGroup', 'AccessApplicationPolicyRequireGsuite', 'AccessApplicationPolicyRequireIp', 'AccessApplicationPolicyRequireIpList', 'AccessApplicationPolicyRequireLinkedAppToken', 'AccessApplicationPolicyRequireLoginMethod', 'AccessApplicationPolicyRequireOidc', 'AccessApplicationPolicyRequireOkta', 'AccessApplicationPolicyRequireSaml', 'AccessApplicationPolicyRequireServiceToken', 'AccessApplicationSaasApp', 'AccessApplicationSaasAppCustomAttribute', 'AccessApplicationSaasAppCustomAttributeSource', 'AccessApplicationSaasAppCustomAttributeSourceNameByIdp', 'AccessApplicationSaasAppCustomClaim', 'AccessApplicationSaasAppCustomClaimSource', 'AccessApplicationSaasAppHybridAndImplicitOptions', 'AccessApplicationSaasAppRefreshTokenOptions', 'AccessApplicationScimConfig', 'AccessApplicationScimConfigAuthentication', 'AccessApplicationScimConfigMapping', 'AccessApplicationScimConfigMappingOperations', 'AccessApplicationTargetCriteria', 'AccessApplicationTargetCriteriaExclude', 'AccessApplicationTargetCriteriaExcludeTargetAttributes', 'AccessApplicationTargetCriteriaInclude', 'AccessApplicationTargetCriteriaIncludeTargetAttributes', 'AccessApplicationTargetCriteriaRequire', 'AccessApplicationTargetCriteriaRequireTargetAttributes', 'AccessCustomPageWarning', 'AccessGroupExclude', 'AccessGroupExcludeAnyValidServiceToken', 'AccessGroupExcludeAuthContext', 'AccessGroupExcludeAuthMethod', 'AccessGroupExcludeAzureAd', 'AccessGroupExcludeCertificate', 'AccessGroupExcludeCloudflareAccountMember', 'AccessGroupExcludeCommonName', 'AccessGroupExcludeDevicePosture', 'AccessGroupExcludeEmail', 'AccessGroupExcludeEmailDomain', 'AccessGroupExcludeEmailList', 'AccessGroupExcludeEveryone', 'AccessGroupExcludeExternalEvaluation', 'AccessGroupExcludeGeo', 'AccessGroupExcludeGithubOrganization', 'AccessGroupExcludeGroup', 'AccessGroupExcludeGsuite', 'AccessGroupExcludeIp', 'AccessGroupExcludeIpList', 'AccessGroupExcludeLinkedAppToken', 'AccessGroupExcludeLoginMethod', 'AccessGroupExcludeOidc', 'AccessGroupExcludeOkta', 'AccessGroupExcludeSaml', 'AccessGroupExcludeServiceToken', 'AccessGroupExcludeServiceTokenTag', 'AccessGroupExcludeUserRiskScore', 'AccessGroupInclude', 'AccessGroupIncludeAnyValidServiceToken', 'AccessGroupIncludeAuthContext', 'AccessGroupIncludeAuthMethod', 'AccessGroupIncludeAzureAd', 'AccessGroupIncludeCertificate', 'AccessGroupIncludeCloudflareAccountMember', 'AccessGroupIncludeCommonName', 'AccessGroupIncludeDevicePosture', 'AccessGroupIncludeEmail', 'AccessGroupIncludeEmailDomain', 'AccessGroupIncludeEmailList', 'AccessGroupIncludeEveryone', 'AccessGroupIncludeExternalEvaluation', 'AccessGroupIncludeGeo', 'AccessGroupIncludeGithubOrganization', 'AccessGroupIncludeGroup', 'AccessGroupIncludeGsuite', 'AccessGroupIncludeIp', 'AccessGroupIncludeIpList', 'AccessGroupIncludeLinkedAppToken', 'AccessGroupIncludeLoginMethod', 'AccessGroupIncludeOidc', 'AccessGroupIncludeOkta', 'AccessGroupIncludeSaml', 'AccessGroupIncludeServiceToken', 'AccessGroupIncludeServiceTokenTag', 'AccessGroupIncludeUserRiskScore', 'AccessGroupRequire', 'AccessGroupRequireAnyValidServiceToken', 'AccessGroupRequireAuthContext', 'AccessGroupRequireAuthMethod', 'AccessGroupRequireAzureAd', 'AccessGroupRequireCertificate', 'AccessGroupRequireCloudflareAccountMember', 'AccessGroupRequireCommonName', 'AccessGroupRequireDevicePosture', 'AccessGroupRequireEmail', 'AccessGroupRequireEmailDomain', 'AccessGroupRequireEmailList', 'AccessGroupRequireEveryone', 'AccessGroupRequireExternalEvaluation', 'AccessGroupRequireGeo', 'AccessGroupRequireGithubOrganization', 'AccessGroupRequireGroup', 'AccessGroupRequireGsuite', 'AccessGroupRequireIp', 'AccessGroupRequireIpList', 'AccessGroupRequireLinkedAppToken', 'AccessGroupRequireLoginMethod', 'AccessGroupRequireOidc', 'AccessGroupRequireOkta', 'AccessGroupRequireSaml', 'AccessGroupRequireServiceToken', 'AccessGroupRequireServiceTokenTag', 'AccessGroupRequireUserRiskScore', 'AccessIdentityProviderConfig', 'AccessIdentityProviderConfigHeaderAttribute', 'AccessIdentityProviderSamlCertificateSet', 'AccessIdentityProviderSamlCertificateSetCurrentCertificate', 'AccessIdentityProviderScimConfig', 'AccessMutualTlsHostnameSettingsSetting', 'AccessOrganizationCustomPages', 'AccessOrganizationLoginDesign', 'AccessOrganizationMfaConfig', 'AccessOrganizationMfaPivKeyRequirements', 'AccessOrganizationServiceTokenInactivity', 'AccessPolicyApprovalGroup', 'AccessPolicyConnectionRules', 'AccessPolicyConnectionRulesRdp', 'AccessPolicyExclude', 'AccessPolicyExcludeAnyValidServiceToken', 'AccessPolicyExcludeAuthContext', 'AccessPolicyExcludeAuthMethod', 'AccessPolicyExcludeAzureAd', 'AccessPolicyExcludeCertificate', 'AccessPolicyExcludeCloudflareAccountMember', 'AccessPolicyExcludeCommonName', 'AccessPolicyExcludeDevicePosture', 'AccessPolicyExcludeEmail', 'AccessPolicyExcludeEmailDomain', 'AccessPolicyExcludeEmailList', 'AccessPolicyExcludeEveryone', 'AccessPolicyExcludeExternalEvaluation', 'AccessPolicyExcludeGeo', 'AccessPolicyExcludeGithubOrganization', 'AccessPolicyExcludeGroup', 'AccessPolicyExcludeGsuite', 'AccessPolicyExcludeIp', 'AccessPolicyExcludeIpList', 'AccessPolicyExcludeLinkedAppToken', 'AccessPolicyExcludeLoginMethod', 'AccessPolicyExcludeOidc', 'AccessPolicyExcludeOkta', 'AccessPolicyExcludeSaml', 'AccessPolicyExcludeServiceToken', 'AccessPolicyExcludeServiceTokenTag', 'AccessPolicyExcludeUserRiskScore', 'AccessPolicyInclude', 'AccessPolicyIncludeAnyValidServiceToken', 'AccessPolicyIncludeAuthContext', 'AccessPolicyIncludeAuthMethod', 'AccessPolicyIncludeAzureAd', 'AccessPolicyIncludeCertificate', 'AccessPolicyIncludeCloudflareAccountMember', 'AccessPolicyIncludeCommonName', 'AccessPolicyIncludeDevicePosture', 'AccessPolicyIncludeEmail', 'AccessPolicyIncludeEmailDomain', 'AccessPolicyIncludeEmailList', 'AccessPolicyIncludeEveryone', 'AccessPolicyIncludeExternalEvaluation', 'AccessPolicyIncludeGeo', 'AccessPolicyIncludeGithubOrganization', 'AccessPolicyIncludeGroup', 'AccessPolicyIncludeGsuite', 'AccessPolicyIncludeIp', 'AccessPolicyIncludeIpList', 'AccessPolicyIncludeLinkedAppToken', 'AccessPolicyIncludeLoginMethod', 'AccessPolicyIncludeOidc', 'AccessPolicyIncludeOkta', 'AccessPolicyIncludeSaml', 'AccessPolicyIncludeServiceToken', 'AccessPolicyIncludeServiceTokenTag', 'AccessPolicyIncludeUserRiskScore', 'AccessPolicyMfaConfig', 'AccessPolicyRequire', 'AccessPolicyRequireAnyValidServiceToken', 'AccessPolicyRequireAuthContext', 'AccessPolicyRequireAuthMethod', 'AccessPolicyRequireAzureAd', 'AccessPolicyRequireCertificate', 'AccessPolicyRequireCloudflareAccountMember', 'AccessPolicyRequireCommonName', 'AccessPolicyRequireDevicePosture', 'AccessPolicyRequireEmail', 'AccessPolicyRequireEmailDomain', 'AccessPolicyRequireEmailList', 'AccessPolicyRequireEveryone', 'AccessPolicyRequireExternalEvaluation', 'AccessPolicyRequireGeo', 'AccessPolicyRequireGithubOrganization', 'AccessPolicyRequireGroup', 'AccessPolicyRequireGsuite', 'AccessPolicyRequireIp', 'AccessPolicyRequireIpList', 'AccessPolicyRequireLinkedAppToken', 'AccessPolicyRequireLoginMethod', 'AccessPolicyRequireOidc', 'AccessPolicyRequireOkta', 'AccessPolicyRequireSaml', 'AccessPolicyRequireServiceToken', 'AccessPolicyRequireServiceTokenTag', 'AccessPolicyRequireUserRiskScore', 'AccessRuleConfiguration', 'AccessRuleScope', 'AccountDnsSettingsZoneDefaults', 'AccountDnsSettingsZoneDefaultsInternalDns', 'AccountDnsSettingsZoneDefaultsNameservers', 'AccountDnsSettingsZoneDefaultsSoa', 'AccountLegacyFlags', 'AccountLegacyFlagsEnterpriseZoneQuota', 'AccountManagedBy', 'AccountMemberPolicy', 'AccountMemberPolicyPermissionGroup', 'AccountMemberPolicyResourceGroup', 'AccountMemberUser', 'AccountSettings', 'AccountSubscriptionRatePlan', 'AccountTokenCondition', 'AccountTokenConditionRequestIp', 'AccountTokenPolicy', 'AccountTokenPolicyPermissionGroup', 'AccountUnit', 'AddressMapMembership', 'AiGatewayDlp', 'AiGatewayDlpPolicy', 'AiGatewayDynamicRoutingDeployment', 'AiGatewayDynamicRoutingElement', 'AiGatewayDynamicRoutingElementOutputs', 'AiGatewayDynamicRoutingElementOutputsFallback', 'AiGatewayDynamicRoutingElementOutputsFalse', 'AiGatewayDynamicRoutingElementOutputsNext', 'AiGatewayDynamicRoutingElementOutputsSuccess', 'AiGatewayDynamicRoutingElementOutputsTrue', 'AiGatewayDynamicRoutingElementProperties', 'AiGatewayDynamicRoutingRoute', 'AiGatewayDynamicRoutingRouteDeployment', 'AiGatewayDynamicRoutingRouteElement', 'AiGatewayDynamicRoutingRouteElementOutputs', 'AiGatewayDynamicRoutingRouteElementOutputsFallback', 'AiGatewayDynamicRoutingRouteElementOutputsFalse', 'AiGatewayDynamicRoutingRouteElementOutputsNext', 'AiGatewayDynamicRoutingRouteElementOutputsSuccess', 'AiGatewayDynamicRoutingRouteElementOutputsTrue', 'AiGatewayDynamicRoutingRouteElementProperties', 'AiGatewayDynamicRoutingRouteVersion', 'AiGatewayDynamicRoutingVersion', 'AiGatewayGuardrails', 'AiGatewayGuardrailsPrompt', 'AiGatewayGuardrailsResponse', 'AiGatewayOtel', 'AiGatewaySpendLimits', 'AiGatewaySpendLimitsRule', 'AiGatewaySpendLimitsRuleAiGatewayProvider', 'AiGatewaySpendLimitsRuleMetadata', 'AiGatewaySpendLimitsRuleModel', 'AiGatewayStripe', 'AiGatewayStripeUsageEvent', 'AiSearchInstanceCustomMetadata', 'AiSearchInstanceIndexMethod', 'AiSearchInstanceIndexingOptions', 'AiSearchInstanceMetadata', 'AiSearchInstanceMetadataCreatedFromEmdashPlugin', 'AiSearchInstancePublicEndpointParams', 'AiSearchInstancePublicEndpointParamsChatCompletionsEndpoint', 'AiSearchInstancePublicEndpointParamsMcp', 'AiSearchInstancePublicEndpointParamsRateLimit', 'AiSearchInstancePublicEndpointParamsSearchEndpoint', 'AiSearchInstanceRetrievalOptions', 'AiSearchInstanceRetrievalOptionsBoostBy', 'AiSearchInstanceSourceParams', 'AiSearchInstanceSourceParamsD1', 'AiSearchInstanceSourceParamsWebCrawler', 'AiSearchInstanceSourceParamsWebCrawlerDiscoverOptions', 'AiSearchInstanceSourceParamsWebCrawlerParseOptions', 'AiSearchInstanceSourceParamsWebCrawlerParseOptionsContentSelector', 'AiSearchNamespacePublicEndpointParams', 'AiSearchNamespacePublicEndpointParamsChatCompletionsEndpoint', 'AiSearchNamespacePublicEndpointParamsMcp', 'AiSearchNamespacePublicEndpointParamsRateLimit', 'AiSearchNamespacePublicEndpointParamsSearchEndpoint', 'AiSecurityCustomTopicsTopic', 'ApiShieldAuthIdCharacteristic', 'ApiShieldOperationFeatures', 'ApiShieldOperationFeaturesApiRouting', 'ApiShieldOperationFeaturesConfidenceIntervals', 'ApiShieldOperationFeaturesConfidenceIntervalsSuggestedThreshold', 'ApiShieldOperationFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervals', 'ApiShieldOperationFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsP90', 'ApiShieldOperationFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsP95', 'ApiShieldOperationFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsP99', 'ApiShieldOperationFeaturesParameterSchemas', 'ApiShieldOperationFeaturesParameterSchemasParameterSchemas', 'ApiShieldOperationFeaturesSchemaInfo', 'ApiShieldOperationFeaturesSchemaInfoActiveSchema', 'ApiShieldOperationFeaturesThresholds', 'ApiShieldOperationSchemas', 'ApiShieldOperationSchemasLearned', 'ApiShieldOperationSchemasUploaded', 'ApiShieldSchemaSchema', 'ApiShieldSchemaUploadDetails', 'ApiShieldSchemaUploadDetailsWarning', 'ApiTokenCondition', 'ApiTokenConditionRequestIp', 'ApiTokenPolicy', 'ApiTokenPolicyPermissionGroup', 'AuthenticatedOriginPullsConfig', 'BotManagementAiAgents', 'BotManagementStaleZoneConfiguration', 'CertificatePackCertificate', 'CertificatePackCertificateGeoRestrictions', 'CertificatePackDcvDelegationRecord', 'CertificatePackValidationError', 'CertificatePackValidationRecord', 'ClientCertificateCertificateAuthority', 'CloudConnectorRulesRule', 'CloudConnectorRulesRuleParameters', 'ConnectivityDirectoryServiceHost', 'ConnectivityDirectoryServiceHostNetwork', 'ConnectivityDirectoryServiceHostResolverNetwork', 'ConnectivityDirectoryServiceTlsSettings', 'ContentScanningExpressionBody', 'CustomHostnameOwnershipVerification', 'CustomHostnameOwnershipVerificationHttp', 'CustomHostnameSsl', 'CustomHostnameSslCustomCertBundle', 'CustomHostnameSslSettings', 'CustomSslGeoRestrictions', 'CustomSslKeylessServer', 'CustomSslKeylessServerTunnel', 'D1DatabaseReadReplication', 'DeviceManagedNetworksConfig', 'DevicePostureIntegrationConfig', 'DevicePostureRuleInput', 'DevicePostureRuleInputLocations', 'DevicePostureRuleMatch', 'DlpCustomProfileContextAwareness', 'DlpCustomProfileContextAwarenessSkip', 'DlpCustomProfileEntry', 'DlpCustomProfileEntryPattern', 'DlpCustomProfileSensitivityLevel', 'DlpCustomProfileSharedEntry', 'DlpPredefinedProfileEntry', 'DnsFirewallAttackMitigation', 'DnsRecordData', 'DnsRecordSettings', 'EmailRoutingCatchAllAction', 'EmailRoutingCatchAllMatcher', 'EmailRoutingRuleAction', 'EmailRoutingRuleMatcher', 'EmailSecurityDomainAuthorization', 'EmailSecurityDomainEmailsProcessed', 'FieldExtractorRule', 'FieldExtractorRuleField', 'FilterBody', 'FirewallRuleAction', 'FirewallRuleActionResponse', 'FirewallRuleFilter', 'FlagshipFlagRule', 'FlagshipFlagRuleCondition', 'FlagshipFlagRuleConditionClause', 'FlagshipFlagRuleConditionClauseClause', 'FlagshipFlagRuleConditionClauseClauseClause', 'FlagshipFlagRuleConditionClauseClauseClauseClause', 'FlagshipFlagRuleConditionClauseClauseClauseClauseClause', 'FlagshipFlagRuleRollout', 'HealthcheckHttpConfig', 'HealthcheckTcpConfig', 'HyperdriveConfigCaching', 'HyperdriveConfigMtls', 'HyperdriveConfigOrigin', 'ImageVariantOptions', 'KeylessCertificateTunnel', 'ListItem', 'ListItemHostname', 'ListItemRedirect', 'LoadBalancerAdaptiveRouting', 'LoadBalancerLocationStrategy', 'LoadBalancerMonitorGroupMember', 'LoadBalancerPoolLoadShedding', 'LoadBalancerPoolNotificationFilter', 'LoadBalancerPoolNotificationFilterOrigin', 'LoadBalancerPoolNotificationFilterPool', 'LoadBalancerPoolOrigin', 'LoadBalancerPoolOriginHeader', 'LoadBalancerPoolOriginSteering', 'LoadBalancerPoolSet', 'LoadBalancerPoolSetFixedResponse', 'LoadBalancerPoolSetMatch', 'LoadBalancerPoolSetMatchTopology', 'LoadBalancerPoolSetOverrides', 'LoadBalancerRandomSteering', 'LoadBalancerRule', 'LoadBalancerRuleFixedResponse', 'LoadBalancerRuleOverrides', 'LoadBalancerRuleOverridesAdaptiveRouting', 'LoadBalancerRuleOverridesLocationStrategy', 'LoadBalancerRuleOverridesRandomSteering', 'LoadBalancerRuleOverridesSessionAffinityAttributes', 'LoadBalancerSessionAffinityAttributes', 'LogExplorerDatasetField', 'LogpushJobOutputOptions', 'MagicNetworkMonitoringConfigurationWarpDevice', 'MagicTransitCf1SiteBody', 'MagicTransitCf1SiteBodyLocation', 'MagicTransitCf1SiteLocation', 'MagicTransitConnectorDevice', 'MagicTransitSiteAclLan1', 'MagicTransitSiteAclLan2', 'MagicTransitSiteLanNat', 'MagicTransitSiteLanRemoteSubnet', 'MagicTransitSiteLanRoutedSubnet', 'MagicTransitSiteLanRoutedSubnetNat', 'MagicTransitSiteLanStaticAddressing', 'MagicTransitSiteLanStaticAddressingDhcpRelay', 'MagicTransitSiteLanStaticAddressingDhcpServer', 'MagicTransitSiteLanStaticAddressingDhcpServerDhcpOption', 'MagicTransitSiteLocation', 'MagicTransitSiteWanStaticAddressing', 'MagicWanGreTunnelBgp', 'MagicWanGreTunnelBgpStatus', 'MagicWanGreTunnelHealthCheck', 'MagicWanGreTunnelHealthCheckTarget', 'MagicWanIpsecTunnelBgp', 'MagicWanIpsecTunnelBgpStatus', 'MagicWanIpsecTunnelCustomRemoteIdentities', 'MagicWanIpsecTunnelHealthCheck', 'MagicWanIpsecTunnelHealthCheckTarget', 'MagicWanIpsecTunnelPskMetadata', 'MagicWanStaticRouteScope', 'ManagedHeadersManagedRequestHeader', 'ManagedHeadersManagedResponseHeader', 'ManagedTransformsManagedRequestHeader', 'ManagedTransformsManagedResponseHeader', 'MonetizationRulesRule', 'MoqRelayConfig', 'MoqRelayConfigLingeringSubscribe', 'MoqRelayConfigUpstreams', 'MoqRelayConfigUpstreamsUpstream', 'NelSettingValue', 'NotificationPolicyFilters', 'NotificationPolicyMechanisms', 'NotificationPolicyMechanismsEmail', 'NotificationPolicyMechanismsPagerduty', 'NotificationPolicyMechanismsWebhook', 'OauthClientClientUriVerification', 'ObservatoryScheduledTestSchedule', 'ObservatoryScheduledTestTest', 'ObservatoryScheduledTestTestDesktopReport', 'ObservatoryScheduledTestTestDesktopReportError', 'ObservatoryScheduledTestTestMobileReport', 'ObservatoryScheduledTestTestMobileReportError', 'ObservatoryScheduledTestTestRegion', 'OrganizationMeta', 'OrganizationMetaTenantFlags', 'OrganizationParent', 'OrganizationProfile', 'PageRuleActions', 'PageRuleActionsCacheKeyFields', 'PageRuleActionsCacheKeyFieldsCookie', 'PageRuleActionsCacheKeyFieldsHeader', 'PageRuleActionsCacheKeyFieldsHost', 'PageRuleActionsCacheKeyFieldsQueryString', 'PageRuleActionsCacheKeyFieldsUser', 'PageRuleActionsForwardingUrl', 'PagesDomainValidationData', 'PagesDomainVerificationData', 'PagesProjectBuildConfig', 'PagesProjectBuildImageAutoUpgrade', 'PagesProjectCanonicalDeployment', 'PagesProjectCanonicalDeploymentBuildConfig', 'PagesProjectCanonicalDeploymentDeploymentTrigger', 'PagesProjectCanonicalDeploymentDeploymentTriggerMetadata', 'PagesProjectCanonicalDeploymentEnvVars', 'PagesProjectCanonicalDeploymentLatestStage', 'PagesProjectCanonicalDeploymentSource', 'PagesProjectCanonicalDeploymentSourceConfig', 'PagesProjectCanonicalDeploymentStage', 'PagesProjectDeploymentConfigs', 'PagesProjectDeploymentConfigsPreview', 'PagesProjectDeploymentConfigsPreviewAiBindings', 'PagesProjectDeploymentConfigsPreviewAnalyticsEngineDatasets', 'PagesProjectDeploymentConfigsPreviewBrowsers', 'PagesProjectDeploymentConfigsPreviewD1Databases', 'PagesProjectDeploymentConfigsPreviewDurableObjectNamespaces', 'PagesProjectDeploymentConfigsPreviewEnvVars', 'PagesProjectDeploymentConfigsPreviewHyperdriveBindings', 'PagesProjectDeploymentConfigsPreviewKvNamespaces', 'PagesProjectDeploymentConfigsPreviewLimits', 'PagesProjectDeploymentConfigsPreviewMtlsCertificates', 'PagesProjectDeploymentConfigsPreviewPlacement', 'PagesProjectDeploymentConfigsPreviewQueueProducers', 'PagesProjectDeploymentConfigsPreviewR2Buckets', 'PagesProjectDeploymentConfigsPreviewServices', 'PagesProjectDeploymentConfigsPreviewVectorizeBindings', 'PagesProjectDeploymentConfigsProduction', 'PagesProjectDeploymentConfigsProductionAiBindings', 'PagesProjectDeploymentConfigsProductionAnalyticsEngineDatasets', 'PagesProjectDeploymentConfigsProductionBrowsers', 'PagesProjectDeploymentConfigsProductionD1Databases', 'PagesProjectDeploymentConfigsProductionDurableObjectNamespaces', 'PagesProjectDeploymentConfigsProductionEnvVars', 'PagesProjectDeploymentConfigsProductionHyperdriveBindings', 'PagesProjectDeploymentConfigsProductionKvNamespaces', 'PagesProjectDeploymentConfigsProductionLimits', 'PagesProjectDeploymentConfigsProductionMtlsCertificates', 'PagesProjectDeploymentConfigsProductionPlacement', 'PagesProjectDeploymentConfigsProductionQueueProducers', 'PagesProjectDeploymentConfigsProductionR2Buckets', 'PagesProjectDeploymentConfigsProductionServices', 'PagesProjectDeploymentConfigsProductionVectorizeBindings', 'PagesProjectLatestDeployment', 'PagesProjectLatestDeploymentBuildConfig', 'PagesProjectLatestDeploymentDeploymentTrigger', 'PagesProjectLatestDeploymentDeploymentTriggerMetadata', 'PagesProjectLatestDeploymentEnvVars', 'PagesProjectLatestDeploymentLatestStage', 'PagesProjectLatestDeploymentSource', 'PagesProjectLatestDeploymentSourceConfig', 'PagesProjectLatestDeploymentStage', 'PagesProjectSource', 'PagesProjectSourceConfig', 'PipelineSinkConfig', 'PipelineSinkConfigCredentials', 'PipelineSinkConfigFileNaming', 'PipelineSinkConfigPartitioning', 'PipelineSinkConfigRollingPolicy', 'PipelineSinkFormat', 'PipelineSinkSchema', 'PipelineSinkSchemaField', 'PipelineSinkUsedBy', 'PipelineStreamFormat', 'PipelineStreamHttp', 'PipelineStreamHttpCors', 'PipelineStreamSchema', 'PipelineStreamSchemaField', 'PipelineStreamWorkerBinding', 'PipelineTable', 'PrecursorRule', 'QueueConsumer', 'QueueConsumerSettings', 'QueueConsumerSettingsEmail', 'QueueConsumerSettingsPagerduty', 'QueueConsumerSettingsWebhook', 'QueueProducer', 'QueueSettings', 'R2BucketCorsRule', 'R2BucketCorsRuleAllowed', 'R2BucketEventNotificationRule', 'R2BucketLifecycleRule', 'R2BucketLifecycleRuleAbortMultipartUploadsTransition', 'R2BucketLifecycleRuleAbortMultipartUploadsTransitionCondition', 'R2BucketLifecycleRuleConditions', 'R2BucketLifecycleRuleDeleteObjectsTransition', 'R2BucketLifecycleRuleDeleteObjectsTransitionCondition', 'R2BucketLifecycleRuleStorageClassTransition', 'R2BucketLifecycleRuleStorageClassTransitionCondition', 'R2BucketLockRule', 'R2BucketLockRuleCondition', 'R2BucketSippyDestination', 'R2BucketSippySource', 'R2CustomDomainStatus', 'R2DataCatalogCredential', 'R2DataCatalogMaintenanceConfig', 'R2DataCatalogMaintenanceConfigCompaction', 'R2DataCatalogMaintenanceConfigSnapshotExpiration', 'RateLimitAction', 'RateLimitActionResponse', 'RateLimitMatch', 'RateLimitMatchHeader', 'RateLimitMatchRequest', 'RateLimitMatchResponse', 'RecordData', 'RecordSettings', 'RiskBehaviorBehaviors', 'RulesetRule', 'RulesetRuleActionParameters', 'RulesetRuleActionParametersAlgorithm', 'RulesetRuleActionParametersAutominify', 'RulesetRuleActionParametersBrowserTtl', 'RulesetRuleActionParametersCacheKey', 'RulesetRuleActionParametersCacheKeyCustomKey', 'RulesetRuleActionParametersCacheKeyCustomKeyCookie', 'RulesetRuleActionParametersCacheKeyCustomKeyHeader', 'RulesetRuleActionParametersCacheKeyCustomKeyHost', 'RulesetRuleActionParametersCacheKeyCustomKeyQueryString', 'RulesetRuleActionParametersCacheKeyCustomKeyQueryStringExclude', 'RulesetRuleActionParametersCacheKeyCustomKeyQueryStringInclude', 'RulesetRuleActionParametersCacheKeyCustomKeyUser', 'RulesetRuleActionParametersCacheReserve', 'RulesetRuleActionParametersCookieField', 'RulesetRuleActionParametersEdgeTtl', 'RulesetRuleActionParametersEdgeTtlStatusCodeTtl', 'RulesetRuleActionParametersEdgeTtlStatusCodeTtlStatusCodeRange', 'RulesetRuleActionParametersFromList', 'RulesetRuleActionParametersFromValue', 'RulesetRuleActionParametersFromValueTargetUrl', 'RulesetRuleActionParametersHeaders', 'RulesetRuleActionParametersImmutable', 'RulesetRuleActionParametersMatchedData', 'RulesetRuleActionParametersMaxAge', 'RulesetRuleActionParametersMustRevalidate', 'RulesetRuleActionParametersMustUnderstand', 'RulesetRuleActionParametersNoCache', 'RulesetRuleActionParametersNoStore', 'RulesetRuleActionParametersNoTransform', 'RulesetRuleActionParametersOrigin', 'RulesetRuleActionParametersOriginRangeRequests', 'RulesetRuleActionParametersOverrides', 'RulesetRuleActionParametersOverridesCategory', 'RulesetRuleActionParametersOverridesRule', 'RulesetRuleActionParametersPrivate', 'RulesetRuleActionParametersProxyRevalidate', 'RulesetRuleActionParametersPublic', 'RulesetRuleActionParametersRawResponseField', 'RulesetRuleActionParametersRequestField', 'RulesetRuleActionParametersResponse', 'RulesetRuleActionParametersResponseField', 'RulesetRuleActionParametersSMaxage', 'RulesetRuleActionParametersServeStale', 'RulesetRuleActionParametersSni', 'RulesetRuleActionParametersStaleIfError', 'RulesetRuleActionParametersStaleWhileRevalidate', 'RulesetRuleActionParametersTransformedRequestField', 'RulesetRuleActionParametersUri', 'RulesetRuleActionParametersUriPath', 'RulesetRuleActionParametersUriQuery', 'RulesetRuleActionParametersVary', 'RulesetRuleActionParametersVaryDefault', 'RulesetRuleActionParametersVaryHeaders', 'RulesetRuleExposedCredentialCheck', 'RulesetRuleLogging', 'RulesetRuleRatelimit', 'ShareExcludedRecipient', 'ShareRecipient', 'ShareRecipientResource', 'ShareResource', 'SnippetFile', 'SnippetMetadata', 'SnippetRulesRule', 'SnippetsMetadata', 'SpectrumApplicationDns', 'SpectrumApplicationEdgeIps', 'SpectrumApplicationOriginDns', 'SsoConnectorVerification', 'StaticRouteScope', 'StreamAudioTrackAudio', 'StreamDownloadAudio', 'StreamDownloadDefault', 'StreamInput', 'StreamLiveInputPlayback', 'StreamLiveInputRecording', 'StreamLiveInputRtmps', 'StreamLiveInputRtmpsPlayback', 'StreamLiveInputSrt', 'StreamLiveInputSrtPlayback', 'StreamLiveInputWebRtc', 'StreamLiveInputWebRtcPlayback', 'StreamPlayback', 'StreamPublicDetails', 'StreamStatus', 'StreamWatermark', 'TeamsAccountSettings', 'TeamsAccountSettingsActivityLog', 'TeamsAccountSettingsAntivirus', 'TeamsAccountSettingsAntivirusNotificationSettings', 'TeamsAccountSettingsBlockPage', 'TeamsAccountSettingsBodyScanning', 'TeamsAccountSettingsBrowserIsolation', 'TeamsAccountSettingsCertificate', 'TeamsAccountSettingsCustomCertificate', 'TeamsAccountSettingsExtendedEmailMatching', 'TeamsAccountSettingsFips', 'TeamsAccountSettingsHostSelector', 'TeamsAccountSettingsInspection', 'TeamsAccountSettingsProtocolDetection', 'TeamsAccountSettingsRegions', 'TeamsAccountSettingsRegionsCertificate', 'TeamsAccountSettingsRegionsTlsDecrypt', 'TeamsAccountSettingsSandbox', 'TeamsAccountSettingsTlsDecrypt', 'TeamsListItem', 'TeamsLocationEndpoints', 'TeamsLocationEndpointsDoh', 'TeamsLocationEndpointsDohNetwork', 'TeamsLocationEndpointsDot', 'TeamsLocationEndpointsDotNetwork', 'TeamsLocationEndpointsIpv4', 'TeamsLocationEndpointsIpv6', 'TeamsLocationEndpointsIpv6Network', 'TeamsLocationMaxTtl', 'TeamsLocationNetwork', 'TeamsRuleExpiration', 'TeamsRuleRuleSettings', 'TeamsRuleRuleSettingsBisoAdminControls', 'TeamsRuleRuleSettingsBlockPage', 'TeamsRuleRuleSettingsCheckSession', 'TeamsRuleRuleSettingsDnsResolvers', 'TeamsRuleRuleSettingsDnsResolversIpv4', 'TeamsRuleRuleSettingsDnsResolversIpv6', 'TeamsRuleRuleSettingsEgress', 'TeamsRuleRuleSettingsForensicCopy', 'TeamsRuleRuleSettingsForward', 'TeamsRuleRuleSettingsL4override', 'TeamsRuleRuleSettingsNotificationSettings', 'TeamsRuleRuleSettingsPayloadLog', 'TeamsRuleRuleSettingsQuarantine', 'TeamsRuleRuleSettingsRedirect', 'TeamsRuleRuleSettingsResolveDnsInternally', 'TeamsRuleRuleSettingsUntrustedCert', 'TeamsRuleSchedule', 'TokenValidationConfigCredentials', 'TokenValidationConfigCredentialsKey', 'TokenValidationRulesPosition', 'TokenValidationRulesSelector', 'TokenValidationRulesSelectorExclude', 'TokenValidationRulesSelectorInclude', 'TunnelConfigConfig', 'TunnelConfigConfigIngress', 'TunnelConfigConfigIngressOriginRequest', 'TunnelConfigConfigIngressOriginRequestAccess', 'TunnelConfigConfigOriginRequest', 'TunnelConfigConfigOriginRequestAccess', 'TunnelConnection', 'UserAgentBlockingRuleConfiguration', 'UserGroupMembersMember', 'UserGroupPolicy', 'UserGroupPolicyPermissionGroup', 'UserGroupPolicyResourceGroup', 'UserOrganization', 'VulnerabilityScannerTargetEnvironmentTarget', 'WaitingRoomAdditionalRoute', 'WaitingRoomCookieAttributes', 'WaitingRoomRulesRule', 'WebAnalyticsSiteRule', 'WebAnalyticsSiteRuleset', 'WorkerCronTriggerSchedule', 'WorkerObservability', 'WorkerObservabilityAgents', 'WorkerObservabilityIssues', 'WorkerObservabilityLogs', 'WorkerObservabilityTraces', 'WorkerPreviewsBaseConfig', 'WorkerPreviewsBaseConfigCacheOptions', 'WorkerPreviewsBaseConfigEnv', 'WorkerPreviewsBaseConfigLimits', 'WorkerPreviewsBaseConfigObservability', 'WorkerPreviewsBaseConfigObservabilityAgents', 'WorkerPreviewsBaseConfigObservabilityIssues', 'WorkerPreviewsBaseConfigObservabilityLogs', 'WorkerPreviewsBaseConfigObservabilityTraces', 'WorkerPreviewsBaseConfigPlacement', 'WorkerPreviewsBaseConfigPlacementTarget', 'WorkerPreviewsBaseConfigTailConsumer', 'WorkerReferences', 'WorkerReferencesDispatchNamespaceOutbound', 'WorkerReferencesDomain', 'WorkerReferencesDurableObject', 'WorkerReferencesQueue', 'WorkerReferencesWorker', 'WorkerScriptAnnotations', 'WorkerScriptAssets', 'WorkerScriptAssetsConfig', 'WorkerScriptBinding', 'WorkerScriptBindingOutbound', 'WorkerScriptBindingOutboundParam', 'WorkerScriptBindingOutboundWorker', 'WorkerScriptBindingRetry', 'WorkerScriptBindingSimple', 'WorkerScriptCacheOptions', 'WorkerScriptCodeUpdateStrategy', 'WorkerScriptExports', 'WorkerScriptExportsCache', 'WorkerScriptFiles', 'WorkerScriptLimits', 'WorkerScriptMigrations', 'WorkerScriptMigrationsRenamedClass', 'WorkerScriptMigrationsStep', 'WorkerScriptMigrationsStepRenamedClass', 'WorkerScriptMigrationsStepTransferredClass', 'WorkerScriptMigrationsTransferredClass', 'WorkerScriptNamedHandler', 'WorkerScriptObservability', 'WorkerScriptObservabilityAgents', 'WorkerScriptObservabilityIssues', 'WorkerScriptObservabilityLogs', 'WorkerScriptObservabilityTraces', 'WorkerScriptPackageDependency', 'WorkerScriptPlacement', 'WorkerScriptPlacementTarget', 'WorkerScriptTailConsumer', 'WorkerSubdomain', 'WorkerTailConsumer', 'WorkerVersionAnnotations', 'WorkerVersionAssets', 'WorkerVersionAssetsConfig', 'WorkerVersionBinding', 'WorkerVersionBindingOutbound', 'WorkerVersionBindingOutboundParam', 'WorkerVersionBindingOutboundWorker', 'WorkerVersionBindingSimple', 'WorkerVersionCacheOptions', 'WorkerVersionContainer', 'WorkerVersionExports', 'WorkerVersionExportsCache', 'WorkerVersionExportsReconciliation', 'WorkerVersionExportsReconciliationInfo', 'WorkerVersionExportsReconciliationRenamed', 'WorkerVersionExportsReconciliationTransferPending', 'WorkerVersionExportsReconciliationTransferred', 'WorkerVersionExportsReconciliationWarning', 'WorkerVersionLimits', 'WorkerVersionMigrations', 'WorkerVersionMigrationsRenamedClass', 'WorkerVersionMigrationsStep', 'WorkerVersionMigrationsStepRenamedClass', 'WorkerVersionMigrationsStepTransferredClass', 'WorkerVersionMigrationsTransferredClass', 'WorkerVersionModule', 'WorkerVersionPackageDependency', 'WorkerVersionPlacement', 'WorkerVersionPlacementTarget', 'WorkersCronTriggerSchedule', 'WorkersDeploymentAnnotations', 'WorkersDeploymentCodeUpdateStrategy', 'WorkersDeploymentVersion', 'WorkersScriptAnnotations', 'WorkersScriptAssets', 'WorkersScriptAssetsConfig', 'WorkersScriptBinding', 'WorkersScriptBindingOutbound', 'WorkersScriptBindingOutboundParam', 'WorkersScriptBindingOutboundWorker', 'WorkersScriptBindingRetry', 'WorkersScriptBindingSimple', 'WorkersScriptCacheOptions', 'WorkersScriptCodeUpdateStrategy', 'WorkersScriptExports', 'WorkersScriptExportsCache', 'WorkersScriptFiles', 'WorkersScriptLimits', 'WorkersScriptMigrations', 'WorkersScriptMigrationsRenamedClass', 'WorkersScriptMigrationsStep', 'WorkersScriptMigrationsStepRenamedClass', 'WorkersScriptMigrationsStepTransferredClass', 'WorkersScriptMigrationsTransferredClass', 'WorkersScriptNamedHandler', 'WorkersScriptObservability', 'WorkersScriptObservabilityAgents', 'WorkersScriptObservabilityIssues', 'WorkersScriptObservabilityLogs', 'WorkersScriptObservabilityTraces', 'WorkersScriptPackageDependency', 'WorkersScriptPlacement', 'WorkersScriptPlacementTarget', 'WorkersScriptTailConsumer', 'WorkflowConcurrency', 'WorkflowDefaultRetention', 'WorkflowLimits', 'WorkflowSchedule', 'ZeroTrustAccessAiControlsMcpPortalServer', 'ZeroTrustAccessAiControlsMcpPortalServerUpdatedPrompt', 'ZeroTrustAccessAiControlsMcpPortalServerUpdatedTool', 'ZeroTrustAccessAiControlsMcpServerAuthConfigSummary', 'ZeroTrustAccessAiControlsMcpServerAuthConfigSummaryConfig', 'ZeroTrustAccessAiControlsMcpServerAuthConfigSummaryRegistrationInfo', 'ZeroTrustAccessAiControlsMcpServerErrorDetails', 'ZeroTrustAccessAiControlsMcpServerUpdatedPrompt', 'ZeroTrustAccessAiControlsMcpServerUpdatedTool', 'ZeroTrustAccessApplicationCorsHeaders', 'ZeroTrustAccessApplicationDestination', 'ZeroTrustAccessApplicationDestinationOverride', 'ZeroTrustAccessApplicationFooterLink', 'ZeroTrustAccessApplicationLandingPageDesign', 'ZeroTrustAccessApplicationMfaConfig', 'ZeroTrustAccessApplicationOauthConfiguration', 'ZeroTrustAccessApplicationOauthConfigurationDynamicClientRegistration', 'ZeroTrustAccessApplicationOauthConfigurationGrant', 'ZeroTrustAccessApplicationPolicy', 'ZeroTrustAccessApplicationPolicyConnectionRules', 'ZeroTrustAccessApplicationPolicyConnectionRulesRdp', 'ZeroTrustAccessApplicationPolicyConnectionRulesSsh', 'ZeroTrustAccessApplicationPolicyExclude', 'ZeroTrustAccessApplicationPolicyExcludeAnyValidServiceToken', 'ZeroTrustAccessApplicationPolicyExcludeAuthContext', 'ZeroTrustAccessApplicationPolicyExcludeAuthMethod', 'ZeroTrustAccessApplicationPolicyExcludeAzureAd', 'ZeroTrustAccessApplicationPolicyExcludeCertificate', 'ZeroTrustAccessApplicationPolicyExcludeCommonName', 'ZeroTrustAccessApplicationPolicyExcludeDevicePosture', 'ZeroTrustAccessApplicationPolicyExcludeEmail', 'ZeroTrustAccessApplicationPolicyExcludeEmailDomain', 'ZeroTrustAccessApplicationPolicyExcludeEmailList', 'ZeroTrustAccessApplicationPolicyExcludeEveryone', 'ZeroTrustAccessApplicationPolicyExcludeExternalEvaluation', 'ZeroTrustAccessApplicationPolicyExcludeGeo', 'ZeroTrustAccessApplicationPolicyExcludeGithubOrganization', 'ZeroTrustAccessApplicationPolicyExcludeGroup', 'ZeroTrustAccessApplicationPolicyExcludeGsuite', 'ZeroTrustAccessApplicationPolicyExcludeIp', 'ZeroTrustAccessApplicationPolicyExcludeIpList', 'ZeroTrustAccessApplicationPolicyExcludeLinkedAppToken', 'ZeroTrustAccessApplicationPolicyExcludeLoginMethod', 'ZeroTrustAccessApplicationPolicyExcludeOidc', 'ZeroTrustAccessApplicationPolicyExcludeOkta', 'ZeroTrustAccessApplicationPolicyExcludeSaml', 'ZeroTrustAccessApplicationPolicyExcludeServiceToken', 'ZeroTrustAccessApplicationPolicyInclude', 'ZeroTrustAccessApplicationPolicyIncludeAnyValidServiceToken', 'ZeroTrustAccessApplicationPolicyIncludeAuthContext', 'ZeroTrustAccessApplicationPolicyIncludeAuthMethod', 'ZeroTrustAccessApplicationPolicyIncludeAzureAd', 'ZeroTrustAccessApplicationPolicyIncludeCertificate', 'ZeroTrustAccessApplicationPolicyIncludeCommonName', 'ZeroTrustAccessApplicationPolicyIncludeDevicePosture', 'ZeroTrustAccessApplicationPolicyIncludeEmail', 'ZeroTrustAccessApplicationPolicyIncludeEmailDomain', 'ZeroTrustAccessApplicationPolicyIncludeEmailList', 'ZeroTrustAccessApplicationPolicyIncludeEveryone', 'ZeroTrustAccessApplicationPolicyIncludeExternalEvaluation', 'ZeroTrustAccessApplicationPolicyIncludeGeo', 'ZeroTrustAccessApplicationPolicyIncludeGithubOrganization', 'ZeroTrustAccessApplicationPolicyIncludeGroup', 'ZeroTrustAccessApplicationPolicyIncludeGsuite', 'ZeroTrustAccessApplicationPolicyIncludeIp', 'ZeroTrustAccessApplicationPolicyIncludeIpList', 'ZeroTrustAccessApplicationPolicyIncludeLinkedAppToken', 'ZeroTrustAccessApplicationPolicyIncludeLoginMethod', 'ZeroTrustAccessApplicationPolicyIncludeOidc', 'ZeroTrustAccessApplicationPolicyIncludeOkta', 'ZeroTrustAccessApplicationPolicyIncludeSaml', 'ZeroTrustAccessApplicationPolicyIncludeServiceToken', 'ZeroTrustAccessApplicationPolicyMfaConfig', 'ZeroTrustAccessApplicationPolicyRequire', 'ZeroTrustAccessApplicationPolicyRequireAnyValidServiceToken', 'ZeroTrustAccessApplicationPolicyRequireAuthContext', 'ZeroTrustAccessApplicationPolicyRequireAuthMethod', 'ZeroTrustAccessApplicationPolicyRequireAzureAd', 'ZeroTrustAccessApplicationPolicyRequireCertificate', 'ZeroTrustAccessApplicationPolicyRequireCommonName', 'ZeroTrustAccessApplicationPolicyRequireDevicePosture', 'ZeroTrustAccessApplicationPolicyRequireEmail', 'ZeroTrustAccessApplicationPolicyRequireEmailDomain', 'ZeroTrustAccessApplicationPolicyRequireEmailList', 'ZeroTrustAccessApplicationPolicyRequireEveryone', 'ZeroTrustAccessApplicationPolicyRequireExternalEvaluation', 'ZeroTrustAccessApplicationPolicyRequireGeo', 'ZeroTrustAccessApplicationPolicyRequireGithubOrganization', 'ZeroTrustAccessApplicationPolicyRequireGroup', 'ZeroTrustAccessApplicationPolicyRequireGsuite', 'ZeroTrustAccessApplicationPolicyRequireIp', 'ZeroTrustAccessApplicationPolicyRequireIpList', 'ZeroTrustAccessApplicationPolicyRequireLinkedAppToken', 'ZeroTrustAccessApplicationPolicyRequireLoginMethod', 'ZeroTrustAccessApplicationPolicyRequireOidc', 'ZeroTrustAccessApplicationPolicyRequireOkta', 'ZeroTrustAccessApplicationPolicyRequireSaml', 'ZeroTrustAccessApplicationPolicyRequireServiceToken', 'ZeroTrustAccessApplicationSaasApp', 'ZeroTrustAccessApplicationSaasAppCustomAttribute', 'ZeroTrustAccessApplicationSaasAppCustomAttributeSource', 'ZeroTrustAccessApplicationSaasAppCustomAttributeSourceNameByIdp', 'ZeroTrustAccessApplicationSaasAppCustomClaim', 'ZeroTrustAccessApplicationSaasAppCustomClaimSource', 'ZeroTrustAccessApplicationSaasAppHybridAndImplicitOptions', 'ZeroTrustAccessApplicationSaasAppRefreshTokenOptions', 'ZeroTrustAccessApplicationScimConfig', 'ZeroTrustAccessApplicationScimConfigAuthentication', 'ZeroTrustAccessApplicationScimConfigMapping', 'ZeroTrustAccessApplicationScimConfigMappingOperations', 'ZeroTrustAccessApplicationTargetCriteria', 'ZeroTrustAccessApplicationTargetCriteriaExclude', 'ZeroTrustAccessApplicationTargetCriteriaExcludeTargetAttributes', 'ZeroTrustAccessApplicationTargetCriteriaInclude', 'ZeroTrustAccessApplicationTargetCriteriaIncludeTargetAttributes', 'ZeroTrustAccessApplicationTargetCriteriaRequire', 'ZeroTrustAccessApplicationTargetCriteriaRequireTargetAttributes', 'ZeroTrustAccessCustomPageWarning', 'ZeroTrustAccessGroupExclude', 'ZeroTrustAccessGroupExcludeAnyValidServiceToken', 'ZeroTrustAccessGroupExcludeAuthContext', 'ZeroTrustAccessGroupExcludeAuthMethod', 'ZeroTrustAccessGroupExcludeAzureAd', 'ZeroTrustAccessGroupExcludeCertificate', 'ZeroTrustAccessGroupExcludeCloudflareAccountMember', 'ZeroTrustAccessGroupExcludeCommonName', 'ZeroTrustAccessGroupExcludeDevicePosture', 'ZeroTrustAccessGroupExcludeEmail', 'ZeroTrustAccessGroupExcludeEmailDomain', 'ZeroTrustAccessGroupExcludeEmailList', 'ZeroTrustAccessGroupExcludeEveryone', 'ZeroTrustAccessGroupExcludeExternalEvaluation', 'ZeroTrustAccessGroupExcludeGeo', 'ZeroTrustAccessGroupExcludeGithubOrganization', 'ZeroTrustAccessGroupExcludeGroup', 'ZeroTrustAccessGroupExcludeGsuite', 'ZeroTrustAccessGroupExcludeIp', 'ZeroTrustAccessGroupExcludeIpList', 'ZeroTrustAccessGroupExcludeLinkedAppToken', 'ZeroTrustAccessGroupExcludeLoginMethod', 'ZeroTrustAccessGroupExcludeOidc', 'ZeroTrustAccessGroupExcludeOkta', 'ZeroTrustAccessGroupExcludeSaml', 'ZeroTrustAccessGroupExcludeServiceToken', 'ZeroTrustAccessGroupExcludeServiceTokenTag', 'ZeroTrustAccessGroupExcludeUserRiskScore', 'ZeroTrustAccessGroupInclude', 'ZeroTrustAccessGroupIncludeAnyValidServiceToken', 'ZeroTrustAccessGroupIncludeAuthContext', 'ZeroTrustAccessGroupIncludeAuthMethod', 'ZeroTrustAccessGroupIncludeAzureAd', 'ZeroTrustAccessGroupIncludeCertificate', 'ZeroTrustAccessGroupIncludeCloudflareAccountMember', 'ZeroTrustAccessGroupIncludeCommonName', 'ZeroTrustAccessGroupIncludeDevicePosture', 'ZeroTrustAccessGroupIncludeEmail', 'ZeroTrustAccessGroupIncludeEmailDomain', 'ZeroTrustAccessGroupIncludeEmailList', 'ZeroTrustAccessGroupIncludeEveryone', 'ZeroTrustAccessGroupIncludeExternalEvaluation', 'ZeroTrustAccessGroupIncludeGeo', 'ZeroTrustAccessGroupIncludeGithubOrganization', 'ZeroTrustAccessGroupIncludeGroup', 'ZeroTrustAccessGroupIncludeGsuite', 'ZeroTrustAccessGroupIncludeIp', 'ZeroTrustAccessGroupIncludeIpList', 'ZeroTrustAccessGroupIncludeLinkedAppToken', 'ZeroTrustAccessGroupIncludeLoginMethod', 'ZeroTrustAccessGroupIncludeOidc', 'ZeroTrustAccessGroupIncludeOkta', 'ZeroTrustAccessGroupIncludeSaml', 'ZeroTrustAccessGroupIncludeServiceToken', 'ZeroTrustAccessGroupIncludeServiceTokenTag', 'ZeroTrustAccessGroupIncludeUserRiskScore', 'ZeroTrustAccessGroupRequire', 'ZeroTrustAccessGroupRequireAnyValidServiceToken', 'ZeroTrustAccessGroupRequireAuthContext', 'ZeroTrustAccessGroupRequireAuthMethod', 'ZeroTrustAccessGroupRequireAzureAd', 'ZeroTrustAccessGroupRequireCertificate', 'ZeroTrustAccessGroupRequireCloudflareAccountMember', 'ZeroTrustAccessGroupRequireCommonName', 'ZeroTrustAccessGroupRequireDevicePosture', 'ZeroTrustAccessGroupRequireEmail', 'ZeroTrustAccessGroupRequireEmailDomain', 'ZeroTrustAccessGroupRequireEmailList', 'ZeroTrustAccessGroupRequireEveryone', 'ZeroTrustAccessGroupRequireExternalEvaluation', 'ZeroTrustAccessGroupRequireGeo', 'ZeroTrustAccessGroupRequireGithubOrganization', 'ZeroTrustAccessGroupRequireGroup', 'ZeroTrustAccessGroupRequireGsuite', 'ZeroTrustAccessGroupRequireIp', 'ZeroTrustAccessGroupRequireIpList', 'ZeroTrustAccessGroupRequireLinkedAppToken', 'ZeroTrustAccessGroupRequireLoginMethod', 'ZeroTrustAccessGroupRequireOidc', 'ZeroTrustAccessGroupRequireOkta', 'ZeroTrustAccessGroupRequireSaml', 'ZeroTrustAccessGroupRequireServiceToken', 'ZeroTrustAccessGroupRequireServiceTokenTag', 'ZeroTrustAccessGroupRequireUserRiskScore', 'ZeroTrustAccessIdentityProviderConfig', 'ZeroTrustAccessIdentityProviderConfigHeaderAttribute', 'ZeroTrustAccessIdentityProviderSamlCertificateSet', 'ZeroTrustAccessIdentityProviderSamlCertificateSetCurrentCertificate', 'ZeroTrustAccessIdentityProviderScimConfig', 'ZeroTrustAccessInfrastructureTargetIp', 'ZeroTrustAccessInfrastructureTargetIpIpv4', 'ZeroTrustAccessInfrastructureTargetIpIpv6', 'ZeroTrustAccessMtlsHostnameSettingsSetting', 'ZeroTrustAccessPolicyApprovalGroup', 'ZeroTrustAccessPolicyConnectionRules', 'ZeroTrustAccessPolicyConnectionRulesRdp', 'ZeroTrustAccessPolicyExclude', 'ZeroTrustAccessPolicyExcludeAnyValidServiceToken', 'ZeroTrustAccessPolicyExcludeAuthContext', 'ZeroTrustAccessPolicyExcludeAuthMethod', 'ZeroTrustAccessPolicyExcludeAzureAd', 'ZeroTrustAccessPolicyExcludeCertificate', 'ZeroTrustAccessPolicyExcludeCloudflareAccountMember', 'ZeroTrustAccessPolicyExcludeCommonName', 'ZeroTrustAccessPolicyExcludeDevicePosture', 'ZeroTrustAccessPolicyExcludeEmail', 'ZeroTrustAccessPolicyExcludeEmailDomain', 'ZeroTrustAccessPolicyExcludeEmailList', 'ZeroTrustAccessPolicyExcludeEveryone', 'ZeroTrustAccessPolicyExcludeExternalEvaluation', 'ZeroTrustAccessPolicyExcludeGeo', 'ZeroTrustAccessPolicyExcludeGithubOrganization', 'ZeroTrustAccessPolicyExcludeGroup', 'ZeroTrustAccessPolicyExcludeGsuite', 'ZeroTrustAccessPolicyExcludeIp', 'ZeroTrustAccessPolicyExcludeIpList', 'ZeroTrustAccessPolicyExcludeLinkedAppToken', 'ZeroTrustAccessPolicyExcludeLoginMethod', 'ZeroTrustAccessPolicyExcludeOidc', 'ZeroTrustAccessPolicyExcludeOkta', 'ZeroTrustAccessPolicyExcludeSaml', 'ZeroTrustAccessPolicyExcludeServiceToken', 'ZeroTrustAccessPolicyExcludeServiceTokenTag', 'ZeroTrustAccessPolicyExcludeUserRiskScore', 'ZeroTrustAccessPolicyInclude', 'ZeroTrustAccessPolicyIncludeAnyValidServiceToken', 'ZeroTrustAccessPolicyIncludeAuthContext', 'ZeroTrustAccessPolicyIncludeAuthMethod', 'ZeroTrustAccessPolicyIncludeAzureAd', 'ZeroTrustAccessPolicyIncludeCertificate', 'ZeroTrustAccessPolicyIncludeCloudflareAccountMember', 'ZeroTrustAccessPolicyIncludeCommonName', 'ZeroTrustAccessPolicyIncludeDevicePosture', 'ZeroTrustAccessPolicyIncludeEmail', 'ZeroTrustAccessPolicyIncludeEmailDomain', 'ZeroTrustAccessPolicyIncludeEmailList', 'ZeroTrustAccessPolicyIncludeEveryone', 'ZeroTrustAccessPolicyIncludeExternalEvaluation', 'ZeroTrustAccessPolicyIncludeGeo', 'ZeroTrustAccessPolicyIncludeGithubOrganization', 'ZeroTrustAccessPolicyIncludeGroup', 'ZeroTrustAccessPolicyIncludeGsuite', 'ZeroTrustAccessPolicyIncludeIp', 'ZeroTrustAccessPolicyIncludeIpList', 'ZeroTrustAccessPolicyIncludeLinkedAppToken', 'ZeroTrustAccessPolicyIncludeLoginMethod', 'ZeroTrustAccessPolicyIncludeOidc', 'ZeroTrustAccessPolicyIncludeOkta', 'ZeroTrustAccessPolicyIncludeSaml', 'ZeroTrustAccessPolicyIncludeServiceToken', 'ZeroTrustAccessPolicyIncludeServiceTokenTag', 'ZeroTrustAccessPolicyIncludeUserRiskScore', 'ZeroTrustAccessPolicyMfaConfig', 'ZeroTrustAccessPolicyRequire', 'ZeroTrustAccessPolicyRequireAnyValidServiceToken', 'ZeroTrustAccessPolicyRequireAuthContext', 'ZeroTrustAccessPolicyRequireAuthMethod', 'ZeroTrustAccessPolicyRequireAzureAd', 'ZeroTrustAccessPolicyRequireCertificate', 'ZeroTrustAccessPolicyRequireCloudflareAccountMember', 'ZeroTrustAccessPolicyRequireCommonName', 'ZeroTrustAccessPolicyRequireDevicePosture', 'ZeroTrustAccessPolicyRequireEmail', 'ZeroTrustAccessPolicyRequireEmailDomain', 'ZeroTrustAccessPolicyRequireEmailList', 'ZeroTrustAccessPolicyRequireEveryone', 'ZeroTrustAccessPolicyRequireExternalEvaluation', 'ZeroTrustAccessPolicyRequireGeo', 'ZeroTrustAccessPolicyRequireGithubOrganization', 'ZeroTrustAccessPolicyRequireGroup', 'ZeroTrustAccessPolicyRequireGsuite', 'ZeroTrustAccessPolicyRequireIp', 'ZeroTrustAccessPolicyRequireIpList', 'ZeroTrustAccessPolicyRequireLinkedAppToken', 'ZeroTrustAccessPolicyRequireLoginMethod', 'ZeroTrustAccessPolicyRequireOidc', 'ZeroTrustAccessPolicyRequireOkta', 'ZeroTrustAccessPolicyRequireSaml', 'ZeroTrustAccessPolicyRequireServiceToken', 'ZeroTrustAccessPolicyRequireServiceTokenTag', 'ZeroTrustAccessPolicyRequireUserRiskScore', 'ZeroTrustCasbFindingTypeCategory', 'ZeroTrustCasbIntegrationAnthropic', 'ZeroTrustCasbIntegrationAnthropicAnthropicAdminApiKey', 'ZeroTrustCasbIntegrationAnthropicAnthropicComplianceApiKey', 'ZeroTrustCasbIntegrationAnthropicAnthropicWorkspaceApiKey', 'ZeroTrustCasbIntegrationAws', 'ZeroTrustCasbIntegrationAwsAwsIamRole', 'ZeroTrustCasbIntegrationBox', 'ZeroTrustCasbIntegrationBoxBoxServerAuthentication', 'ZeroTrustCasbIntegrationGoogleCloudPlatform', 'ZeroTrustCasbIntegrationGoogleCloudPlatformGoogleCloudPlatformServiceAccount', 'ZeroTrustCasbIntegrationGoogleWorkspace', 'ZeroTrustCasbIntegrationGoogleWorkspaceGoogleDomainWideDelegationServiceAccount', 'ZeroTrustCasbIntegrationOpenai', 'ZeroTrustCasbIntegrationOpenaiChatgptComplianceApiKey', 'ZeroTrustCasbIntegrationOpenaiChatgptStandardApiKey', 'ZeroTrustCasbPolicyActions', 'ZeroTrustCasbPolicyActionsRemediationType', 'ZeroTrustCasbPolicyActionsWebhookConfig', 'ZeroTrustCasbWebhookHeader', 'ZeroTrustCwsDomainAclEntry', 'ZeroTrustCwsPolicySetPolicy', 'ZeroTrustDeviceCustomProfileBrowserExtensionConfig', 'ZeroTrustDeviceCustomProfileDnsSearchSuffix', 'ZeroTrustDeviceCustomProfileExclude', 'ZeroTrustDeviceCustomProfileFallbackDomain', 'ZeroTrustDeviceCustomProfileGlobalAcceleration', 'ZeroTrustDeviceCustomProfileInclude', 'ZeroTrustDeviceCustomProfileLocalDomainFallbackDomain', 'ZeroTrustDeviceCustomProfileServiceModeV2', 'ZeroTrustDeviceCustomProfileTargetTest', 'ZeroTrustDeviceCustomProfileVirtualNetworks', 'ZeroTrustDeviceDefaultProfileDnsSearchSuffix', 'ZeroTrustDeviceDefaultProfileExclude', 'ZeroTrustDeviceDefaultProfileFallbackDomain', 'ZeroTrustDeviceDefaultProfileGlobalAcceleration', 'ZeroTrustDeviceDefaultProfileInclude', 'ZeroTrustDeviceDefaultProfileLocalDomainFallbackDomain', 'ZeroTrustDeviceDefaultProfileServiceModeV2', 'ZeroTrustDeviceDefaultProfileVirtualNetworks', 'ZeroTrustDeviceDeploymentGroupsVersionConfig', 'ZeroTrustDeviceManagedNetworksConfig', 'ZeroTrustDevicePostureIntegrationConfig', 'ZeroTrustDevicePostureRuleInput', 'ZeroTrustDevicePostureRuleInputLocations', 'ZeroTrustDevicePostureRuleMatch', 'ZeroTrustDeviceSubnetCapacity', 'ZeroTrustDexRuleTargetedTest', 'ZeroTrustDexRuleTargetedTestData', 'ZeroTrustDexTestData', 'ZeroTrustDexTestTargetPolicy', 'ZeroTrustDlpCustomEntryConfidence', 'ZeroTrustDlpCustomEntryPattern', 'ZeroTrustDlpCustomEntryProfile', 'ZeroTrustDlpCustomEntryVariant', 'ZeroTrustDlpCustomProfileContextAwareness', 'ZeroTrustDlpCustomProfileContextAwarenessSkip', 'ZeroTrustDlpCustomProfileEntry', 'ZeroTrustDlpCustomProfileEntryPattern', 'ZeroTrustDlpCustomProfileSensitivityLevel', 'ZeroTrustDlpCustomProfileSharedEntry', 'ZeroTrustDlpDataClassSensitivityLevel', 'ZeroTrustDlpDataTagCategoryTag', 'ZeroTrustDlpDatasetColumn', 'ZeroTrustDlpDatasetDataset', 'ZeroTrustDlpDatasetDatasetColumn', 'ZeroTrustDlpDatasetDatasetUpload', 'ZeroTrustDlpDatasetUpload', 'ZeroTrustDlpEntryConfidence', 'ZeroTrustDlpEntryPattern', 'ZeroTrustDlpEntryProfile', 'ZeroTrustDlpEntryVariant', 'ZeroTrustDlpIntegrationEntryConfidence', 'ZeroTrustDlpIntegrationEntryPattern', 'ZeroTrustDlpIntegrationEntryProfile', 'ZeroTrustDlpIntegrationEntryVariant', 'ZeroTrustDlpPredefinedEntryConfidence', 'ZeroTrustDlpPredefinedEntryPattern', 'ZeroTrustDlpPredefinedEntryProfile', 'ZeroTrustDlpPredefinedEntryVariant', 'ZeroTrustDlpPredefinedProfileEntry', 'ZeroTrustDlpProximityValidatorReferencedBy', 'ZeroTrustDlpProximityValidatorReferencedByEntry', 'ZeroTrustDlpProximityValidatorWord', 'ZeroTrustDlpSensitivityGroupLevel', 'ZeroTrustDlpSettingsPayloadLogging', 'ZeroTrustDnsLocationEndpoints', 'ZeroTrustDnsLocationEndpointsDoh', 'ZeroTrustDnsLocationEndpointsDohNetwork', 'ZeroTrustDnsLocationEndpointsDot', 'ZeroTrustDnsLocationEndpointsDotNetwork', 'ZeroTrustDnsLocationEndpointsIpv4', 'ZeroTrustDnsLocationEndpointsIpv6', 'ZeroTrustDnsLocationEndpointsIpv6Network', 'ZeroTrustDnsLocationMaxTtl', 'ZeroTrustDnsLocationNetwork', 'ZeroTrustGatewayLoggingSettingsByRuleType', 'ZeroTrustGatewayLoggingSettingsByRuleTypeDns', 'ZeroTrustGatewayLoggingSettingsByRuleTypeHttp', 'ZeroTrustGatewayLoggingSettingsByRuleTypeL4', 'ZeroTrustGatewayPolicyExpiration', 'ZeroTrustGatewayPolicyRuleSettings', 'ZeroTrustGatewayPolicyRuleSettingsBisoAdminControls', 'ZeroTrustGatewayPolicyRuleSettingsBlockPage', 'ZeroTrustGatewayPolicyRuleSettingsCheckSession', 'ZeroTrustGatewayPolicyRuleSettingsDnsResolvers', 'ZeroTrustGatewayPolicyRuleSettingsDnsResolversIpv4', 'ZeroTrustGatewayPolicyRuleSettingsDnsResolversIpv6', 'ZeroTrustGatewayPolicyRuleSettingsEgress', 'ZeroTrustGatewayPolicyRuleSettingsForensicCopy', 'ZeroTrustGatewayPolicyRuleSettingsForward', 'ZeroTrustGatewayPolicyRuleSettingsL4override', 'ZeroTrustGatewayPolicyRuleSettingsNotificationSettings', 'ZeroTrustGatewayPolicyRuleSettingsPayloadLog', 'ZeroTrustGatewayPolicyRuleSettingsQuarantine', 'ZeroTrustGatewayPolicyRuleSettingsRedirect', 'ZeroTrustGatewayPolicyRuleSettingsResolveDnsInternally', 'ZeroTrustGatewayPolicyRuleSettingsUntrustedCert', 'ZeroTrustGatewayPolicySchedule', 'ZeroTrustGatewaySettingsSettings', 'ZeroTrustGatewaySettingsSettingsActivityLog', 'ZeroTrustGatewaySettingsSettingsAntivirus', 'ZeroTrustGatewaySettingsSettingsAntivirusNotificationSettings', 'ZeroTrustGatewaySettingsSettingsBlockPage', 'ZeroTrustGatewaySettingsSettingsBodyScanning', 'ZeroTrustGatewaySettingsSettingsBrowserIsolation', 'ZeroTrustGatewaySettingsSettingsCertificate', 'ZeroTrustGatewaySettingsSettingsCustomCertificate', 'ZeroTrustGatewaySettingsSettingsExtendedEmailMatching', 'ZeroTrustGatewaySettingsSettingsFips', 'ZeroTrustGatewaySettingsSettingsHostSelector', 'ZeroTrustGatewaySettingsSettingsInspection', 'ZeroTrustGatewaySettingsSettingsProtocolDetection', 'ZeroTrustGatewaySettingsSettingsRegions', 'ZeroTrustGatewaySettingsSettingsRegionsCertificate', 'ZeroTrustGatewaySettingsSettingsRegionsTlsDecrypt', 'ZeroTrustGatewaySettingsSettingsSandbox', 'ZeroTrustGatewaySettingsSettingsTlsDecrypt', 'ZeroTrustListItem', 'ZeroTrustLocalFallbackDomainDomain', 'ZeroTrustOrganizationCustomPages', 'ZeroTrustOrganizationLoginDesign', 'ZeroTrustOrganizationMfaConfig', 'ZeroTrustOrganizationMfaPivKeyRequirements', 'ZeroTrustOrganizationServiceTokenInactivity', 'ZeroTrustRiskBehaviorBehaviors', 'ZeroTrustTunnelCloudflaredConfigConfig', 'ZeroTrustTunnelCloudflaredConfigConfigIngress', 'ZeroTrustTunnelCloudflaredConfigConfigIngressOriginRequest', 'ZeroTrustTunnelCloudflaredConfigConfigIngressOriginRequestAccess', 'ZeroTrustTunnelCloudflaredConfigConfigOriginRequest', 'ZeroTrustTunnelCloudflaredConfigConfigOriginRequestAccess', 'ZeroTrustTunnelCloudflaredConnection', 'ZeroTrustTunnelWarpConnectorConfigConfig', 'ZeroTrustTunnelWarpConnectorConfigConfigVip', 'ZeroTrustTunnelWarpConnectorConfigConfigVipsPreviouse', 'ZeroTrustTunnelWarpConnectorConnection', 'ZoneAccount', 'ZoneCacheVariantsValue', 'ZoneDnsSettingsInternalDns', 'ZoneDnsSettingsNameservers', 'ZoneDnsSettingsSoa', 'ZoneLockdownConfiguration', 'ZoneMeta', 'ZoneOwner', 'ZonePlan', 'ZoneSubscriptionRatePlan', 'ZoneTenant', 'ZoneTenantUnit', 'ZoneTracingRulesRule', 'ZoneTracingRulesRuleActionParameters', 'GetAccessRuleConfigurationResult', 'GetAccessRuleFilterResult', 'GetAccessRuleFilterConfigurationResult', 'GetAccessRuleScopeResult', 'GetAccessRulesConfigurationResult', 'GetAccessRulesResultResult', 'GetAccessRulesResultConfigurationResult', 'GetAccessRulesResultScopeResult', 'GetAccountApiTokenPermissionGroupsListResultResult', 'GetAccountApiTokenPermissionGroupsPermissionGroupResult', 'GetAccountDnsSettingsInternalViewFilterResult', 'GetAccountDnsSettingsInternalViewFilterNameResult', 'GetAccountDnsSettingsInternalViewsNameResult', 'GetAccountDnsSettingsInternalViewsResultResult', 'GetAccountDnsSettingsZoneDefaultsResult', 'GetAccountDnsSettingsZoneDefaultsInternalDnsResult', 'GetAccountDnsSettingsZoneDefaultsNameserversResult', 'GetAccountDnsSettingsZoneDefaultsSoaResult', 'GetAccountFilterResult', 'GetAccountLegacyFlagsResult', 'GetAccountLegacyFlagsEnterpriseZoneQuotaResult', 'GetAccountManagedByResult', 'GetAccountMemberFilterResult', 'GetAccountMemberPolicyResult', 'GetAccountMemberPolicyPermissionGroupResult', 'GetAccountMemberPolicyPermissionGroupMetaResult', 'GetAccountMemberPolicyResourceGroupResult', 'GetAccountMemberPolicyResourceGroupMetaResult', 'GetAccountMemberPolicyResourceGroupScopeResult', 'GetAccountMemberPolicyResourceGroupScopeObjectResult', 'GetAccountMemberRoleResult', 'GetAccountMemberRolePermissionsResult', 'GetAccountMemberRolePermissionsAnalyticsResult', 'GetAccountMemberRolePermissionsBillingResult', 'GetAccountMemberRolePermissionsCachePurgeResult', 'GetAccountMemberRolePermissionsDnsResult', 'GetAccountMemberRolePermissionsDnsRecordsResult', 'GetAccountMemberRolePermissionsLbResult', 'GetAccountMemberRolePermissionsLogsResult', 'GetAccountMemberRolePermissionsOrganizationResult', 'GetAccountMemberRolePermissionsSslResult', 'GetAccountMemberRolePermissionsWafResult', 'GetAccountMemberRolePermissionsZoneSettingsResult', 'GetAccountMemberRolePermissionsZonesResult', 'GetAccountMemberUserResult', 'GetAccountMembersResultResult', 'GetAccountMembersResultPolicyResult', 'GetAccountMembersResultPolicyPermissionGroupResult', 'GetAccountMembersResultPolicyPermissionGroupMetaResult', 'GetAccountMembersResultPolicyResourceGroupResult', 'GetAccountMembersResultPolicyResourceGroupMetaResult', 'GetAccountMembersResultPolicyResourceGroupScopeResult', 'GetAccountMembersResultPolicyResourceGroupScopeObjectResult', 'GetAccountMembersResultRoleResult', 'GetAccountMembersResultRolePermissionsResult', 'GetAccountMembersResultRolePermissionsAnalyticsResult', 'GetAccountMembersResultRolePermissionsBillingResult', 'GetAccountMembersResultRolePermissionsCachePurgeResult', 'GetAccountMembersResultRolePermissionsDnsResult', 'GetAccountMembersResultRolePermissionsDnsRecordsResult', 'GetAccountMembersResultRolePermissionsLbResult', 'GetAccountMembersResultRolePermissionsLogsResult', 'GetAccountMembersResultRolePermissionsOrganizationResult', 'GetAccountMembersResultRolePermissionsSslResult', 'GetAccountMembersResultRolePermissionsWafResult', 'GetAccountMembersResultRolePermissionsZoneSettingsResult', 'GetAccountMembersResultRolePermissionsZonesResult', 'GetAccountMembersResultUserResult', 'GetAccountPermissionGroupMetaResult', 'GetAccountPermissionGroupsResultResult', 'GetAccountPermissionGroupsResultMetaResult', 'GetAccountRolePermissionsResult', 'GetAccountRolePermissionsAnalyticsResult', 'GetAccountRolePermissionsBillingResult', 'GetAccountRolePermissionsCachePurgeResult', 'GetAccountRolePermissionsDnsResult', 'GetAccountRolePermissionsDnsRecordsResult', 'GetAccountRolePermissionsLbResult', 'GetAccountRolePermissionsLogsResult', 'GetAccountRolePermissionsOrganizationResult', 'GetAccountRolePermissionsSslResult', 'GetAccountRolePermissionsWafResult', 'GetAccountRolePermissionsZoneSettingsResult', 'GetAccountRolePermissionsZonesResult', 'GetAccountRolesResultResult', 'GetAccountRolesResultPermissionsResult', 'GetAccountRolesResultPermissionsAnalyticsResult', 'GetAccountRolesResultPermissionsBillingResult', 'GetAccountRolesResultPermissionsCachePurgeResult', 'GetAccountRolesResultPermissionsDnsResult', 'GetAccountRolesResultPermissionsDnsRecordsResult', 'GetAccountRolesResultPermissionsLbResult', 'GetAccountRolesResultPermissionsLogsResult', 'GetAccountRolesResultPermissionsOrganizationResult', 'GetAccountRolesResultPermissionsSslResult', 'GetAccountRolesResultPermissionsWafResult', 'GetAccountRolesResultPermissionsZoneSettingsResult', 'GetAccountRolesResultPermissionsZonesResult', 'GetAccountSettingsResult', 'GetAccountSubscriptionRatePlanResult', 'GetAccountTokenConditionResult', 'GetAccountTokenConditionRequestIpResult', 'GetAccountTokenFilterResult', 'GetAccountTokenPolicyResult', 'GetAccountTokenPolicyPermissionGroupResult', 'GetAccountTokenPolicyPermissionGroupMetaResult', 'GetAccountTokensResultResult', 'GetAccountTokensResultConditionResult', 'GetAccountTokensResultConditionRequestIpResult', 'GetAccountTokensResultPolicyResult', 'GetAccountTokensResultPolicyPermissionGroupResult', 'GetAccountTokensResultPolicyPermissionGroupMetaResult', 'GetAccountsResultResult', 'GetAccountsResultLegacyFlagsResult', 'GetAccountsResultLegacyFlagsEnterpriseZoneQuotaResult', 'GetAccountsResultManagedByResult', 'GetAccountsResultSettingsResult', 'GetAddressMapIpResult', 'GetAddressMapMembershipResult', 'GetAddressMapsResultResult', 'GetAiGatewayDlpResult', 'GetAiGatewayDlpPolicyResult', 'GetAiGatewayDynamicRoutingDeploymentResult', 'GetAiGatewayDynamicRoutingElementResult', 'GetAiGatewayDynamicRoutingElementOutputsResult', 'GetAiGatewayDynamicRoutingElementOutputsFallbackResult', 'GetAiGatewayDynamicRoutingElementOutputsFalseResult', 'GetAiGatewayDynamicRoutingElementOutputsNextResult', 'GetAiGatewayDynamicRoutingElementOutputsSuccessResult', 'GetAiGatewayDynamicRoutingElementOutputsTrueResult', 'GetAiGatewayDynamicRoutingElementPropertiesResult', 'GetAiGatewayDynamicRoutingVersionResult', 'GetAiGatewayFilterResult', 'GetAiGatewayGuardrailsResult', 'GetAiGatewayGuardrailsPromptResult', 'GetAiGatewayGuardrailsResponseResult', 'GetAiGatewayOtelResult', 'GetAiGatewaySpendLimitsResult', 'GetAiGatewaySpendLimitsRuleResult', 'GetAiGatewaySpendLimitsRuleAiGatewayProviderResult', 'GetAiGatewaySpendLimitsRuleMetadataResult', 'GetAiGatewaySpendLimitsRuleModelResult', 'GetAiGatewayStripeResult', 'GetAiGatewayStripeUsageEventResult', 'GetAiGatewaysResultResult', 'GetAiGatewaysResultDlpResult', 'GetAiGatewaysResultDlpPolicyResult', 'GetAiGatewaysResultGuardrailsResult', 'GetAiGatewaysResultGuardrailsPromptResult', 'GetAiGatewaysResultGuardrailsResponseResult', 'GetAiGatewaysResultOtelResult', 'GetAiGatewaysResultSpendLimitsResult', 'GetAiGatewaysResultSpendLimitsRuleResult', 'GetAiGatewaysResultSpendLimitsRuleAiGatewayProviderResult', 'GetAiGatewaysResultSpendLimitsRuleMetadataResult', 'GetAiGatewaysResultSpendLimitsRuleModelResult', 'GetAiGatewaysResultStripeResult', 'GetAiGatewaysResultStripeUsageEventResult', 'GetAiSearchInstanceCustomMetadataResult', 'GetAiSearchInstanceFilterResult', 'GetAiSearchInstanceIndexMethodResult', 'GetAiSearchInstanceIndexingOptionsResult', 'GetAiSearchInstanceMetadataResult', 'GetAiSearchInstanceMetadataCreatedFromEmdashPluginResult', 'GetAiSearchInstancePublicEndpointParamsResult', 'GetAiSearchInstancePublicEndpointParamsChatCompletionsEndpointResult', 'GetAiSearchInstancePublicEndpointParamsMcpResult', 'GetAiSearchInstancePublicEndpointParamsRateLimitResult', 'GetAiSearchInstancePublicEndpointParamsSearchEndpointResult', 'GetAiSearchInstanceRetrievalOptionsResult', 'GetAiSearchInstanceRetrievalOptionsBoostByResult', 'GetAiSearchInstanceSourceParamsResult', 'GetAiSearchInstanceSourceParamsD1Result', 'GetAiSearchInstanceSourceParamsWebCrawlerResult', 'GetAiSearchInstanceSourceParamsWebCrawlerDiscoverOptionsResult', 'GetAiSearchInstanceSourceParamsWebCrawlerParseOptionsResult', 'GetAiSearchInstanceSourceParamsWebCrawlerParseOptionsContentSelectorResult', 'GetAiSearchInstancesResultResult', 'GetAiSearchInstancesResultCustomMetadataResult', 'GetAiSearchInstancesResultIndexMethodResult', 'GetAiSearchInstancesResultIndexingOptionsResult', 'GetAiSearchInstancesResultMetadataResult', 'GetAiSearchInstancesResultMetadataCreatedFromEmdashPluginResult', 'GetAiSearchInstancesResultPublicEndpointParamsResult', 'GetAiSearchInstancesResultPublicEndpointParamsChatCompletionsEndpointResult', 'GetAiSearchInstancesResultPublicEndpointParamsMcpResult', 'GetAiSearchInstancesResultPublicEndpointParamsRateLimitResult', 'GetAiSearchInstancesResultPublicEndpointParamsSearchEndpointResult', 'GetAiSearchInstancesResultRetrievalOptionsResult', 'GetAiSearchInstancesResultRetrievalOptionsBoostByResult', 'GetAiSearchInstancesResultSourceParamsResult', 'GetAiSearchInstancesResultSourceParamsD1Result', 'GetAiSearchInstancesResultSourceParamsWebCrawlerResult', 'GetAiSearchInstancesResultSourceParamsWebCrawlerDiscoverOptionsResult', 'GetAiSearchInstancesResultSourceParamsWebCrawlerParseOptionsResult', 'GetAiSearchInstancesResultSourceParamsWebCrawlerParseOptionsContentSelectorResult', 'GetAiSearchNamespaceFilterResult', 'GetAiSearchNamespacePublicEndpointParamsResult', 'GetAiSearchNamespacePublicEndpointParamsChatCompletionsEndpointResult', 'GetAiSearchNamespacePublicEndpointParamsMcpResult', 'GetAiSearchNamespacePublicEndpointParamsRateLimitResult', 'GetAiSearchNamespacePublicEndpointParamsSearchEndpointResult', 'GetAiSearchNamespacesResultResult', 'GetAiSearchNamespacesResultPublicEndpointParamsResult', 'GetAiSearchNamespacesResultPublicEndpointParamsChatCompletionsEndpointResult', 'GetAiSearchNamespacesResultPublicEndpointParamsMcpResult', 'GetAiSearchNamespacesResultPublicEndpointParamsRateLimitResult', 'GetAiSearchNamespacesResultPublicEndpointParamsSearchEndpointResult', 'GetAiSearchTokenFilterResult', 'GetAiSearchTokensResultResult', 'GetAiSecurityCustomTopicsTopicResult', 'GetApiShieldAuthIdCharacteristicResult', 'GetApiShieldDiscoveryOperationsResultResult', 'GetApiShieldDiscoveryOperationsResultFeaturesResult', 'GetApiShieldDiscoveryOperationsResultFeaturesTrafficStatsResult', 'GetApiShieldOperationFeaturesResult', 'GetApiShieldOperationFeaturesApiRoutingResult', 'GetApiShieldOperationFeaturesConfidenceIntervalsResult', 'GetApiShieldOperationFeaturesConfidenceIntervalsSuggestedThresholdResult', 'GetApiShieldOperationFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsResult', 'GetApiShieldOperationFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsP90Result', 'GetApiShieldOperationFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsP95Result', 'GetApiShieldOperationFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsP99Result', 'GetApiShieldOperationFeaturesParameterSchemasResult', 'GetApiShieldOperationFeaturesParameterSchemasParameterSchemasResult', 'GetApiShieldOperationFeaturesSchemaInfoResult', 'GetApiShieldOperationFeaturesSchemaInfoActiveSchemaResult', 'GetApiShieldOperationFeaturesThresholdsResult', 'GetApiShieldOperationFilterResult', 'GetApiShieldOperationSchemasResult', 'GetApiShieldOperationSchemasLearnedResult', 'GetApiShieldOperationSchemasUploadedResult', 'GetApiShieldOperationsResultResult', 'GetApiShieldOperationsResultFeaturesResult', 'GetApiShieldOperationsResultFeaturesApiRoutingResult', 'GetApiShieldOperationsResultFeaturesConfidenceIntervalsResult', 'GetApiShieldOperationsResultFeaturesConfidenceIntervalsSuggestedThresholdResult', 'GetApiShieldOperationsResultFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsResult', 'GetApiShieldOperationsResultFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsP90Result', 'GetApiShieldOperationsResultFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsP95Result', 'GetApiShieldOperationsResultFeaturesConfidenceIntervalsSuggestedThresholdConfidenceIntervalsP99Result', 'GetApiShieldOperationsResultFeaturesParameterSchemasResult', 'GetApiShieldOperationsResultFeaturesParameterSchemasParameterSchemasResult', 'GetApiShieldOperationsResultFeaturesSchemaInfoResult', 'GetApiShieldOperationsResultFeaturesSchemaInfoActiveSchemaResult', 'GetApiShieldOperationsResultFeaturesThresholdsResult', 'GetApiShieldSchemasResultResult', 'GetApiTokenConditionResult', 'GetApiTokenConditionRequestIpResult', 'GetApiTokenFilterResult', 'GetApiTokenPermissionGroupsListResultResult', 'GetApiTokenPolicyResult', 'GetApiTokenPolicyPermissionGroupResult', 'GetApiTokenPolicyPermissionGroupMetaResult', 'GetApiTokensResultResult', 'GetApiTokensResultConditionResult', 'GetApiTokensResultConditionRequestIpResult', 'GetApiTokensResultPolicyResult', 'GetApiTokensResultPolicyPermissionGroupResult', 'GetApiTokensResultPolicyPermissionGroupMetaResult', 'GetAuthenticatedOriginPullsCertificatesResultResult', 'GetAuthenticatedOriginPullsHostnameCertificatesResultResult', 'GetBotManagementAiAgentsResult', 'GetBotManagementStaleZoneConfigurationResult', 'GetByoIpPrefixesResultResult', 'GetCallsSfuAppsResultResult', 'GetCallsTurnAppsResultResult', 'GetCertificatePackCertificateResult', 'GetCertificatePackCertificateGeoRestrictionsResult', 'GetCertificatePackDcvDelegationRecordResult', 'GetCertificatePackFilterResult', 'GetCertificatePackValidationErrorResult', 'GetCertificatePackValidationRecordResult', 'GetCertificatePacksResultResult', 'GetCertificatePacksResultCertificateResult', 'GetCertificatePacksResultCertificateGeoRestrictionsResult', 'GetCertificatePacksResultDcvDelegationRecordResult', 'GetCertificatePacksResultValidationErrorResult', 'GetCertificatePacksResultValidationRecordResult', 'GetClientCertificateCertificateAuthorityResult', 'GetClientCertificateFilterResult', 'GetClientCertificatesResultResult', 'GetClientCertificatesResultCertificateAuthorityResult', 'GetCloudConnectorRulesParametersResult', 'GetCloudforceOneRequestFilterResult', 'GetCloudforceOneRequestsResultResult', 'GetConnectivityDirectoryServiceFilterResult', 'GetConnectivityDirectoryServiceHostResult', 'GetConnectivityDirectoryServiceHostNetworkResult', 'GetConnectivityDirectoryServiceHostResolverNetworkResult', 'GetConnectivityDirectoryServiceTlsSettingsResult', 'GetConnectivityDirectoryServicesResultResult', 'GetConnectivityDirectoryServicesResultHostResult', 'GetConnectivityDirectoryServicesResultHostNetworkResult', 'GetConnectivityDirectoryServicesResultHostResolverNetworkResult', 'GetConnectivityDirectoryServicesResultTlsSettingsResult', 'GetContentScanningExpressionsResultResult', 'GetCustomCsrFilterResult', 'GetCustomCsrsResultResult', 'GetCustomHostnameFilterResult', 'GetCustomHostnameFilterHostnameResult', 'GetCustomHostnameOwnershipVerificationResult', 'GetCustomHostnameOwnershipVerificationHttpResult', 'GetCustomHostnameSslResult', 'GetCustomHostnameSslDcvDelegationRecordResult', 'GetCustomHostnameSslSettingsResult', 'GetCustomHostnameSslValidationErrorResult', 'GetCustomHostnameSslValidationRecordResult', 'GetCustomHostnamesHostnameResult', 'GetCustomHostnamesResultResult', 'GetCustomHostnamesResultOwnershipVerificationResult', 'GetCustomHostnamesResultOwnershipVerificationHttpResult', 'GetCustomHostnamesResultSslResult', 'GetCustomHostnamesResultSslDcvDelegationRecordResult', 'GetCustomHostnamesResultSslSettingsResult', 'GetCustomHostnamesResultSslValidationErrorResult', 'GetCustomHostnamesResultSslValidationRecordResult', 'GetCustomOriginTrustStoreFilterResult', 'GetCustomOriginTrustStoresResultResult', 'GetCustomPageAssetsResultResult', 'GetCustomPagesListResultResult', 'GetCustomSslFilterResult', 'GetCustomSslGeoRestrictionsResult', 'GetCustomSslKeylessServerResult', 'GetCustomSslKeylessServerTunnelResult', 'GetCustomSslsResultResult', 'GetCustomSslsResultGeoRestrictionsResult', 'GetCustomSslsResultKeylessServerResult', 'GetCustomSslsResultKeylessServerTunnelResult', 'GetD1DatabaseFilterResult', 'GetD1DatabaseReadReplicationResult', 'GetD1DatabasesResultResult', 'GetDlsPrefixBindingsResultResult', 'GetDnsFirewallAttackMitigationResult', 'GetDnsFirewallsResultResult', 'GetDnsFirewallsResultAttackMitigationResult', 'GetDnsRecordDataResult', 'GetDnsRecordFilterResult', 'GetDnsRecordFilterCommentResult', 'GetDnsRecordFilterContentResult', 'GetDnsRecordFilterNameResult', 'GetDnsRecordFilterTagResult', 'GetDnsRecordMetaResult', 'GetDnsRecordSettingsResult', 'GetDnsRecordsCommentResult', 'GetDnsRecordsContentResult', 'GetDnsRecordsNameResult', 'GetDnsRecordsResultResult', 'GetDnsRecordsResultDataResult', 'GetDnsRecordsResultSettingsResult', 'GetDnsRecordsTagResult', 'GetDnsZoneTransfersAclsResultResult', 'GetDnsZoneTransfersPeersResultResult', 'GetDnsZoneTransfersTsigsResultResult', 'GetEmailRoutingAddressFilterResult', 'GetEmailRoutingAddressesResultResult', 'GetEmailRoutingCatchAllActionResult', 'GetEmailRoutingCatchAllMatcherResult', 'GetEmailRoutingDnsDnResult', 'GetEmailRoutingRuleActionResult', 'GetEmailRoutingRuleFilterResult', 'GetEmailRoutingRuleMatcherResult', 'GetEmailRoutingRulesResultResult', 'GetEmailRoutingRulesResultActionResult', 'GetEmailRoutingRulesResultMatcherResult', 'GetEmailSecurityAllowPoliciesResultResult', 'GetEmailSecurityAllowPolicyFilterResult', 'GetEmailSecurityBlockSenderFilterResult', 'GetEmailSecurityBlockSendersResultResult', 'GetEmailSecurityDomainAuthorizationResult', 'GetEmailSecurityDomainEmailsProcessedResult', 'GetEmailSecurityDomainFilterResult', 'GetEmailSecurityDomainsResultResult', 'GetEmailSecurityDomainsResultAuthorizationResult', 'GetEmailSecurityDomainsResultEmailsProcessedResult', 'GetEmailSecurityImpersonationRegistriesResultResult', 'GetEmailSecurityImpersonationRegistryFilterResult', 'GetEmailSecurityTrustedDomainsFilterResult', 'GetEmailSecurityTrustedDomainsListResultResult', 'GetEmailSendingSubdomainsResultResult', 'GetFieldExtractorRuleResult', 'GetFieldExtractorRuleFieldResult', 'GetFilterFilterResult', 'GetFiltersResultResult', 'GetFirewallRulesResultResult', 'GetFirewallRulesResultFilterResult', 'GetFlagshipAppsResultResult', 'GetFlagshipFlagFilterResult', 'GetFlagshipFlagRuleResult', 'GetFlagshipFlagRuleConditionResult', 'GetFlagshipFlagRuleConditionClauseResult', 'GetFlagshipFlagRuleConditionClauseClauseResult', 'GetFlagshipFlagRuleConditionClauseClauseClauseResult', 'GetFlagshipFlagRuleConditionClauseClauseClauseClauseResult', 'GetFlagshipFlagRuleConditionClauseClauseClauseClauseClauseResult', 'GetFlagshipFlagRuleRolloutResult', 'GetFlagshipFlagsResultResult', 'GetFlagshipFlagsResultRuleResult', 'GetFlagshipFlagsResultRuleConditionResult', 'GetFlagshipFlagsResultRuleConditionClauseResult', 'GetFlagshipFlagsResultRuleConditionClauseClauseResult', 'GetFlagshipFlagsResultRuleConditionClauseClauseClauseResult', 'GetFlagshipFlagsResultRuleConditionClauseClauseClauseClauseResult', 'GetFlagshipFlagsResultRuleConditionClauseClauseClauseClauseClauseResult', 'GetFlagshipFlagsResultRuleRolloutResult', 'GetHealthcheckHttpConfigResult', 'GetHealthcheckTcpConfigResult', 'GetHealthchecksResultResult', 'GetHealthchecksResultHttpConfigResult', 'GetHealthchecksResultTcpConfigResult', 'GetHostnameTlsSettingsResultResult', 'GetHyperdriveConfigCachingResult', 'GetHyperdriveConfigIntegrationResult', 'GetHyperdriveConfigMtlsResult', 'GetHyperdriveConfigOriginResult', 'GetHyperdriveConfigsResultResult', 'GetHyperdriveConfigsResultCachingResult', 'GetHyperdriveConfigsResultIntegrationResult', 'GetHyperdriveConfigsResultMtlsResult', 'GetHyperdriveConfigsResultOriginResult', 'GetImageVariantVariantResult', 'GetImageVariantVariantOptionsResult', 'GetImagesResultResult', 'GetImagesResultImageResult', 'GetKeylessCertificateTunnelResult', 'GetKeylessCertificatesResultResult', 'GetKeylessCertificatesResultTunnelResult', 'GetLeakedCredentialCheckRulesResultResult', 'GetListItemResult', 'GetListItemHostnameResult', 'GetListItemRedirectResult', 'GetListItemsResultResult', 'GetListItemsResultHostnameResult', 'GetListItemsResultRedirectResult', 'GetListsResultResult', 'GetLoadBalancerAdaptiveRoutingResult', 'GetLoadBalancerLocationStrategyResult', 'GetLoadBalancerMonitorGroupMemberResult', 'GetLoadBalancerMonitorGroupsResultResult', 'GetLoadBalancerMonitorGroupsResultMemberResult', 'GetLoadBalancerMonitorsResultResult', 'GetLoadBalancerPoolFilterResult', 'GetLoadBalancerPoolLoadSheddingResult', 'GetLoadBalancerPoolNotificationFilterResult', 'GetLoadBalancerPoolNotificationFilterOriginResult', 'GetLoadBalancerPoolNotificationFilterPoolResult', 'GetLoadBalancerPoolOriginResult', 'GetLoadBalancerPoolOriginHeaderResult', 'GetLoadBalancerPoolOriginSteeringResult', 'GetLoadBalancerPoolsResultResult', 'GetLoadBalancerPoolsResultLoadSheddingResult', 'GetLoadBalancerPoolsResultNotificationFilterResult', 'GetLoadBalancerPoolsResultNotificationFilterOriginResult', 'GetLoadBalancerPoolsResultNotificationFilterPoolResult', 'GetLoadBalancerPoolsResultOriginResult', 'GetLoadBalancerPoolsResultOriginHeaderResult', 'GetLoadBalancerPoolsResultOriginSteeringResult', 'GetLoadBalancerRandomSteeringResult', 'GetLoadBalancerRuleResult', 'GetLoadBalancerRuleFixedResponseResult', 'GetLoadBalancerRuleOverridesResult', 'GetLoadBalancerRuleOverridesAdaptiveRoutingResult', 'GetLoadBalancerRuleOverridesLocationStrategyResult', 'GetLoadBalancerRuleOverridesRandomSteeringResult', 'GetLoadBalancerRuleOverridesSessionAffinityAttributesResult', 'GetLoadBalancerSessionAffinityAttributesResult', 'GetLoadBalancersResultResult', 'GetLoadBalancersResultAdaptiveRoutingResult', 'GetLoadBalancersResultLocationStrategyResult', 'GetLoadBalancersResultRandomSteeringResult', 'GetLoadBalancersResultRuleResult', 'GetLoadBalancersResultRuleFixedResponseResult', 'GetLoadBalancersResultRuleOverridesResult', 'GetLoadBalancersResultRuleOverridesAdaptiveRoutingResult', 'GetLoadBalancersResultRuleOverridesLocationStrategyResult', 'GetLoadBalancersResultRuleOverridesRandomSteeringResult', 'GetLoadBalancersResultRuleOverridesSessionAffinityAttributesResult', 'GetLoadBalancersResultSessionAffinityAttributesResult', 'GetLogExplorerDatasetsResultResult', 'GetLogpushDatasetJobOutputOptionsResult', 'GetLogpushJobOutputOptionsResult', 'GetLogpushJobsResultResult', 'GetLogpushJobsResultOutputOptionsResult', 'GetMagicNetworkMonitoringConfigurationWarpDeviceResult', 'GetMagicNetworkMonitoringRulesResultResult', 'GetMagicTransitCf1SiteLocationResult', 'GetMagicTransitCf1SitesResultResult', 'GetMagicTransitCf1SitesResultLocationResult', 'GetMagicTransitConnectorDeviceResult', 'GetMagicTransitConnectorFilterResult', 'GetMagicTransitConnectorsResultResult', 'GetMagicTransitConnectorsResultDeviceResult', 'GetMagicTransitSiteAclLan1Result', 'GetMagicTransitSiteAclLan2Result', 'GetMagicTransitSiteAclsResultResult', 'GetMagicTransitSiteAclsResultLan1Result', 'GetMagicTransitSiteAclsResultLan2Result', 'GetMagicTransitSiteFilterResult', 'GetMagicTransitSiteLanNatResult', 'GetMagicTransitSiteLanRemoteSubnetResult', 'GetMagicTransitSiteLanRoutedSubnetResult', 'GetMagicTransitSiteLanRoutedSubnetNatResult', 'GetMagicTransitSiteLanStaticAddressingResult', 'GetMagicTransitSiteLanStaticAddressingDhcpRelayResult', 'GetMagicTransitSiteLanStaticAddressingDhcpServerResult', 'GetMagicTransitSiteLanStaticAddressingDhcpServerDhcpOptionResult', 'GetMagicTransitSiteLansResultResult', 'GetMagicTransitSiteLansResultNatResult', 'GetMagicTransitSiteLansResultRemoteSubnetResult', 'GetMagicTransitSiteLansResultRoutedSubnetResult', 'GetMagicTransitSiteLansResultRoutedSubnetNatResult', 'GetMagicTransitSiteLansResultStaticAddressingResult', 'GetMagicTransitSiteLansResultStaticAddressingDhcpRelayResult', 'GetMagicTransitSiteLansResultStaticAddressingDhcpServerResult', 'GetMagicTransitSiteLansResultStaticAddressingDhcpServerDhcpOptionResult', 'GetMagicTransitSiteLocationResult', 'GetMagicTransitSiteWanStaticAddressingResult', 'GetMagicTransitSiteWansResultResult', 'GetMagicTransitSiteWansResultStaticAddressingResult', 'GetMagicTransitSitesResultResult', 'GetMagicTransitSitesResultLocationResult', 'GetMagicWanBgpFilterProfilesResultResult', 'GetMagicWanGreTunnelGreTunnelResult', 'GetMagicWanGreTunnelGreTunnelBgpResult', 'GetMagicWanGreTunnelGreTunnelBgpStatusResult', 'GetMagicWanGreTunnelGreTunnelHealthCheckResult', 'GetMagicWanGreTunnelGreTunnelHealthCheckTargetResult', 'GetMagicWanIpsecTunnelIpsecTunnelResult', 'GetMagicWanIpsecTunnelIpsecTunnelBgpResult', 'GetMagicWanIpsecTunnelIpsecTunnelBgpStatusResult', 'GetMagicWanIpsecTunnelIpsecTunnelCustomRemoteIdentitiesResult', 'GetMagicWanIpsecTunnelIpsecTunnelHealthCheckResult', 'GetMagicWanIpsecTunnelIpsecTunnelHealthCheckTargetResult', 'GetMagicWanIpsecTunnelIpsecTunnelPskMetadataResult', 'GetMagicWanStaticRouteRouteResult', 'GetMagicWanStaticRouteRouteScopeResult', 'GetManagedTransformsManagedRequestHeaderResult', 'GetManagedTransformsManagedResponseHeaderResult', 'GetMonetizationRulesRuleResult', 'GetMoqRelayConfigResult', 'GetMoqRelayConfigLingeringSubscribeResult', 'GetMoqRelayConfigUpstreamsResult', 'GetMoqRelayConfigUpstreamsUpstreamResult', 'GetMoqRelayFilterResult', 'GetMoqRelaysResultResult', 'GetMtlsCertificatesResultResult', 'GetNelSettingValueResult', 'GetNotificationPoliciesResultResult', 'GetNotificationPoliciesResultFiltersResult', 'GetNotificationPoliciesResultMechanismsResult', 'GetNotificationPoliciesResultMechanismsEmailResult', 'GetNotificationPoliciesResultMechanismsPagerdutyResult', 'GetNotificationPoliciesResultMechanismsWebhookResult', 'GetNotificationPolicyFiltersResult', 'GetNotificationPolicyMechanismsResult', 'GetNotificationPolicyMechanismsEmailResult', 'GetNotificationPolicyMechanismsPagerdutyResult', 'GetNotificationPolicyMechanismsWebhookResult', 'GetNotificationPolicyWebhooksListResultResult', 'GetOauthClientClientUriVerificationResult', 'GetOauthClientsResultResult', 'GetOauthClientsResultClientUriVerificationResult', 'GetOauthScopesResultResult', 'GetOrganizationFilterResult', 'GetOrganizationFilterContainingResult', 'GetOrganizationFilterMemberResult', 'GetOrganizationFilterNameResult', 'GetOrganizationFilterParentResult', 'GetOrganizationMetaResult', 'GetOrganizationMetaTenantFlagsResult', 'GetOrganizationParentResult', 'GetOrganizationProfileResult', 'GetOrganizationsContainingResult', 'GetOrganizationsMemberResult', 'GetOrganizationsNameResult', 'GetOrganizationsParentResult', 'GetOrganizationsResultResult', 'GetOrganizationsResultMetaResult', 'GetOrganizationsResultMetaTenantFlagsResult', 'GetOrganizationsResultParentResult', 'GetOrganizationsResultProfileResult', 'GetOriginCaCertificateFilterResult', 'GetOriginCaCertificatesResultResult', 'GetOriginCloudRegionsResultResult', 'GetPageShieldConnectionsListResultResult', 'GetPageShieldCookiesListResultResult', 'GetPageShieldPoliciesResultResult', 'GetPageShieldScriptsListResultResult', 'GetPageShieldScriptsVersionResult', 'GetPagesDomainValidationDataResult', 'GetPagesDomainVerificationDataResult', 'GetPagesDomainsResultResult', 'GetPagesDomainsResultValidationDataResult', 'GetPagesDomainsResultVerificationDataResult', 'GetPagesProjectBuildConfigResult', 'GetPagesProjectBuildImageAutoUpgradeResult', 'GetPagesProjectCanonicalDeploymentResult', 'GetPagesProjectCanonicalDeploymentBuildConfigResult', 'GetPagesProjectCanonicalDeploymentDeploymentTriggerResult', 'GetPagesProjectCanonicalDeploymentDeploymentTriggerMetadataResult', 'GetPagesProjectCanonicalDeploymentEnvVarsResult', 'GetPagesProjectCanonicalDeploymentLatestStageResult', 'GetPagesProjectCanonicalDeploymentSourceResult', 'GetPagesProjectCanonicalDeploymentSourceConfigResult', 'GetPagesProjectCanonicalDeploymentStageResult', 'GetPagesProjectDeploymentConfigsResult', 'GetPagesProjectDeploymentConfigsPreviewResult', 'GetPagesProjectDeploymentConfigsPreviewAiBindingsResult', 'GetPagesProjectDeploymentConfigsPreviewAnalyticsEngineDatasetsResult', 'GetPagesProjectDeploymentConfigsPreviewBrowsersResult', 'GetPagesProjectDeploymentConfigsPreviewD1DatabasesResult', 'GetPagesProjectDeploymentConfigsPreviewDurableObjectNamespacesResult', 'GetPagesProjectDeploymentConfigsPreviewEnvVarsResult', 'GetPagesProjectDeploymentConfigsPreviewHyperdriveBindingsResult', 'GetPagesProjectDeploymentConfigsPreviewKvNamespacesResult', 'GetPagesProjectDeploymentConfigsPreviewLimitsResult', 'GetPagesProjectDeploymentConfigsPreviewMtlsCertificatesResult', 'GetPagesProjectDeploymentConfigsPreviewPlacementResult', 'GetPagesProjectDeploymentConfigsPreviewQueueProducersResult', 'GetPagesProjectDeploymentConfigsPreviewR2BucketsResult', 'GetPagesProjectDeploymentConfigsPreviewServicesResult', 'GetPagesProjectDeploymentConfigsPreviewVectorizeBindingsResult', 'GetPagesProjectDeploymentConfigsProductionResult', 'GetPagesProjectDeploymentConfigsProductionAiBindingsResult', 'GetPagesProjectDeploymentConfigsProductionAnalyticsEngineDatasetsResult', 'GetPagesProjectDeploymentConfigsProductionBrowsersResult', 'GetPagesProjectDeploymentConfigsProductionD1DatabasesResult', 'GetPagesProjectDeploymentConfigsProductionDurableObjectNamespacesResult', 'GetPagesProjectDeploymentConfigsProductionEnvVarsResult', 'GetPagesProjectDeploymentConfigsProductionHyperdriveBindingsResult', 'GetPagesProjectDeploymentConfigsProductionKvNamespacesResult', 'GetPagesProjectDeploymentConfigsProductionLimitsResult', 'GetPagesProjectDeploymentConfigsProductionMtlsCertificatesResult', 'GetPagesProjectDeploymentConfigsProductionPlacementResult', 'GetPagesProjectDeploymentConfigsProductionQueueProducersResult', 'GetPagesProjectDeploymentConfigsProductionR2BucketsResult', 'GetPagesProjectDeploymentConfigsProductionServicesResult', 'GetPagesProjectDeploymentConfigsProductionVectorizeBindingsResult', 'GetPagesProjectLatestDeploymentResult', 'GetPagesProjectLatestDeploymentBuildConfigResult', 'GetPagesProjectLatestDeploymentDeploymentTriggerResult', 'GetPagesProjectLatestDeploymentDeploymentTriggerMetadataResult', 'GetPagesProjectLatestDeploymentEnvVarsResult', 'GetPagesProjectLatestDeploymentLatestStageResult', 'GetPagesProjectLatestDeploymentSourceResult', 'GetPagesProjectLatestDeploymentSourceConfigResult', 'GetPagesProjectLatestDeploymentStageResult', 'GetPagesProjectSourceResult', 'GetPagesProjectSourceConfigResult', 'GetPagesProjectsResultResult', 'GetPagesProjectsResultBuildConfigResult', 'GetPagesProjectsResultBuildImageAutoUpgradeResult', 'GetPagesProjectsResultCanonicalDeploymentResult', 'GetPagesProjectsResultCanonicalDeploymentBuildConfigResult', 'GetPagesProjectsResultCanonicalDeploymentDeploymentTriggerResult', 'GetPagesProjectsResultCanonicalDeploymentDeploymentTriggerMetadataResult', 'GetPagesProjectsResultCanonicalDeploymentEnvVarsResult', 'GetPagesProjectsResultCanonicalDeploymentLatestStageResult', 'GetPagesProjectsResultCanonicalDeploymentSourceResult', 'GetPagesProjectsResultCanonicalDeploymentSourceConfigResult', 'GetPagesProjectsResultCanonicalDeploymentStageResult', 'GetPagesProjectsResultDeploymentConfigsResult', 'GetPagesProjectsResultDeploymentConfigsPreviewResult', 'GetPagesProjectsResultDeploymentConfigsPreviewAiBindingsResult', 'GetPagesProjectsResultDeploymentConfigsPreviewAnalyticsEngineDatasetsResult', 'GetPagesProjectsResultDeploymentConfigsPreviewBrowsersResult', 'GetPagesProjectsResultDeploymentConfigsPreviewD1DatabasesResult', 'GetPagesProjectsResultDeploymentConfigsPreviewDurableObjectNamespacesResult', 'GetPagesProjectsResultDeploymentConfigsPreviewEnvVarsResult', 'GetPagesProjectsResultDeploymentConfigsPreviewHyperdriveBindingsResult', 'GetPagesProjectsResultDeploymentConfigsPreviewKvNamespacesResult', 'GetPagesProjectsResultDeploymentConfigsPreviewLimitsResult', 'GetPagesProjectsResultDeploymentConfigsPreviewMtlsCertificatesResult', 'GetPagesProjectsResultDeploymentConfigsPreviewPlacementResult', 'GetPagesProjectsResultDeploymentConfigsPreviewQueueProducersResult', 'GetPagesProjectsResultDeploymentConfigsPreviewR2BucketsResult', 'GetPagesProjectsResultDeploymentConfigsPreviewServicesResult', 'GetPagesProjectsResultDeploymentConfigsPreviewVectorizeBindingsResult', 'GetPagesProjectsResultDeploymentConfigsProductionResult', 'GetPagesProjectsResultDeploymentConfigsProductionAiBindingsResult', 'GetPagesProjectsResultDeploymentConfigsProductionAnalyticsEngineDatasetsResult', 'GetPagesProjectsResultDeploymentConfigsProductionBrowsersResult', 'GetPagesProjectsResultDeploymentConfigsProductionD1DatabasesResult', 'GetPagesProjectsResultDeploymentConfigsProductionDurableObjectNamespacesResult', 'GetPagesProjectsResultDeploymentConfigsProductionEnvVarsResult', 'GetPagesProjectsResultDeploymentConfigsProductionHyperdriveBindingsResult', 'GetPagesProjectsResultDeploymentConfigsProductionKvNamespacesResult', 'GetPagesProjectsResultDeploymentConfigsProductionLimitsResult', 'GetPagesProjectsResultDeploymentConfigsProductionMtlsCertificatesResult', 'GetPagesProjectsResultDeploymentConfigsProductionPlacementResult', 'GetPagesProjectsResultDeploymentConfigsProductionQueueProducersResult', 'GetPagesProjectsResultDeploymentConfigsProductionR2BucketsResult', 'GetPagesProjectsResultDeploymentConfigsProductionServicesResult', 'GetPagesProjectsResultDeploymentConfigsProductionVectorizeBindingsResult', 'GetPagesProjectsResultLatestDeploymentResult', 'GetPagesProjectsResultLatestDeploymentBuildConfigResult', 'GetPagesProjectsResultLatestDeploymentDeploymentTriggerResult', 'GetPagesProjectsResultLatestDeploymentDeploymentTriggerMetadataResult', 'GetPagesProjectsResultLatestDeploymentEnvVarsResult', 'GetPagesProjectsResultLatestDeploymentLatestStageResult', 'GetPagesProjectsResultLatestDeploymentSourceResult', 'GetPagesProjectsResultLatestDeploymentSourceConfigResult', 'GetPagesProjectsResultLatestDeploymentStageResult', 'GetPagesProjectsResultSourceResult', 'GetPagesProjectsResultSourceConfigResult', 'GetPipelineSinkConfigResult', 'GetPipelineSinkConfigFileNamingResult', 'GetPipelineSinkConfigPartitioningResult', 'GetPipelineSinkConfigRollingPolicyResult', 'GetPipelineSinkFilterResult', 'GetPipelineSinkFormatResult', 'GetPipelineSinkSchemaResult', 'GetPipelineSinkSchemaFieldResult', 'GetPipelineSinkUsedByResult', 'GetPipelineSinksResultResult', 'GetPipelineSinksResultConfigResult', 'GetPipelineSinksResultConfigFileNamingResult', 'GetPipelineSinksResultConfigPartitioningResult', 'GetPipelineSinksResultConfigRollingPolicyResult', 'GetPipelineSinksResultFormatResult', 'GetPipelineSinksResultSchemaResult', 'GetPipelineSinksResultSchemaFieldResult', 'GetPipelineStreamFilterResult', 'GetPipelineStreamFormatResult', 'GetPipelineStreamHttpResult', 'GetPipelineStreamHttpCorsResult', 'GetPipelineStreamSchemaResult', 'GetPipelineStreamSchemaFieldResult', 'GetPipelineStreamWorkerBindingResult', 'GetPipelineStreamsResultResult', 'GetPipelineStreamsResultFormatResult', 'GetPipelineStreamsResultHttpResult', 'GetPipelineStreamsResultHttpCorsResult', 'GetPipelineStreamsResultSchemaResult', 'GetPipelineStreamsResultSchemaFieldResult', 'GetPipelineStreamsResultWorkerBindingResult', 'GetPipelineTableResult', 'GetPrecursorRuleResult', 'GetQueueConsumerResult', 'GetQueueConsumerSettingsResult', 'GetQueueConsumersResultResult', 'GetQueueConsumersResultSettingsResult', 'GetQueueProducerResult', 'GetQueueSettingsResult', 'GetQueuesResultResult', 'GetQueuesResultConsumerResult', 'GetQueuesResultConsumerSettingsResult', 'GetQueuesResultProducerResult', 'GetQueuesResultSettingsResult', 'GetR2BucketCorsRuleResult', 'GetR2BucketCorsRuleAllowedResult', 'GetR2BucketEventNotificationRuleResult', 'GetR2BucketLifecycleRuleResult', 'GetR2BucketLifecycleRuleAbortMultipartUploadsTransitionResult', 'GetR2BucketLifecycleRuleAbortMultipartUploadsTransitionConditionResult', 'GetR2BucketLifecycleRuleConditionsResult', 'GetR2BucketLifecycleRuleDeleteObjectsTransitionResult', 'GetR2BucketLifecycleRuleDeleteObjectsTransitionConditionResult', 'GetR2BucketLifecycleRuleStorageClassTransitionResult', 'GetR2BucketLifecycleRuleStorageClassTransitionConditionResult', 'GetR2BucketLockRuleResult', 'GetR2BucketLockRuleConditionResult', 'GetR2BucketSippyDestinationResult', 'GetR2BucketSippySourceResult', 'GetR2CustomDomainStatusResult', 'GetR2DataCatalogMaintenanceConfigResult', 'GetR2DataCatalogMaintenanceConfigCompactionResult', 'GetR2DataCatalogMaintenanceConfigSnapshotExpirationResult', 'GetRateLimitActionResult', 'GetRateLimitActionResponseResult', 'GetRateLimitBypassResult', 'GetRateLimitMatchResult', 'GetRateLimitMatchHeaderResult', 'GetRateLimitMatchRequestResult', 'GetRateLimitMatchResponseResult', 'GetRegionalHostnamesResultResult', 'GetResourceGroupMetaResult', 'GetResourceGroupScopeResult', 'GetResourceGroupScopeObjectResult', 'GetResourceGroupsResultResult', 'GetResourceGroupsResultMetaResult', 'GetResourceGroupsResultScopeResult', 'GetResourceGroupsResultScopeObjectResult', 'GetRulesetRuleResult', 'GetRulesetRuleActionParametersResult', 'GetRulesetRuleActionParametersAlgorithmResult', 'GetRulesetRuleActionParametersAutominifyResult', 'GetRulesetRuleActionParametersBrowserTtlResult', 'GetRulesetRuleActionParametersCacheKeyResult', 'GetRulesetRuleActionParametersCacheKeyCustomKeyResult', 'GetRulesetRuleActionParametersCacheKeyCustomKeyCookieResult', 'GetRulesetRuleActionParametersCacheKeyCustomKeyHeaderResult', 'GetRulesetRuleActionParametersCacheKeyCustomKeyHostResult', 'GetRulesetRuleActionParametersCacheKeyCustomKeyQueryStringResult', 'GetRulesetRuleActionParametersCacheKeyCustomKeyQueryStringExcludeResult', 'GetRulesetRuleActionParametersCacheKeyCustomKeyQueryStringIncludeResult', 'GetRulesetRuleActionParametersCacheKeyCustomKeyUserResult', 'GetRulesetRuleActionParametersCacheReserveResult', 'GetRulesetRuleActionParametersCookieFieldResult', 'GetRulesetRuleActionParametersEdgeTtlResult', 'GetRulesetRuleActionParametersEdgeTtlStatusCodeTtlResult', 'GetRulesetRuleActionParametersEdgeTtlStatusCodeTtlStatusCodeRangeResult', 'GetRulesetRuleActionParametersFromListResult', 'GetRulesetRuleActionParametersFromValueResult', 'GetRulesetRuleActionParametersFromValueTargetUrlResult', 'GetRulesetRuleActionParametersHeadersResult', 'GetRulesetRuleActionParametersImmutableResult', 'GetRulesetRuleActionParametersMatchedDataResult', 'GetRulesetRuleActionParametersMaxAgeResult', 'GetRulesetRuleActionParametersMustRevalidateResult', 'GetRulesetRuleActionParametersMustUnderstandResult', 'GetRulesetRuleActionParametersNoCacheResult', 'GetRulesetRuleActionParametersNoStoreResult', 'GetRulesetRuleActionParametersNoTransformResult', 'GetRulesetRuleActionParametersOriginResult', 'GetRulesetRuleActionParametersOriginRangeRequestsResult', 'GetRulesetRuleActionParametersOverridesResult', 'GetRulesetRuleActionParametersOverridesCategoryResult', 'GetRulesetRuleActionParametersOverridesRuleResult', 'GetRulesetRuleActionParametersPrivateResult', 'GetRulesetRuleActionParametersProxyRevalidateResult', 'GetRulesetRuleActionParametersPublicResult', 'GetRulesetRuleActionParametersRawResponseFieldResult', 'GetRulesetRuleActionParametersRequestFieldResult', 'GetRulesetRuleActionParametersResponseResult', 'GetRulesetRuleActionParametersResponseFieldResult', 'GetRulesetRuleActionParametersSMaxageResult', 'GetRulesetRuleActionParametersServeStaleResult', 'GetRulesetRuleActionParametersSniResult', 'GetRulesetRuleActionParametersStaleIfErrorResult', 'GetRulesetRuleActionParametersStaleWhileRevalidateResult', 'GetRulesetRuleActionParametersTransformedRequestFieldResult', 'GetRulesetRuleActionParametersUriResult', 'GetRulesetRuleActionParametersUriPathResult', 'GetRulesetRuleActionParametersUriQueryResult', 'GetRulesetRuleActionParametersVaryResult', 'GetRulesetRuleActionParametersVaryDefaultResult', 'GetRulesetRuleActionParametersVaryHeadersResult', 'GetRulesetRuleExposedCredentialCheckResult', 'GetRulesetRuleLoggingResult', 'GetRulesetRuleRatelimitResult', 'GetRulesetsResultResult', 'GetRulesetsRulesetResult', 'GetSchemaValidationOperationSettingsListResultResult', 'GetSchemaValidationSchemasFilterResult', 'GetSchemaValidationSchemasListResultResult', 'GetSecretsStoreFilterResult', 'GetSecretsStoreSecretFilterResult', 'GetSecretsStoreSecretsResultResult', 'GetSecretsStoresResultResult', 'GetShareFilterResult', 'GetShareRecipientResourceResult', 'GetShareRecipientsResultResult', 'GetShareRecipientsResultResourceResult', 'GetShareResourceResult', 'GetShareResourceFilterResult', 'GetShareResourcesResultResult', 'GetSharesResultResult', 'GetSharesResultResourceResult', 'GetSnippetListResultResult', 'GetSnippetRulesListResultResult', 'GetSnippetsListResultResult', 'GetSpectrumApplicationDnsResult', 'GetSpectrumApplicationEdgeIpsResult', 'GetSpectrumApplicationFilterResult', 'GetSpectrumApplicationOriginDnsResult', 'GetSpectrumApplicationsResultResult', 'GetSpectrumApplicationsResultDnsResult', 'GetSpectrumApplicationsResultEdgeIpsResult', 'GetSpectrumApplicationsResultOriginDnsResult', 'GetSpectrumProtocolsResultResult', 'GetSsoConnectorVerificationResult', 'GetSsoConnectorsResultResult', 'GetSsoConnectorsResultVerificationResult', 'GetStreamAudioTrackAudioResult', 'GetStreamInputResult', 'GetStreamLiveInputPlaybackResult', 'GetStreamLiveInputRecordingResult', 'GetStreamLiveInputRtmpsResult', 'GetStreamLiveInputRtmpsPlaybackResult', 'GetStreamLiveInputSrtResult', 'GetStreamLiveInputSrtPlaybackResult', 'GetStreamLiveInputWebRtcResult', 'GetStreamLiveInputWebRtcPlaybackResult', 'GetStreamPlaybackResult', 'GetStreamPublicDetailsResult', 'GetStreamStatusResult', 'GetStreamWatermarkResult', 'GetStreamWatermarksResultResult', 'GetStreamsResultResult', 'GetStreamsResultInputResult', 'GetStreamsResultPlaybackResult', 'GetStreamsResultPublicDetailsResult', 'GetStreamsResultStatusResult', 'GetStreamsResultWatermarkResult', 'GetTokenValidationConfigCredentialsResult', 'GetTokenValidationConfigCredentialsKeyResult', 'GetTokenValidationConfigsResultResult', 'GetTokenValidationConfigsResultCredentialsResult', 'GetTokenValidationConfigsResultCredentialsKeyResult', 'GetTokenValidationRulesFilterResult', 'GetTokenValidationRulesListResultResult', 'GetTokenValidationRulesListResultSelectorResult', 'GetTokenValidationRulesListResultSelectorExcludeResult', 'GetTokenValidationRulesListResultSelectorIncludeResult', 'GetTokenValidationRulesSelectorResult', 'GetTokenValidationRulesSelectorExcludeResult', 'GetTokenValidationRulesSelectorIncludeResult', 'GetTurnstileWidgetFilterResult', 'GetTurnstileWidgetsResultResult', 'GetUserAgentBlockingRuleConfigurationResult', 'GetUserAgentBlockingRuleFilterResult', 'GetUserAgentBlockingRulesResultResult', 'GetUserAgentBlockingRulesResultConfigurationResult', 'GetUserGroupFilterResult', 'GetUserGroupMembersMemberResult', 'GetUserGroupPolicyResult', 'GetUserGroupPolicyPermissionGroupResult', 'GetUserGroupPolicyPermissionGroupMetaResult', 'GetUserGroupPolicyResourceGroupResult', 'GetUserGroupPolicyResourceGroupMetaResult', 'GetUserGroupPolicyResourceGroupScopeResult', 'GetUserGroupPolicyResourceGroupScopeObjectResult', 'GetUserGroupsResultResult', 'GetUserGroupsResultPolicyResult', 'GetUserGroupsResultPolicyPermissionGroupResult', 'GetUserGroupsResultPolicyPermissionGroupMetaResult', 'GetUserGroupsResultPolicyResourceGroupResult', 'GetUserGroupsResultPolicyResourceGroupMetaResult', 'GetUserGroupsResultPolicyResourceGroupScopeResult', 'GetUserGroupsResultPolicyResourceGroupScopeObjectResult', 'GetUserOrganizationResult', 'GetVulnerabilityScannerCredentialSetsResultResult', 'GetVulnerabilityScannerCredentialsResultResult', 'GetVulnerabilityScannerTargetEnvironmentTargetResult', 'GetVulnerabilityScannerTargetEnvironmentsResultResult', 'GetVulnerabilityScannerTargetEnvironmentsResultTargetResult', 'GetWaitingRoomAdditionalRouteResult', 'GetWaitingRoomCookieAttributesResult', 'GetWaitingRoomEventsResultResult', 'GetWaitingRoomsResultResult', 'GetWaitingRoomsResultAdditionalRouteResult', 'GetWaitingRoomsResultCookieAttributesResult', 'GetWeb3HostnamesResultResult', 'GetWebAnalyticsSiteFilterResult', 'GetWebAnalyticsSiteRuleResult', 'GetWebAnalyticsSiteRulesetResult', 'GetWebAnalyticsSitesResultResult', 'GetWebAnalyticsSitesResultRuleResult', 'GetWebAnalyticsSitesResultRulesetResult', 'GetWorkerFilterResult', 'GetWorkerObservabilityResult', 'GetWorkerObservabilityAgentsResult', 'GetWorkerObservabilityIssuesResult', 'GetWorkerObservabilityLogsResult', 'GetWorkerObservabilityTracesResult', 'GetWorkerPreviewsBaseConfigResult', 'GetWorkerPreviewsBaseConfigCacheOptionsResult', 'GetWorkerPreviewsBaseConfigEnvResult', 'GetWorkerPreviewsBaseConfigLimitsResult', 'GetWorkerPreviewsBaseConfigObservabilityResult', 'GetWorkerPreviewsBaseConfigObservabilityAgentsResult', 'GetWorkerPreviewsBaseConfigObservabilityIssuesResult', 'GetWorkerPreviewsBaseConfigObservabilityLogsResult', 'GetWorkerPreviewsBaseConfigObservabilityTracesResult', 'GetWorkerPreviewsBaseConfigPlacementResult', 'GetWorkerPreviewsBaseConfigPlacementTargetResult', 'GetWorkerPreviewsBaseConfigTailConsumerResult', 'GetWorkerReferencesResult', 'GetWorkerReferencesDispatchNamespaceOutboundResult', 'GetWorkerReferencesDomainResult', 'GetWorkerReferencesDurableObjectResult', 'GetWorkerReferencesQueueResult', 'GetWorkerReferencesWorkerResult', 'GetWorkerSubdomainResult', 'GetWorkerTailConsumerResult', 'GetWorkerVersionAnnotationsResult', 'GetWorkerVersionAssetsResult', 'GetWorkerVersionAssetsConfigResult', 'GetWorkerVersionBindingResult', 'GetWorkerVersionBindingOutboundResult', 'GetWorkerVersionBindingOutboundParamResult', 'GetWorkerVersionBindingOutboundWorkerResult', 'GetWorkerVersionBindingSimpleResult', 'GetWorkerVersionCacheOptionsResult', 'GetWorkerVersionContainerResult', 'GetWorkerVersionExportsResult', 'GetWorkerVersionExportsCacheResult', 'GetWorkerVersionLimitsResult', 'GetWorkerVersionMigrationsResult', 'GetWorkerVersionMigrationsRenamedClassResult', 'GetWorkerVersionMigrationsStepResult', 'GetWorkerVersionMigrationsStepRenamedClassResult', 'GetWorkerVersionMigrationsStepTransferredClassResult', 'GetWorkerVersionMigrationsTransferredClassResult', 'GetWorkerVersionModuleResult', 'GetWorkerVersionPackageDependencyResult', 'GetWorkerVersionPlacementResult', 'GetWorkerVersionPlacementTargetResult', 'GetWorkerVersionsResultResult', 'GetWorkerVersionsResultAnnotationsResult', 'GetWorkerVersionsResultAssetsResult', 'GetWorkerVersionsResultAssetsConfigResult', 'GetWorkerVersionsResultBindingResult', 'GetWorkerVersionsResultBindingOutboundResult', 'GetWorkerVersionsResultBindingOutboundParamResult', 'GetWorkerVersionsResultBindingOutboundWorkerResult', 'GetWorkerVersionsResultBindingSimpleResult', 'GetWorkerVersionsResultCacheOptionsResult', 'GetWorkerVersionsResultContainerResult', 'GetWorkerVersionsResultExportsResult', 'GetWorkerVersionsResultExportsCacheResult', 'GetWorkerVersionsResultLimitsResult', 'GetWorkerVersionsResultMigrationsResult', 'GetWorkerVersionsResultMigrationsRenamedClassResult', 'GetWorkerVersionsResultMigrationsStepResult', 'GetWorkerVersionsResultMigrationsStepRenamedClassResult', 'GetWorkerVersionsResultMigrationsStepTransferredClassResult', 'GetWorkerVersionsResultMigrationsTransferredClassResult', 'GetWorkerVersionsResultModuleResult', 'GetWorkerVersionsResultPackageDependencyResult', 'GetWorkerVersionsResultPlacementResult', 'GetWorkerVersionsResultPlacementTargetResult', 'GetWorkersCronTriggerScheduleResult', 'GetWorkersCustomDomainFilterResult', 'GetWorkersCustomDomainsResultResult', 'GetWorkersDeploymentAnnotationsResult', 'GetWorkersDeploymentCodeUpdateStrategyResult', 'GetWorkersDeploymentVersionResult', 'GetWorkersDeploymentsResultResult', 'GetWorkersDeploymentsResultDeploymentResult', 'GetWorkersDeploymentsResultDeploymentAnnotationsResult', 'GetWorkersDeploymentsResultDeploymentCodeUpdateStrategyResult', 'GetWorkersDeploymentsResultDeploymentVersionResult', 'GetWorkersForPlatformsDispatchNamespacesResultResult', 'GetWorkersKvNamespaceFilterResult', 'GetWorkersKvNamespacesResultResult', 'GetWorkersResultResult', 'GetWorkersResultObservabilityResult', 'GetWorkersResultObservabilityAgentsResult', 'GetWorkersResultObservabilityIssuesResult', 'GetWorkersResultObservabilityLogsResult', 'GetWorkersResultObservabilityTracesResult', 'GetWorkersResultPreviewsBaseConfigResult', 'GetWorkersResultPreviewsBaseConfigCacheOptionsResult', 'GetWorkersResultPreviewsBaseConfigEnvResult', 'GetWorkersResultPreviewsBaseConfigLimitsResult', 'GetWorkersResultPreviewsBaseConfigObservabilityResult', 'GetWorkersResultPreviewsBaseConfigObservabilityAgentsResult', 'GetWorkersResultPreviewsBaseConfigObservabilityIssuesResult', 'GetWorkersResultPreviewsBaseConfigObservabilityLogsResult', 'GetWorkersResultPreviewsBaseConfigObservabilityTracesResult', 'GetWorkersResultPreviewsBaseConfigPlacementResult', 'GetWorkersResultPreviewsBaseConfigPlacementTargetResult', 'GetWorkersResultPreviewsBaseConfigTailConsumerResult', 'GetWorkersResultReferencesResult', 'GetWorkersResultReferencesDispatchNamespaceOutboundResult', 'GetWorkersResultReferencesDomainResult', 'GetWorkersResultReferencesDurableObjectResult', 'GetWorkersResultReferencesQueueResult', 'GetWorkersResultReferencesWorkerResult', 'GetWorkersResultSubdomainResult', 'GetWorkersResultTailConsumerResult', 'GetWorkersRoutesResultResult', 'GetWorkersScriptFilterResult', 'GetWorkersScriptsResultResult', 'GetWorkersScriptsResultCacheOptionsResult', 'GetWorkersScriptsResultExportsResult', 'GetWorkersScriptsResultExportsCacheResult', 'GetWorkersScriptsResultNamedHandlerResult', 'GetWorkersScriptsResultObservabilityResult', 'GetWorkersScriptsResultObservabilityAgentsResult', 'GetWorkersScriptsResultObservabilityIssuesResult', 'GetWorkersScriptsResultObservabilityLogsResult', 'GetWorkersScriptsResultObservabilityTracesResult', 'GetWorkersScriptsResultPlacementResult', 'GetWorkersScriptsResultPlacementTargetResult', 'GetWorkersScriptsResultRouteResult', 'GetWorkersScriptsResultTailConsumerResult', 'GetWorkflowFilterResult', 'GetWorkflowScheduleResult', 'GetWorkflowsResultResult', 'GetWorkflowsResultScheduleResult', 'GetZeroTrustAccessAiControlsMcpPortalFilterResult', 'GetZeroTrustAccessAiControlsMcpPortalServerResult', 'GetZeroTrustAccessAiControlsMcpPortalServerAuthConfigSummaryResult', 'GetZeroTrustAccessAiControlsMcpPortalServerAuthConfigSummaryConfigResult', 'GetZeroTrustAccessAiControlsMcpPortalServerAuthConfigSummaryRegistrationInfoResult', 'GetZeroTrustAccessAiControlsMcpPortalServerErrorDetailsResult', 'GetZeroTrustAccessAiControlsMcpPortalServerUpdatedPromptResult', 'GetZeroTrustAccessAiControlsMcpPortalServerUpdatedToolResult', 'GetZeroTrustAccessAiControlsMcpPortalsResultResult', 'GetZeroTrustAccessAiControlsMcpPortalsResultServerResult', 'GetZeroTrustAccessAiControlsMcpPortalsResultServerAuthConfigSummaryResult', 'GetZeroTrustAccessAiControlsMcpPortalsResultServerAuthConfigSummaryConfigResult', 'GetZeroTrustAccessAiControlsMcpPortalsResultServerAuthConfigSummaryRegistrationInfoResult', 'GetZeroTrustAccessAiControlsMcpPortalsResultServerErrorDetailsResult', 'GetZeroTrustAccessAiControlsMcpPortalsResultServerUpdatedPromptResult', 'GetZeroTrustAccessAiControlsMcpPortalsResultServerUpdatedToolResult', 'GetZeroTrustAccessAiControlsMcpServerAuthConfigSummaryResult', 'GetZeroTrustAccessAiControlsMcpServerAuthConfigSummaryConfigResult', 'GetZeroTrustAccessAiControlsMcpServerAuthConfigSummaryRegistrationInfoResult', 'GetZeroTrustAccessAiControlsMcpServerErrorDetailsResult', 'GetZeroTrustAccessAiControlsMcpServerFilterResult', 'GetZeroTrustAccessAiControlsMcpServerUpdatedPromptResult', 'GetZeroTrustAccessAiControlsMcpServerUpdatedToolResult', 'GetZeroTrustAccessAiControlsMcpServersResultResult', 'GetZeroTrustAccessAiControlsMcpServersResultAuthConfigSummaryResult', 'GetZeroTrustAccessAiControlsMcpServersResultAuthConfigSummaryConfigResult', 'GetZeroTrustAccessAiControlsMcpServersResultAuthConfigSummaryRegistrationInfoResult', 'GetZeroTrustAccessAiControlsMcpServersResultErrorDetailsResult', 'GetZeroTrustAccessAiControlsMcpServersResultUpdatedPromptResult', 'GetZeroTrustAccessAiControlsMcpServersResultUpdatedToolResult', 'GetZeroTrustAccessApplicationCorsHeadersResult', 'GetZeroTrustAccessApplicationDestinationResult', 'GetZeroTrustAccessApplicationDestinationOverrideResult', 'GetZeroTrustAccessApplicationFilterResult', 'GetZeroTrustAccessApplicationFooterLinkResult', 'GetZeroTrustAccessApplicationLandingPageDesignResult', 'GetZeroTrustAccessApplicationMfaConfigResult', 'GetZeroTrustAccessApplicationPolicyResult', 'GetZeroTrustAccessApplicationPolicyApprovalGroupResult', 'GetZeroTrustAccessApplicationPolicyConnectionRulesResult', 'GetZeroTrustAccessApplicationPolicyConnectionRulesSshResult', 'GetZeroTrustAccessApplicationPolicyExcludeResult', 'GetZeroTrustAccessApplicationPolicyExcludeAnyValidServiceTokenResult', 'GetZeroTrustAccessApplicationPolicyExcludeAuthContextResult', 'GetZeroTrustAccessApplicationPolicyExcludeAuthMethodResult', 'GetZeroTrustAccessApplicationPolicyExcludeAzureAdResult', 'GetZeroTrustAccessApplicationPolicyExcludeCertificateResult', 'GetZeroTrustAccessApplicationPolicyExcludeCommonNameResult', 'GetZeroTrustAccessApplicationPolicyExcludeDevicePostureResult', 'GetZeroTrustAccessApplicationPolicyExcludeEmailResult', 'GetZeroTrustAccessApplicationPolicyExcludeEmailDomainResult', 'GetZeroTrustAccessApplicationPolicyExcludeEmailListResult', 'GetZeroTrustAccessApplicationPolicyExcludeEveryoneResult', 'GetZeroTrustAccessApplicationPolicyExcludeExternalEvaluationResult', 'GetZeroTrustAccessApplicationPolicyExcludeGeoResult', 'GetZeroTrustAccessApplicationPolicyExcludeGithubOrganizationResult', 'GetZeroTrustAccessApplicationPolicyExcludeGroupResult', 'GetZeroTrustAccessApplicationPolicyExcludeGsuiteResult', 'GetZeroTrustAccessApplicationPolicyExcludeIpResult', 'GetZeroTrustAccessApplicationPolicyExcludeIpListResult', 'GetZeroTrustAccessApplicationPolicyExcludeLinkedAppTokenResult', 'GetZeroTrustAccessApplicationPolicyExcludeLoginMethodResult', 'GetZeroTrustAccessApplicationPolicyExcludeOidcResult', 'GetZeroTrustAccessApplicationPolicyExcludeOktaResult', 'GetZeroTrustAccessApplicationPolicyExcludeSamlResult', 'GetZeroTrustAccessApplicationPolicyExcludeServiceTokenResult', 'GetZeroTrustAccessApplicationPolicyIncludeResult', 'GetZeroTrustAccessApplicationPolicyIncludeAnyValidServiceTokenResult', 'GetZeroTrustAccessApplicationPolicyIncludeAuthContextResult', 'GetZeroTrustAccessApplicationPolicyIncludeAuthMethodResult', 'GetZeroTrustAccessApplicationPolicyIncludeAzureAdResult', 'GetZeroTrustAccessApplicationPolicyIncludeCertificateResult', 'GetZeroTrustAccessApplicationPolicyIncludeCommonNameResult', 'GetZeroTrustAccessApplicationPolicyIncludeDevicePostureResult', 'GetZeroTrustAccessApplicationPolicyIncludeEmailResult', 'GetZeroTrustAccessApplicationPolicyIncludeEmailDomainResult', 'GetZeroTrustAccessApplicationPolicyIncludeEmailListResult', 'GetZeroTrustAccessApplicationPolicyIncludeEveryoneResult', 'GetZeroTrustAccessApplicationPolicyIncludeExternalEvaluationResult', 'GetZeroTrustAccessApplicationPolicyIncludeGeoResult', 'GetZeroTrustAccessApplicationPolicyIncludeGithubOrganizationResult', 'GetZeroTrustAccessApplicationPolicyIncludeGroupResult', 'GetZeroTrustAccessApplicationPolicyIncludeGsuiteResult', 'GetZeroTrustAccessApplicationPolicyIncludeIpResult', 'GetZeroTrustAccessApplicationPolicyIncludeIpListResult', 'GetZeroTrustAccessApplicationPolicyIncludeLinkedAppTokenResult', 'GetZeroTrustAccessApplicationPolicyIncludeLoginMethodResult', 'GetZeroTrustAccessApplicationPolicyIncludeOidcResult', 'GetZeroTrustAccessApplicationPolicyIncludeOktaResult', 'GetZeroTrustAccessApplicationPolicyIncludeSamlResult', 'GetZeroTrustAccessApplicationPolicyIncludeServiceTokenResult', 'GetZeroTrustAccessApplicationPolicyMfaConfigResult', 'GetZeroTrustAccessApplicationPolicyRequireResult', 'GetZeroTrustAccessApplicationPolicyRequireAnyValidServiceTokenResult', 'GetZeroTrustAccessApplicationPolicyRequireAuthContextResult', 'GetZeroTrustAccessApplicationPolicyRequireAuthMethodResult', 'GetZeroTrustAccessApplicationPolicyRequireAzureAdResult', 'GetZeroTrustAccessApplicationPolicyRequireCertificateResult', 'GetZeroTrustAccessApplicationPolicyRequireCommonNameResult', 'GetZeroTrustAccessApplicationPolicyRequireDevicePostureResult', 'GetZeroTrustAccessApplicationPolicyRequireEmailResult', 'GetZeroTrustAccessApplicationPolicyRequireEmailDomainResult', 'GetZeroTrustAccessApplicationPolicyRequireEmailListResult', 'GetZeroTrustAccessApplicationPolicyRequireEveryoneResult', 'GetZeroTrustAccessApplicationPolicyRequireExternalEvaluationResult', 'GetZeroTrustAccessApplicationPolicyRequireGeoResult', 'GetZeroTrustAccessApplicationPolicyRequireGithubOrganizationResult', 'GetZeroTrustAccessApplicationPolicyRequireGroupResult', 'GetZeroTrustAccessApplicationPolicyRequireGsuiteResult', 'GetZeroTrustAccessApplicationPolicyRequireIpResult', 'GetZeroTrustAccessApplicationPolicyRequireIpListResult', 'GetZeroTrustAccessApplicationPolicyRequireLinkedAppTokenResult', 'GetZeroTrustAccessApplicationPolicyRequireLoginMethodResult', 'GetZeroTrustAccessApplicationPolicyRequireOidcResult', 'GetZeroTrustAccessApplicationPolicyRequireOktaResult', 'GetZeroTrustAccessApplicationPolicyRequireSamlResult', 'GetZeroTrustAccessApplicationPolicyRequireServiceTokenResult', 'GetZeroTrustAccessApplicationSaasAppResult', 'GetZeroTrustAccessApplicationSaasAppCustomAttributeResult', 'GetZeroTrustAccessApplicationSaasAppCustomAttributeSourceResult', 'GetZeroTrustAccessApplicationSaasAppCustomAttributeSourceNameByIdpResult', 'GetZeroTrustAccessApplicationSaasAppCustomClaimResult', 'GetZeroTrustAccessApplicationSaasAppCustomClaimSourceResult', 'GetZeroTrustAccessApplicationSaasAppHybridAndImplicitOptionsResult', 'GetZeroTrustAccessApplicationSaasAppRefreshTokenOptionsResult', 'GetZeroTrustAccessApplicationScimConfigResult', 'GetZeroTrustAccessApplicationScimConfigAuthenticationResult', 'GetZeroTrustAccessApplicationScimConfigMappingResult', 'GetZeroTrustAccessApplicationScimConfigMappingOperationsResult', 'GetZeroTrustAccessApplicationTargetCriteriaResult', 'GetZeroTrustAccessApplicationTargetCriteriaExcludeResult', 'GetZeroTrustAccessApplicationTargetCriteriaExcludeTargetAttributesResult', 'GetZeroTrustAccessApplicationTargetCriteriaIncludeResult', 'GetZeroTrustAccessApplicationTargetCriteriaIncludeTargetAttributesResult', 'GetZeroTrustAccessApplicationTargetCriteriaRequireResult', 'GetZeroTrustAccessApplicationTargetCriteriaRequireTargetAttributesResult', 'GetZeroTrustAccessApplicationsResultResult', 'GetZeroTrustAccessApplicationsResultCorsHeadersResult', 'GetZeroTrustAccessApplicationsResultDestinationResult', 'GetZeroTrustAccessApplicationsResultDestinationOverrideResult', 'GetZeroTrustAccessApplicationsResultFooterLinkResult', 'GetZeroTrustAccessApplicationsResultLandingPageDesignResult', 'GetZeroTrustAccessApplicationsResultMfaConfigResult', 'GetZeroTrustAccessApplicationsResultPolicyResult', 'GetZeroTrustAccessApplicationsResultPolicyApprovalGroupResult', 'GetZeroTrustAccessApplicationsResultPolicyConnectionRulesResult', 'GetZeroTrustAccessApplicationsResultPolicyConnectionRulesSshResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeAnyValidServiceTokenResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeAuthContextResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeAuthMethodResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeAzureAdResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeCertificateResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeCommonNameResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeDevicePostureResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeEmailResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeEmailDomainResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeEmailListResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeEveryoneResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeExternalEvaluationResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeGeoResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeGithubOrganizationResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeGroupResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeGsuiteResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeIpResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeIpListResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeLinkedAppTokenResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeLoginMethodResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeOidcResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeOktaResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeSamlResult', 'GetZeroTrustAccessApplicationsResultPolicyExcludeServiceTokenResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeAnyValidServiceTokenResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeAuthContextResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeAuthMethodResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeAzureAdResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeCertificateResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeCommonNameResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeDevicePostureResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeEmailResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeEmailDomainResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeEmailListResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeEveryoneResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeExternalEvaluationResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeGeoResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeGithubOrganizationResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeGroupResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeGsuiteResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeIpResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeIpListResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeLinkedAppTokenResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeLoginMethodResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeOidcResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeOktaResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeSamlResult', 'GetZeroTrustAccessApplicationsResultPolicyIncludeServiceTokenResult', 'GetZeroTrustAccessApplicationsResultPolicyMfaConfigResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireAnyValidServiceTokenResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireAuthContextResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireAuthMethodResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireAzureAdResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireCertificateResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireCommonNameResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireDevicePostureResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireEmailResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireEmailDomainResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireEmailListResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireEveryoneResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireExternalEvaluationResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireGeoResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireGithubOrganizationResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireGroupResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireGsuiteResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireIpResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireIpListResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireLinkedAppTokenResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireLoginMethodResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireOidcResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireOktaResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireSamlResult', 'GetZeroTrustAccessApplicationsResultPolicyRequireServiceTokenResult', 'GetZeroTrustAccessApplicationsResultSaasAppResult', 'GetZeroTrustAccessApplicationsResultSaasAppCustomAttributeResult', 'GetZeroTrustAccessApplicationsResultSaasAppCustomAttributeSourceResult', 'GetZeroTrustAccessApplicationsResultSaasAppCustomAttributeSourceNameByIdpResult', 'GetZeroTrustAccessApplicationsResultSaasAppCustomClaimResult', 'GetZeroTrustAccessApplicationsResultSaasAppCustomClaimSourceResult', 'GetZeroTrustAccessApplicationsResultSaasAppHybridAndImplicitOptionsResult', 'GetZeroTrustAccessApplicationsResultSaasAppRefreshTokenOptionsResult', 'GetZeroTrustAccessApplicationsResultScimConfigResult', 'GetZeroTrustAccessApplicationsResultScimConfigAuthenticationResult', 'GetZeroTrustAccessApplicationsResultScimConfigMappingResult', 'GetZeroTrustAccessApplicationsResultScimConfigMappingOperationsResult', 'GetZeroTrustAccessApplicationsResultTargetCriteriaResult', 'GetZeroTrustAccessApplicationsResultTargetCriteriaExcludeResult', 'GetZeroTrustAccessApplicationsResultTargetCriteriaExcludeTargetAttributesResult', 'GetZeroTrustAccessApplicationsResultTargetCriteriaIncludeResult', 'GetZeroTrustAccessApplicationsResultTargetCriteriaIncludeTargetAttributesResult', 'GetZeroTrustAccessApplicationsResultTargetCriteriaRequireResult', 'GetZeroTrustAccessApplicationsResultTargetCriteriaRequireTargetAttributesResult', 'GetZeroTrustAccessCustomPagesResultResult', 'GetZeroTrustAccessCustomPagesResultWarningResult', 'GetZeroTrustAccessGroupExcludeResult', 'GetZeroTrustAccessGroupExcludeAnyValidServiceTokenResult', 'GetZeroTrustAccessGroupExcludeAuthContextResult', 'GetZeroTrustAccessGroupExcludeAuthMethodResult', 'GetZeroTrustAccessGroupExcludeAzureAdResult', 'GetZeroTrustAccessGroupExcludeCertificateResult', 'GetZeroTrustAccessGroupExcludeCloudflareAccountMemberResult', 'GetZeroTrustAccessGroupExcludeCommonNameResult', 'GetZeroTrustAccessGroupExcludeDevicePostureResult', 'GetZeroTrustAccessGroupExcludeEmailResult', 'GetZeroTrustAccessGroupExcludeEmailDomainResult', 'GetZeroTrustAccessGroupExcludeEmailListResult', 'GetZeroTrustAccessGroupExcludeEveryoneResult', 'GetZeroTrustAccessGroupExcludeExternalEvaluationResult', 'GetZeroTrustAccessGroupExcludeGeoResult', 'GetZeroTrustAccessGroupExcludeGithubOrganizationResult', 'GetZeroTrustAccessGroupExcludeGroupResult', 'GetZeroTrustAccessGroupExcludeGsuiteResult', 'GetZeroTrustAccessGroupExcludeIpResult', 'GetZeroTrustAccessGroupExcludeIpListResult', 'GetZeroTrustAccessGroupExcludeLinkedAppTokenResult', 'GetZeroTrustAccessGroupExcludeLoginMethodResult', 'GetZeroTrustAccessGroupExcludeOidcResult', 'GetZeroTrustAccessGroupExcludeOktaResult', 'GetZeroTrustAccessGroupExcludeSamlResult', 'GetZeroTrustAccessGroupExcludeServiceTokenResult', 'GetZeroTrustAccessGroupExcludeServiceTokenTagResult', 'GetZeroTrustAccessGroupExcludeUserRiskScoreResult', 'GetZeroTrustAccessGroupFilterResult', 'GetZeroTrustAccessGroupIncludeResult', 'GetZeroTrustAccessGroupIncludeAnyValidServiceTokenResult', 'GetZeroTrustAccessGroupIncludeAuthContextResult', 'GetZeroTrustAccessGroupIncludeAuthMethodResult', 'GetZeroTrustAccessGroupIncludeAzureAdResult', 'GetZeroTrustAccessGroupIncludeCertificateResult', 'GetZeroTrustAccessGroupIncludeCloudflareAccountMemberResult', 'GetZeroTrustAccessGroupIncludeCommonNameResult', 'GetZeroTrustAccessGroupIncludeDevicePostureResult', 'GetZeroTrustAccessGroupIncludeEmailResult', 'GetZeroTrustAccessGroupIncludeEmailDomainResult', 'GetZeroTrustAccessGroupIncludeEmailListResult', 'GetZeroTrustAccessGroupIncludeEveryoneResult', 'GetZeroTrustAccessGroupIncludeExternalEvaluationResult', 'GetZeroTrustAccessGroupIncludeGeoResult', 'GetZeroTrustAccessGroupIncludeGithubOrganizationResult', 'GetZeroTrustAccessGroupIncludeGroupResult', 'GetZeroTrustAccessGroupIncludeGsuiteResult', 'GetZeroTrustAccessGroupIncludeIpResult', 'GetZeroTrustAccessGroupIncludeIpListResult', 'GetZeroTrustAccessGroupIncludeLinkedAppTokenResult', 'GetZeroTrustAccessGroupIncludeLoginMethodResult', 'GetZeroTrustAccessGroupIncludeOidcResult', 'GetZeroTrustAccessGroupIncludeOktaResult', 'GetZeroTrustAccessGroupIncludeSamlResult', 'GetZeroTrustAccessGroupIncludeServiceTokenResult', 'GetZeroTrustAccessGroupIncludeServiceTokenTagResult', 'GetZeroTrustAccessGroupIncludeUserRiskScoreResult', 'GetZeroTrustAccessGroupIsDefaultResult', 'GetZeroTrustAccessGroupIsDefaultAnyValidServiceTokenResult', 'GetZeroTrustAccessGroupIsDefaultAuthContextResult', 'GetZeroTrustAccessGroupIsDefaultAuthMethodResult', 'GetZeroTrustAccessGroupIsDefaultAzureAdResult', 'GetZeroTrustAccessGroupIsDefaultCertificateResult', 'GetZeroTrustAccessGroupIsDefaultCloudflareAccountMemberResult', 'GetZeroTrustAccessGroupIsDefaultCommonNameResult', 'GetZeroTrustAccessGroupIsDefaultDevicePostureResult', 'GetZeroTrustAccessGroupIsDefaultEmailResult', 'GetZeroTrustAccessGroupIsDefaultEmailDomainResult', 'GetZeroTrustAccessGroupIsDefaultEmailListResult', 'GetZeroTrustAccessGroupIsDefaultEveryoneResult', 'GetZeroTrustAccessGroupIsDefaultExternalEvaluationResult', 'GetZeroTrustAccessGroupIsDefaultGeoResult', 'GetZeroTrustAccessGroupIsDefaultGithubOrganizationResult', 'GetZeroTrustAccessGroupIsDefaultGroupResult', 'GetZeroTrustAccessGroupIsDefaultGsuiteResult', 'GetZeroTrustAccessGroupIsDefaultIpResult', 'GetZeroTrustAccessGroupIsDefaultIpListResult', 'GetZeroTrustAccessGroupIsDefaultLinkedAppTokenResult', 'GetZeroTrustAccessGroupIsDefaultLoginMethodResult', 'GetZeroTrustAccessGroupIsDefaultOidcResult', 'GetZeroTrustAccessGroupIsDefaultOktaResult', 'GetZeroTrustAccessGroupIsDefaultSamlResult', 'GetZeroTrustAccessGroupIsDefaultServiceTokenResult', 'GetZeroTrustAccessGroupIsDefaultServiceTokenTagResult', 'GetZeroTrustAccessGroupIsDefaultUserRiskScoreResult', 'GetZeroTrustAccessGroupRequireResult', 'GetZeroTrustAccessGroupRequireAnyValidServiceTokenResult', 'GetZeroTrustAccessGroupRequireAuthContextResult', 'GetZeroTrustAccessGroupRequireAuthMethodResult', 'GetZeroTrustAccessGroupRequireAzureAdResult', 'GetZeroTrustAccessGroupRequireCertificateResult', 'GetZeroTrustAccessGroupRequireCloudflareAccountMemberResult', 'GetZeroTrustAccessGroupRequireCommonNameResult', 'GetZeroTrustAccessGroupRequireDevicePostureResult', 'GetZeroTrustAccessGroupRequireEmailResult', 'GetZeroTrustAccessGroupRequireEmailDomainResult', 'GetZeroTrustAccessGroupRequireEmailListResult', 'GetZeroTrustAccessGroupRequireEveryoneResult', 'GetZeroTrustAccessGroupRequireExternalEvaluationResult', 'GetZeroTrustAccessGroupRequireGeoResult', 'GetZeroTrustAccessGroupRequireGithubOrganizationResult', 'GetZeroTrustAccessGroupRequireGroupResult', 'GetZeroTrustAccessGroupRequireGsuiteResult', 'GetZeroTrustAccessGroupRequireIpResult', 'GetZeroTrustAccessGroupRequireIpListResult', 'GetZeroTrustAccessGroupRequireLinkedAppTokenResult', 'GetZeroTrustAccessGroupRequireLoginMethodResult', 'GetZeroTrustAccessGroupRequireOidcResult', 'GetZeroTrustAccessGroupRequireOktaResult', 'GetZeroTrustAccessGroupRequireSamlResult', 'GetZeroTrustAccessGroupRequireServiceTokenResult', 'GetZeroTrustAccessGroupRequireServiceTokenTagResult', 'GetZeroTrustAccessGroupRequireUserRiskScoreResult', 'GetZeroTrustAccessGroupsResultResult', 'GetZeroTrustAccessGroupsResultExcludeResult', 'GetZeroTrustAccessGroupsResultExcludeAnyValidServiceTokenResult', 'GetZeroTrustAccessGroupsResultExcludeAuthContextResult', 'GetZeroTrustAccessGroupsResultExcludeAuthMethodResult', 'GetZeroTrustAccessGroupsResultExcludeAzureAdResult', 'GetZeroTrustAccessGroupsResultExcludeCertificateResult', 'GetZeroTrustAccessGroupsResultExcludeCloudflareAccountMemberResult', 'GetZeroTrustAccessGroupsResultExcludeCommonNameResult', 'GetZeroTrustAccessGroupsResultExcludeDevicePostureResult', 'GetZeroTrustAccessGroupsResultExcludeEmailResult', 'GetZeroTrustAccessGroupsResultExcludeEmailDomainResult', 'GetZeroTrustAccessGroupsResultExcludeEmailListResult', 'GetZeroTrustAccessGroupsResultExcludeEveryoneResult', 'GetZeroTrustAccessGroupsResultExcludeExternalEvaluationResult', 'GetZeroTrustAccessGroupsResultExcludeGeoResult', 'GetZeroTrustAccessGroupsResultExcludeGithubOrganizationResult', 'GetZeroTrustAccessGroupsResultExcludeGroupResult', 'GetZeroTrustAccessGroupsResultExcludeGsuiteResult', 'GetZeroTrustAccessGroupsResultExcludeIpResult', 'GetZeroTrustAccessGroupsResultExcludeIpListResult', 'GetZeroTrustAccessGroupsResultExcludeLinkedAppTokenResult', 'GetZeroTrustAccessGroupsResultExcludeLoginMethodResult', 'GetZeroTrustAccessGroupsResultExcludeOidcResult', 'GetZeroTrustAccessGroupsResultExcludeOktaResult', 'GetZeroTrustAccessGroupsResultExcludeSamlResult', 'GetZeroTrustAccessGroupsResultExcludeServiceTokenResult', 'GetZeroTrustAccessGroupsResultExcludeServiceTokenTagResult', 'GetZeroTrustAccessGroupsResultExcludeUserRiskScoreResult', 'GetZeroTrustAccessGroupsResultIncludeResult', 'GetZeroTrustAccessGroupsResultIncludeAnyValidServiceTokenResult', 'GetZeroTrustAccessGroupsResultIncludeAuthContextResult', 'GetZeroTrustAccessGroupsResultIncludeAuthMethodResult', 'GetZeroTrustAccessGroupsResultIncludeAzureAdResult', 'GetZeroTrustAccessGroupsResultIncludeCertificateResult', 'GetZeroTrustAccessGroupsResultIncludeCloudflareAccountMemberResult', 'GetZeroTrustAccessGroupsResultIncludeCommonNameResult', 'GetZeroTrustAccessGroupsResultIncludeDevicePostureResult', 'GetZeroTrustAccessGroupsResultIncludeEmailResult', 'GetZeroTrustAccessGroupsResultIncludeEmailDomainResult', 'GetZeroTrustAccessGroupsResultIncludeEmailListResult', 'GetZeroTrustAccessGroupsResultIncludeEveryoneResult', 'GetZeroTrustAccessGroupsResultIncludeExternalEvaluationResult', 'GetZeroTrustAccessGroupsResultIncludeGeoResult', 'GetZeroTrustAccessGroupsResultIncludeGithubOrganizationResult', 'GetZeroTrustAccessGroupsResultIncludeGroupResult', 'GetZeroTrustAccessGroupsResultIncludeGsuiteResult', 'GetZeroTrustAccessGroupsResultIncludeIpResult', 'GetZeroTrustAccessGroupsResultIncludeIpListResult', 'GetZeroTrustAccessGroupsResultIncludeLinkedAppTokenResult', 'GetZeroTrustAccessGroupsResultIncludeLoginMethodResult', 'GetZeroTrustAccessGroupsResultIncludeOidcResult', 'GetZeroTrustAccessGroupsResultIncludeOktaResult', 'GetZeroTrustAccessGroupsResultIncludeSamlResult', 'GetZeroTrustAccessGroupsResultIncludeServiceTokenResult', 'GetZeroTrustAccessGroupsResultIncludeServiceTokenTagResult', 'GetZeroTrustAccessGroupsResultIncludeUserRiskScoreResult', 'GetZeroTrustAccessGroupsResultIsDefaultResult', 'GetZeroTrustAccessGroupsResultIsDefaultAnyValidServiceTokenResult', 'GetZeroTrustAccessGroupsResultIsDefaultAuthContextResult', 'GetZeroTrustAccessGroupsResultIsDefaultAuthMethodResult', 'GetZeroTrustAccessGroupsResultIsDefaultAzureAdResult', 'GetZeroTrustAccessGroupsResultIsDefaultCertificateResult', 'GetZeroTrustAccessGroupsResultIsDefaultCloudflareAccountMemberResult', 'GetZeroTrustAccessGroupsResultIsDefaultCommonNameResult', 'GetZeroTrustAccessGroupsResultIsDefaultDevicePostureResult', 'GetZeroTrustAccessGroupsResultIsDefaultEmailResult', 'GetZeroTrustAccessGroupsResultIsDefaultEmailDomainResult', 'GetZeroTrustAccessGroupsResultIsDefaultEmailListResult', 'GetZeroTrustAccessGroupsResultIsDefaultEveryoneResult', 'GetZeroTrustAccessGroupsResultIsDefaultExternalEvaluationResult', 'GetZeroTrustAccessGroupsResultIsDefaultGeoResult', 'GetZeroTrustAccessGroupsResultIsDefaultGithubOrganizationResult', 'GetZeroTrustAccessGroupsResultIsDefaultGroupResult', 'GetZeroTrustAccessGroupsResultIsDefaultGsuiteResult', 'GetZeroTrustAccessGroupsResultIsDefaultIpResult', 'GetZeroTrustAccessGroupsResultIsDefaultIpListResult', 'GetZeroTrustAccessGroupsResultIsDefaultLinkedAppTokenResult', 'GetZeroTrustAccessGroupsResultIsDefaultLoginMethodResult', 'GetZeroTrustAccessGroupsResultIsDefaultOidcResult', 'GetZeroTrustAccessGroupsResultIsDefaultOktaResult', 'GetZeroTrustAccessGroupsResultIsDefaultSamlResult', 'GetZeroTrustAccessGroupsResultIsDefaultServiceTokenResult', 'GetZeroTrustAccessGroupsResultIsDefaultServiceTokenTagResult', 'GetZeroTrustAccessGroupsResultIsDefaultUserRiskScoreResult', 'GetZeroTrustAccessGroupsResultRequireResult', 'GetZeroTrustAccessGroupsResultRequireAnyValidServiceTokenResult', 'GetZeroTrustAccessGroupsResultRequireAuthContextResult', 'GetZeroTrustAccessGroupsResultRequireAuthMethodResult', 'GetZeroTrustAccessGroupsResultRequireAzureAdResult', 'GetZeroTrustAccessGroupsResultRequireCertificateResult', 'GetZeroTrustAccessGroupsResultRequireCloudflareAccountMemberResult', 'GetZeroTrustAccessGroupsResultRequireCommonNameResult', 'GetZeroTrustAccessGroupsResultRequireDevicePostureResult', 'GetZeroTrustAccessGroupsResultRequireEmailResult', 'GetZeroTrustAccessGroupsResultRequireEmailDomainResult', 'GetZeroTrustAccessGroupsResultRequireEmailListResult', 'GetZeroTrustAccessGroupsResultRequireEveryoneResult', 'GetZeroTrustAccessGroupsResultRequireExternalEvaluationResult', 'GetZeroTrustAccessGroupsResultRequireGeoResult', 'GetZeroTrustAccessGroupsResultRequireGithubOrganizationResult', 'GetZeroTrustAccessGroupsResultRequireGroupResult', 'GetZeroTrustAccessGroupsResultRequireGsuiteResult', 'GetZeroTrustAccessGroupsResultRequireIpResult', 'GetZeroTrustAccessGroupsResultRequireIpListResult', 'GetZeroTrustAccessGroupsResultRequireLinkedAppTokenResult', 'GetZeroTrustAccessGroupsResultRequireLoginMethodResult', 'GetZeroTrustAccessGroupsResultRequireOidcResult', 'GetZeroTrustAccessGroupsResultRequireOktaResult', 'GetZeroTrustAccessGroupsResultRequireSamlResult', 'GetZeroTrustAccessGroupsResultRequireServiceTokenResult', 'GetZeroTrustAccessGroupsResultRequireServiceTokenTagResult', 'GetZeroTrustAccessGroupsResultRequireUserRiskScoreResult', 'GetZeroTrustAccessIdentityProviderConfigResult', 'GetZeroTrustAccessIdentityProviderConfigHeaderAttributeResult', 'GetZeroTrustAccessIdentityProviderFilterResult', 'GetZeroTrustAccessIdentityProviderSamlCertificateSetResult', 'GetZeroTrustAccessIdentityProviderSamlCertificateSetCurrentCertificateResult', 'GetZeroTrustAccessIdentityProviderScimConfigResult', 'GetZeroTrustAccessIdentityProvidersResultResult', 'GetZeroTrustAccessIdentityProvidersResultConfigResult', 'GetZeroTrustAccessIdentityProvidersResultConfigHeaderAttributeResult', 'GetZeroTrustAccessIdentityProvidersResultSamlCertificateSetResult', 'GetZeroTrustAccessIdentityProvidersResultSamlCertificateSetCurrentCertificateResult', 'GetZeroTrustAccessIdentityProvidersResultScimConfigResult', 'GetZeroTrustAccessInfrastructureTargetFilterResult', 'GetZeroTrustAccessInfrastructureTargetIpResult', 'GetZeroTrustAccessInfrastructureTargetIpIpv4Result', 'GetZeroTrustAccessInfrastructureTargetIpIpv6Result', 'GetZeroTrustAccessInfrastructureTargetsResultResult', 'GetZeroTrustAccessInfrastructureTargetsResultIpResult', 'GetZeroTrustAccessInfrastructureTargetsResultIpIpv4Result', 'GetZeroTrustAccessInfrastructureTargetsResultIpIpv6Result', 'GetZeroTrustAccessMtlsCertificatesResultResult', 'GetZeroTrustAccessPoliciesResultResult', 'GetZeroTrustAccessPoliciesResultApprovalGroupResult', 'GetZeroTrustAccessPoliciesResultConnectionRulesResult', 'GetZeroTrustAccessPoliciesResultConnectionRulesRdpResult', 'GetZeroTrustAccessPoliciesResultExcludeResult', 'GetZeroTrustAccessPoliciesResultExcludeAnyValidServiceTokenResult', 'GetZeroTrustAccessPoliciesResultExcludeAuthContextResult', 'GetZeroTrustAccessPoliciesResultExcludeAuthMethodResult', 'GetZeroTrustAccessPoliciesResultExcludeAzureAdResult', 'GetZeroTrustAccessPoliciesResultExcludeCertificateResult', 'GetZeroTrustAccessPoliciesResultExcludeCloudflareAccountMemberResult', 'GetZeroTrustAccessPoliciesResultExcludeCommonNameResult', 'GetZeroTrustAccessPoliciesResultExcludeDevicePostureResult', 'GetZeroTrustAccessPoliciesResultExcludeEmailResult', 'GetZeroTrustAccessPoliciesResultExcludeEmailDomainResult', 'GetZeroTrustAccessPoliciesResultExcludeEmailListResult', 'GetZeroTrustAccessPoliciesResultExcludeEveryoneResult', 'GetZeroTrustAccessPoliciesResultExcludeExternalEvaluationResult', 'GetZeroTrustAccessPoliciesResultExcludeGeoResult', 'GetZeroTrustAccessPoliciesResultExcludeGithubOrganizationResult', 'GetZeroTrustAccessPoliciesResultExcludeGroupResult', 'GetZeroTrustAccessPoliciesResultExcludeGsuiteResult', 'GetZeroTrustAccessPoliciesResultExcludeIpResult', 'GetZeroTrustAccessPoliciesResultExcludeIpListResult', 'GetZeroTrustAccessPoliciesResultExcludeLinkedAppTokenResult', 'GetZeroTrustAccessPoliciesResultExcludeLoginMethodResult', 'GetZeroTrustAccessPoliciesResultExcludeOidcResult', 'GetZeroTrustAccessPoliciesResultExcludeOktaResult', 'GetZeroTrustAccessPoliciesResultExcludeSamlResult', 'GetZeroTrustAccessPoliciesResultExcludeServiceTokenResult', 'GetZeroTrustAccessPoliciesResultExcludeServiceTokenTagResult', 'GetZeroTrustAccessPoliciesResultExcludeUserRiskScoreResult', 'GetZeroTrustAccessPoliciesResultIncludeResult', 'GetZeroTrustAccessPoliciesResultIncludeAnyValidServiceTokenResult', 'GetZeroTrustAccessPoliciesResultIncludeAuthContextResult', 'GetZeroTrustAccessPoliciesResultIncludeAuthMethodResult', 'GetZeroTrustAccessPoliciesResultIncludeAzureAdResult', 'GetZeroTrustAccessPoliciesResultIncludeCertificateResult', 'GetZeroTrustAccessPoliciesResultIncludeCloudflareAccountMemberResult', 'GetZeroTrustAccessPoliciesResultIncludeCommonNameResult', 'GetZeroTrustAccessPoliciesResultIncludeDevicePostureResult', 'GetZeroTrustAccessPoliciesResultIncludeEmailResult', 'GetZeroTrustAccessPoliciesResultIncludeEmailDomainResult', 'GetZeroTrustAccessPoliciesResultIncludeEmailListResult', 'GetZeroTrustAccessPoliciesResultIncludeEveryoneResult', 'GetZeroTrustAccessPoliciesResultIncludeExternalEvaluationResult', 'GetZeroTrustAccessPoliciesResultIncludeGeoResult', 'GetZeroTrustAccessPoliciesResultIncludeGithubOrganizationResult', 'GetZeroTrustAccessPoliciesResultIncludeGroupResult', 'GetZeroTrustAccessPoliciesResultIncludeGsuiteResult', 'GetZeroTrustAccessPoliciesResultIncludeIpResult', 'GetZeroTrustAccessPoliciesResultIncludeIpListResult', 'GetZeroTrustAccessPoliciesResultIncludeLinkedAppTokenResult', 'GetZeroTrustAccessPoliciesResultIncludeLoginMethodResult', 'GetZeroTrustAccessPoliciesResultIncludeOidcResult', 'GetZeroTrustAccessPoliciesResultIncludeOktaResult', 'GetZeroTrustAccessPoliciesResultIncludeSamlResult', 'GetZeroTrustAccessPoliciesResultIncludeServiceTokenResult', 'GetZeroTrustAccessPoliciesResultIncludeServiceTokenTagResult', 'GetZeroTrustAccessPoliciesResultIncludeUserRiskScoreResult', 'GetZeroTrustAccessPoliciesResultMfaConfigResult', 'GetZeroTrustAccessPoliciesResultRequireResult', 'GetZeroTrustAccessPoliciesResultRequireAnyValidServiceTokenResult', 'GetZeroTrustAccessPoliciesResultRequireAuthContextResult', 'GetZeroTrustAccessPoliciesResultRequireAuthMethodResult', 'GetZeroTrustAccessPoliciesResultRequireAzureAdResult', 'GetZeroTrustAccessPoliciesResultRequireCertificateResult', 'GetZeroTrustAccessPoliciesResultRequireCloudflareAccountMemberResult', 'GetZeroTrustAccessPoliciesResultRequireCommonNameResult', 'GetZeroTrustAccessPoliciesResultRequireDevicePostureResult', 'GetZeroTrustAccessPoliciesResultRequireEmailResult', 'GetZeroTrustAccessPoliciesResultRequireEmailDomainResult', 'GetZeroTrustAccessPoliciesResultRequireEmailListResult', 'GetZeroTrustAccessPoliciesResultRequireEveryoneResult', 'GetZeroTrustAccessPoliciesResultRequireExternalEvaluationResult', 'GetZeroTrustAccessPoliciesResultRequireGeoResult', 'GetZeroTrustAccessPoliciesResultRequireGithubOrganizationResult', 'GetZeroTrustAccessPoliciesResultRequireGroupResult', 'GetZeroTrustAccessPoliciesResultRequireGsuiteResult', 'GetZeroTrustAccessPoliciesResultRequireIpResult', 'GetZeroTrustAccessPoliciesResultRequireIpListResult', 'GetZeroTrustAccessPoliciesResultRequireLinkedAppTokenResult', 'GetZeroTrustAccessPoliciesResultRequireLoginMethodResult', 'GetZeroTrustAccessPoliciesResultRequireOidcResult', 'GetZeroTrustAccessPoliciesResultRequireOktaResult', 'GetZeroTrustAccessPoliciesResultRequireSamlResult', 'GetZeroTrustAccessPoliciesResultRequireServiceTokenResult', 'GetZeroTrustAccessPoliciesResultRequireServiceTokenTagResult', 'GetZeroTrustAccessPoliciesResultRequireUserRiskScoreResult', 'GetZeroTrustAccessPolicyApprovalGroupResult', 'GetZeroTrustAccessPolicyConnectionRulesResult', 'GetZeroTrustAccessPolicyConnectionRulesRdpResult', 'GetZeroTrustAccessPolicyExcludeResult', 'GetZeroTrustAccessPolicyExcludeAnyValidServiceTokenResult', 'GetZeroTrustAccessPolicyExcludeAuthContextResult', 'GetZeroTrustAccessPolicyExcludeAuthMethodResult', 'GetZeroTrustAccessPolicyExcludeAzureAdResult', 'GetZeroTrustAccessPolicyExcludeCertificateResult', 'GetZeroTrustAccessPolicyExcludeCloudflareAccountMemberResult', 'GetZeroTrustAccessPolicyExcludeCommonNameResult', 'GetZeroTrustAccessPolicyExcludeDevicePostureResult', 'GetZeroTrustAccessPolicyExcludeEmailResult', 'GetZeroTrustAccessPolicyExcludeEmailDomainResult', 'GetZeroTrustAccessPolicyExcludeEmailListResult', 'GetZeroTrustAccessPolicyExcludeEveryoneResult', 'GetZeroTrustAccessPolicyExcludeExternalEvaluationResult', 'GetZeroTrustAccessPolicyExcludeGeoResult', 'GetZeroTrustAccessPolicyExcludeGithubOrganizationResult', 'GetZeroTrustAccessPolicyExcludeGroupResult', 'GetZeroTrustAccessPolicyExcludeGsuiteResult', 'GetZeroTrustAccessPolicyExcludeIpResult', 'GetZeroTrustAccessPolicyExcludeIpListResult', 'GetZeroTrustAccessPolicyExcludeLinkedAppTokenResult', 'GetZeroTrustAccessPolicyExcludeLoginMethodResult', 'GetZeroTrustAccessPolicyExcludeOidcResult', 'GetZeroTrustAccessPolicyExcludeOktaResult', 'GetZeroTrustAccessPolicyExcludeSamlResult', 'GetZeroTrustAccessPolicyExcludeServiceTokenResult', 'GetZeroTrustAccessPolicyExcludeServiceTokenTagResult', 'GetZeroTrustAccessPolicyExcludeUserRiskScoreResult', 'GetZeroTrustAccessPolicyIncludeResult', 'GetZeroTrustAccessPolicyIncludeAnyValidServiceTokenResult', 'GetZeroTrustAccessPolicyIncludeAuthContextResult', 'GetZeroTrustAccessPolicyIncludeAuthMethodResult', 'GetZeroTrustAccessPolicyIncludeAzureAdResult', 'GetZeroTrustAccessPolicyIncludeCertificateResult', 'GetZeroTrustAccessPolicyIncludeCloudflareAccountMemberResult', 'GetZeroTrustAccessPolicyIncludeCommonNameResult', 'GetZeroTrustAccessPolicyIncludeDevicePostureResult', 'GetZeroTrustAccessPolicyIncludeEmailResult', 'GetZeroTrustAccessPolicyIncludeEmailDomainResult', 'GetZeroTrustAccessPolicyIncludeEmailListResult', 'GetZeroTrustAccessPolicyIncludeEveryoneResult', 'GetZeroTrustAccessPolicyIncludeExternalEvaluationResult', 'GetZeroTrustAccessPolicyIncludeGeoResult', 'GetZeroTrustAccessPolicyIncludeGithubOrganizationResult', 'GetZeroTrustAccessPolicyIncludeGroupResult', 'GetZeroTrustAccessPolicyIncludeGsuiteResult', 'GetZeroTrustAccessPolicyIncludeIpResult', 'GetZeroTrustAccessPolicyIncludeIpListResult', 'GetZeroTrustAccessPolicyIncludeLinkedAppTokenResult', 'GetZeroTrustAccessPolicyIncludeLoginMethodResult', 'GetZeroTrustAccessPolicyIncludeOidcResult', 'GetZeroTrustAccessPolicyIncludeOktaResult', 'GetZeroTrustAccessPolicyIncludeSamlResult', 'GetZeroTrustAccessPolicyIncludeServiceTokenResult', 'GetZeroTrustAccessPolicyIncludeServiceTokenTagResult', 'GetZeroTrustAccessPolicyIncludeUserRiskScoreResult', 'GetZeroTrustAccessPolicyMfaConfigResult', 'GetZeroTrustAccessPolicyRequireResult', 'GetZeroTrustAccessPolicyRequireAnyValidServiceTokenResult', 'GetZeroTrustAccessPolicyRequireAuthContextResult', 'GetZeroTrustAccessPolicyRequireAuthMethodResult', 'GetZeroTrustAccessPolicyRequireAzureAdResult', 'GetZeroTrustAccessPolicyRequireCertificateResult', 'GetZeroTrustAccessPolicyRequireCloudflareAccountMemberResult', 'GetZeroTrustAccessPolicyRequireCommonNameResult', 'GetZeroTrustAccessPolicyRequireDevicePostureResult', 'GetZeroTrustAccessPolicyRequireEmailResult', 'GetZeroTrustAccessPolicyRequireEmailDomainResult', 'GetZeroTrustAccessPolicyRequireEmailListResult', 'GetZeroTrustAccessPolicyRequireEveryoneResult', 'GetZeroTrustAccessPolicyRequireExternalEvaluationResult', 'GetZeroTrustAccessPolicyRequireGeoResult', 'GetZeroTrustAccessPolicyRequireGithubOrganizationResult', 'GetZeroTrustAccessPolicyRequireGroupResult', 'GetZeroTrustAccessPolicyRequireGsuiteResult', 'GetZeroTrustAccessPolicyRequireIpResult', 'GetZeroTrustAccessPolicyRequireIpListResult', 'GetZeroTrustAccessPolicyRequireLinkedAppTokenResult', 'GetZeroTrustAccessPolicyRequireLoginMethodResult', 'GetZeroTrustAccessPolicyRequireOidcResult', 'GetZeroTrustAccessPolicyRequireOktaResult', 'GetZeroTrustAccessPolicyRequireSamlResult', 'GetZeroTrustAccessPolicyRequireServiceTokenResult', 'GetZeroTrustAccessPolicyRequireServiceTokenTagResult', 'GetZeroTrustAccessPolicyRequireUserRiskScoreResult', 'GetZeroTrustAccessServiceTokenFilterResult', 'GetZeroTrustAccessServiceTokensResultResult', 'GetZeroTrustAccessShortLivedCertificatesResultResult', 'GetZeroTrustAccessTagsResultResult', 'GetZeroTrustCasbFindingTypeCategoryResult', 'GetZeroTrustCasbFindingTypeFilterResult', 'GetZeroTrustCasbFindingTypesResultResult', 'GetZeroTrustCasbFindingTypesResultCategoryResult', 'GetZeroTrustCasbIntegrationAuthorizationLinkResult', 'GetZeroTrustCasbIntegrationFilterResult', 'GetZeroTrustCasbIntegrationsResultResult', 'GetZeroTrustCasbPoliciesResultResult', 'GetZeroTrustCasbPoliciesResultActionsResult', 'GetZeroTrustCasbPoliciesResultActionsRemediationTypeResult', 'GetZeroTrustCasbPoliciesResultActionsWebhookConfigResult', 'GetZeroTrustCasbPolicyActionsResult', 'GetZeroTrustCasbPolicyActionsRemediationTypeResult', 'GetZeroTrustCasbPolicyActionsWebhookConfigResult', 'GetZeroTrustCasbWebhookHeaderResult', 'GetZeroTrustCasbWebhooksResultResult', 'GetZeroTrustCasbWebhooksResultHeaderResult', 'GetZeroTrustCwsBasicAuthCredentialFilterResult', 'GetZeroTrustCwsBasicAuthCredentialsResultResult', 'GetZeroTrustCwsBasicAuthSecretFilterResult', 'GetZeroTrustCwsBasicAuthSecretsResultResult', 'GetZeroTrustCwsDeploymentFilterResult', 'GetZeroTrustCwsDeploymentsResultResult', 'GetZeroTrustCwsDomainAclEntryResult', 'GetZeroTrustCwsDomainAclFilterResult', 'GetZeroTrustCwsDomainAclsResultResult', 'GetZeroTrustCwsDomainAclsResultEntryResult', 'GetZeroTrustCwsPoliciesResultResult', 'GetZeroTrustCwsPolicyFindOneByResult', 'GetZeroTrustCwsPolicySetFilterResult', 'GetZeroTrustCwsPolicySetPolicyResult', 'GetZeroTrustCwsPolicySetsResultResult', 'GetZeroTrustCwsPolicySetsResultPolicyResult', 'GetZeroTrustCwsRegoMetadataFilterResult', 'GetZeroTrustCwsRegoMetadataListResultResult', 'GetZeroTrustCwsRegoModuleFilterResult', 'GetZeroTrustCwsRegoModulesResultResult', 'GetZeroTrustCwsTenantStructureFilterResult', 'GetZeroTrustCwsTenantStructureNodeFilterResult', 'GetZeroTrustCwsTenantStructureNodesResultResult', 'GetZeroTrustCwsTenantStructuresResultResult', 'GetZeroTrustCwsWorkloadFindOneByResult', 'GetZeroTrustCwsWorkloadsResultResult', 'GetZeroTrustDeviceCustomProfileBrowserExtensionConfigResult', 'GetZeroTrustDeviceCustomProfileDnsSearchSuffixResult', 'GetZeroTrustDeviceCustomProfileExcludeResult', 'GetZeroTrustDeviceCustomProfileFallbackDomainResult', 'GetZeroTrustDeviceCustomProfileFilterResult', 'GetZeroTrustDeviceCustomProfileIncludeResult', 'GetZeroTrustDeviceCustomProfileServiceModeV2Result', 'GetZeroTrustDeviceCustomProfileTargetTestResult', 'GetZeroTrustDeviceCustomProfileVirtualNetworksResult', 'GetZeroTrustDeviceCustomProfilesResultResult', 'GetZeroTrustDeviceCustomProfilesResultBrowserExtensionConfigResult', 'GetZeroTrustDeviceCustomProfilesResultDnsSearchSuffixResult', 'GetZeroTrustDeviceCustomProfilesResultExcludeResult', 'GetZeroTrustDeviceCustomProfilesResultFallbackDomainResult', 'GetZeroTrustDeviceCustomProfilesResultIncludeResult', 'GetZeroTrustDeviceCustomProfilesResultServiceModeV2Result', 'GetZeroTrustDeviceCustomProfilesResultTargetTestResult', 'GetZeroTrustDeviceCustomProfilesResultVirtualNetworksResult', 'GetZeroTrustDeviceDefaultProfileDnsSearchSuffixResult', 'GetZeroTrustDeviceDefaultProfileExcludeResult', 'GetZeroTrustDeviceDefaultProfileFallbackDomainResult', 'GetZeroTrustDeviceDefaultProfileIncludeResult', 'GetZeroTrustDeviceDefaultProfileServiceModeV2Result', 'GetZeroTrustDeviceDefaultProfileVirtualNetworksResult', 'GetZeroTrustDeviceDeploymentGroupsListResultResult', 'GetZeroTrustDeviceDeploymentGroupsListResultVersionConfigResult', 'GetZeroTrustDeviceDeploymentGroupsVersionConfigResult', 'GetZeroTrustDeviceIpProfileFilterResult', 'GetZeroTrustDeviceIpProfilesResultResult', 'GetZeroTrustDeviceManagedNetworksConfigResult', 'GetZeroTrustDeviceManagedNetworksListResultResult', 'GetZeroTrustDeviceManagedNetworksListResultConfigResult', 'GetZeroTrustDevicePostureIntegrationConfigResult', 'GetZeroTrustDevicePostureIntegrationsResultResult', 'GetZeroTrustDevicePostureIntegrationsResultConfigResult', 'GetZeroTrustDevicePostureRuleInputResult', 'GetZeroTrustDevicePostureRuleInputLocationsResult', 'GetZeroTrustDevicePostureRuleMatchResult', 'GetZeroTrustDevicePostureRulesResultResult', 'GetZeroTrustDevicePostureRulesResultInputResult', 'GetZeroTrustDevicePostureRulesResultInputLocationsResult', 'GetZeroTrustDevicePostureRulesResultMatchResult', 'GetZeroTrustDeviceSubnetCapacityResult', 'GetZeroTrustDexRuleTargetedTestResult', 'GetZeroTrustDexRuleTargetedTestDataResult', 'GetZeroTrustDexRulesResultResult', 'GetZeroTrustDexRulesResultRuleResult', 'GetZeroTrustDexRulesResultRuleTargetedTestResult', 'GetZeroTrustDexRulesResultRuleTargetedTestDataResult', 'GetZeroTrustDexTestDataResult', 'GetZeroTrustDexTestFilterResult', 'GetZeroTrustDexTestTargetPolicyResult', 'GetZeroTrustDexTestsResultResult', 'GetZeroTrustDexTestsResultDataResult', 'GetZeroTrustDexTestsResultTargetPolicyResult', 'GetZeroTrustDlpCustomEntriesResultResult', 'GetZeroTrustDlpCustomEntriesResultConfidenceResult', 'GetZeroTrustDlpCustomEntriesResultPatternResult', 'GetZeroTrustDlpCustomEntriesResultVariantResult', 'GetZeroTrustDlpCustomEntryConfidenceResult', 'GetZeroTrustDlpCustomEntryPatternResult', 'GetZeroTrustDlpCustomEntryProfileResult', 'GetZeroTrustDlpCustomEntryVariantResult', 'GetZeroTrustDlpCustomProfileContextAwarenessResult', 'GetZeroTrustDlpCustomProfileContextAwarenessSkipResult', 'GetZeroTrustDlpCustomProfileEntryResult', 'GetZeroTrustDlpCustomProfileEntryConfidenceResult', 'GetZeroTrustDlpCustomProfileEntryPatternResult', 'GetZeroTrustDlpCustomProfileEntryVariantResult', 'GetZeroTrustDlpCustomProfileSensitivityLevelResult', 'GetZeroTrustDlpCustomProfileSharedEntryResult', 'GetZeroTrustDlpCustomProfileSharedEntryConfidenceResult', 'GetZeroTrustDlpCustomProfileSharedEntryPatternResult', 'GetZeroTrustDlpCustomProfileSharedEntryVariantResult', 'GetZeroTrustDlpCustomPromptTopicsResultResult', 'GetZeroTrustDlpDataClassSensitivityLevelResult', 'GetZeroTrustDlpDataClassesResultResult', 'GetZeroTrustDlpDataClassesResultSensitivityLevelResult', 'GetZeroTrustDlpDataTagCategoriesResultResult', 'GetZeroTrustDlpDataTagCategoriesResultTagResult', 'GetZeroTrustDlpDataTagCategoryTagResult', 'GetZeroTrustDlpDataTagsResultResult', 'GetZeroTrustDlpDatasetColumnResult', 'GetZeroTrustDlpDatasetUploadResult', 'GetZeroTrustDlpDatasetsResultResult', 'GetZeroTrustDlpDatasetsResultColumnResult', 'GetZeroTrustDlpDatasetsResultUploadResult', 'GetZeroTrustDlpEntriesResultResult', 'GetZeroTrustDlpEntriesResultConfidenceResult', 'GetZeroTrustDlpEntriesResultPatternResult', 'GetZeroTrustDlpEntriesResultVariantResult', 'GetZeroTrustDlpEntryConfidenceResult', 'GetZeroTrustDlpEntryPatternResult', 'GetZeroTrustDlpEntryProfileResult', 'GetZeroTrustDlpEntryVariantResult', 'GetZeroTrustDlpIntegrationEntriesResultResult', 'GetZeroTrustDlpIntegrationEntriesResultConfidenceResult', 'GetZeroTrustDlpIntegrationEntriesResultPatternResult', 'GetZeroTrustDlpIntegrationEntriesResultVariantResult', 'GetZeroTrustDlpIntegrationEntryConfidenceResult', 'GetZeroTrustDlpIntegrationEntryPatternResult', 'GetZeroTrustDlpIntegrationEntryProfileResult', 'GetZeroTrustDlpIntegrationEntryVariantResult', 'GetZeroTrustDlpPredefinedEntriesResultResult', 'GetZeroTrustDlpPredefinedEntriesResultConfidenceResult', 'GetZeroTrustDlpPredefinedEntriesResultPatternResult', 'GetZeroTrustDlpPredefinedEntriesResultVariantResult', 'GetZeroTrustDlpPredefinedEntryConfidenceResult', 'GetZeroTrustDlpPredefinedEntryPatternResult', 'GetZeroTrustDlpPredefinedEntryProfileResult', 'GetZeroTrustDlpPredefinedEntryVariantResult', 'GetZeroTrustDlpPredefinedProfileEntryResult', 'GetZeroTrustDlpPredefinedProfileEntryConfidenceResult', 'GetZeroTrustDlpPredefinedProfileEntryPatternResult', 'GetZeroTrustDlpPredefinedProfileEntryVariantResult', 'GetZeroTrustDlpProximityValidatorReferencedByResult', 'GetZeroTrustDlpProximityValidatorReferencedByEntryResult', 'GetZeroTrustDlpProximityValidatorWordResult', 'GetZeroTrustDlpProximityValidatorsResultResult', 'GetZeroTrustDlpProximityValidatorsResultReferencedByResult', 'GetZeroTrustDlpProximityValidatorsResultReferencedByEntryResult', 'GetZeroTrustDlpProximityValidatorsResultWordResult', 'GetZeroTrustDlpSensitivityGroupLevelResult', 'GetZeroTrustDlpSensitivityGroupsResultResult', 'GetZeroTrustDlpSensitivityGroupsResultLevelResult', 'GetZeroTrustDlpSensitivityLevelsResultResult', 'GetZeroTrustDlpSettingsPayloadLoggingResult', 'GetZeroTrustDnsLocationEndpointsResult', 'GetZeroTrustDnsLocationEndpointsDohResult', 'GetZeroTrustDnsLocationEndpointsDohNetworkResult', 'GetZeroTrustDnsLocationEndpointsDotResult', 'GetZeroTrustDnsLocationEndpointsDotNetworkResult', 'GetZeroTrustDnsLocationEndpointsIpv4Result', 'GetZeroTrustDnsLocationEndpointsIpv6Result', 'GetZeroTrustDnsLocationEndpointsIpv6NetworkResult', 'GetZeroTrustDnsLocationFilterResult', 'GetZeroTrustDnsLocationMaxTtlResult', 'GetZeroTrustDnsLocationNetworkResult', 'GetZeroTrustDnsLocationsResultResult', 'GetZeroTrustDnsLocationsResultEndpointsResult', 'GetZeroTrustDnsLocationsResultEndpointsDohResult', 'GetZeroTrustDnsLocationsResultEndpointsDohNetworkResult', 'GetZeroTrustDnsLocationsResultEndpointsDotResult', 'GetZeroTrustDnsLocationsResultEndpointsDotNetworkResult', 'GetZeroTrustDnsLocationsResultEndpointsIpv4Result', 'GetZeroTrustDnsLocationsResultEndpointsIpv6Result', 'GetZeroTrustDnsLocationsResultEndpointsIpv6NetworkResult', 'GetZeroTrustDnsLocationsResultMaxTtlResult', 'GetZeroTrustDnsLocationsResultNetworkResult', 'GetZeroTrustGatewayAppTypesListResultResult', 'GetZeroTrustGatewayCategoriesListResultResult', 'GetZeroTrustGatewayCategoriesListResultSubcategoryResult', 'GetZeroTrustGatewayCertificatesResultResult', 'GetZeroTrustGatewayDnsDestinationIpsListResultResult', 'GetZeroTrustGatewayLoggingSettingsByRuleTypeResult', 'GetZeroTrustGatewayLoggingSettingsByRuleTypeDnsResult', 'GetZeroTrustGatewayLoggingSettingsByRuleTypeHttpResult', 'GetZeroTrustGatewayLoggingSettingsByRuleTypeL4Result', 'GetZeroTrustGatewayPacfilesResultResult', 'GetZeroTrustGatewayPoliciesResultResult', 'GetZeroTrustGatewayPoliciesResultExpirationResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsBisoAdminControlsResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsBlockPageResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsCheckSessionResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsDnsResolversResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsDnsResolversIpv4Result', 'GetZeroTrustGatewayPoliciesResultRuleSettingsDnsResolversIpv6Result', 'GetZeroTrustGatewayPoliciesResultRuleSettingsEgressResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsForensicCopyResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsForwardResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsL4overrideResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsNotificationSettingsResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsPayloadLogResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsQuarantineResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsRedirectResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsResolveDnsInternallyResult', 'GetZeroTrustGatewayPoliciesResultRuleSettingsUntrustedCertResult', 'GetZeroTrustGatewayPoliciesResultScheduleResult', 'GetZeroTrustGatewayPolicyExpirationResult', 'GetZeroTrustGatewayPolicyFilterResult', 'GetZeroTrustGatewayPolicyRuleSettingsResult', 'GetZeroTrustGatewayPolicyRuleSettingsBisoAdminControlsResult', 'GetZeroTrustGatewayPolicyRuleSettingsBlockPageResult', 'GetZeroTrustGatewayPolicyRuleSettingsCheckSessionResult', 'GetZeroTrustGatewayPolicyRuleSettingsDnsResolversResult', 'GetZeroTrustGatewayPolicyRuleSettingsDnsResolversIpv4Result', 'GetZeroTrustGatewayPolicyRuleSettingsDnsResolversIpv6Result', 'GetZeroTrustGatewayPolicyRuleSettingsEgressResult', 'GetZeroTrustGatewayPolicyRuleSettingsForensicCopyResult', 'GetZeroTrustGatewayPolicyRuleSettingsForwardResult', 'GetZeroTrustGatewayPolicyRuleSettingsL4overrideResult', 'GetZeroTrustGatewayPolicyRuleSettingsNotificationSettingsResult', 'GetZeroTrustGatewayPolicyRuleSettingsPayloadLogResult', 'GetZeroTrustGatewayPolicyRuleSettingsQuarantineResult', 'GetZeroTrustGatewayPolicyRuleSettingsRedirectResult', 'GetZeroTrustGatewayPolicyRuleSettingsResolveDnsInternallyResult', 'GetZeroTrustGatewayPolicyRuleSettingsUntrustedCertResult', 'GetZeroTrustGatewayPolicyScheduleResult', 'GetZeroTrustGatewayProxyEndpointFilterResult', 'GetZeroTrustGatewayProxyEndpointsResultResult', 'GetZeroTrustGatewaySettingsSettingsResult', 'GetZeroTrustGatewaySettingsSettingsActivityLogResult', 'GetZeroTrustGatewaySettingsSettingsAntivirusResult', 'GetZeroTrustGatewaySettingsSettingsAntivirusNotificationSettingsResult', 'GetZeroTrustGatewaySettingsSettingsBlockPageResult', 'GetZeroTrustGatewaySettingsSettingsBodyScanningResult', 'GetZeroTrustGatewaySettingsSettingsBrowserIsolationResult', 'GetZeroTrustGatewaySettingsSettingsCertificateResult', 'GetZeroTrustGatewaySettingsSettingsCustomCertificateResult', 'GetZeroTrustGatewaySettingsSettingsExtendedEmailMatchingResult', 'GetZeroTrustGatewaySettingsSettingsFipsResult', 'GetZeroTrustGatewaySettingsSettingsHostSelectorResult', 'GetZeroTrustGatewaySettingsSettingsInspectionResult', 'GetZeroTrustGatewaySettingsSettingsProtocolDetectionResult', 'GetZeroTrustGatewaySettingsSettingsRegionsResult', 'GetZeroTrustGatewaySettingsSettingsRegionsCertificateResult', 'GetZeroTrustGatewaySettingsSettingsRegionsTlsDecryptResult', 'GetZeroTrustGatewaySettingsSettingsSandboxResult', 'GetZeroTrustGatewaySettingsSettingsTlsDecryptResult', 'GetZeroTrustListFilterResult', 'GetZeroTrustListItemResult', 'GetZeroTrustListsResultResult', 'GetZeroTrustListsResultItemResult', 'GetZeroTrustNetworkHostnameRouteFilterResult', 'GetZeroTrustNetworkHostnameRoutesResultResult', 'GetZeroTrustOrganizationCustomPagesResult', 'GetZeroTrustOrganizationLoginDesignResult', 'GetZeroTrustOrganizationMfaConfigResult', 'GetZeroTrustOrganizationMfaPivKeyRequirementsResult', 'GetZeroTrustOrganizationServiceTokenInactivityResult', 'GetZeroTrustResourceLibraryApplicationFilterResult', 'GetZeroTrustResourceLibraryApplicationsResultResult', 'GetZeroTrustResourceLibraryCategoriesResultResult', 'GetZeroTrustRiskBehaviorBehaviorsResult', 'GetZeroTrustRiskScoringIntegrationsResultResult', 'GetZeroTrustTunnelCloudflaredConfigConfigResult', 'GetZeroTrustTunnelCloudflaredConfigConfigIngressResult', 'GetZeroTrustTunnelCloudflaredConfigConfigIngressOriginRequestResult', 'GetZeroTrustTunnelCloudflaredConfigConfigIngressOriginRequestAccessResult', 'GetZeroTrustTunnelCloudflaredConfigConfigOriginRequestResult', 'GetZeroTrustTunnelCloudflaredConfigConfigOriginRequestAccessResult', 'GetZeroTrustTunnelCloudflaredConnectionResult', 'GetZeroTrustTunnelCloudflaredFilterResult', 'GetZeroTrustTunnelCloudflaredRouteFilterResult', 'GetZeroTrustTunnelCloudflaredRoutesResultResult', 'GetZeroTrustTunnelCloudflaredVirtualNetworkFilterResult', 'GetZeroTrustTunnelCloudflaredVirtualNetworksResultResult', 'GetZeroTrustTunnelCloudflaredsResultResult', 'GetZeroTrustTunnelCloudflaredsResultConnectionResult', 'GetZeroTrustTunnelWarpConnectorConfigConfigResult', 'GetZeroTrustTunnelWarpConnectorConfigConfigVipResult', 'GetZeroTrustTunnelWarpConnectorConfigConfigVipsPreviouseResult', 'GetZeroTrustTunnelWarpConnectorConnectionResult', 'GetZeroTrustTunnelWarpConnectorFilterResult', 'GetZeroTrustTunnelWarpConnectorsResultResult', 'GetZeroTrustTunnelWarpConnectorsResultConnectionResult', 'GetZoneAccountResult', 'GetZoneCacheVariantsValueResult', 'GetZoneDnsSettingsInternalDnsResult', 'GetZoneDnsSettingsNameserversResult', 'GetZoneDnsSettingsSoaResult', 'GetZoneFilterResult', 'GetZoneFilterAccountResult', 'GetZoneLockdownConfigurationResult', 'GetZoneLockdownFilterResult', 'GetZoneLockdownsResultResult', 'GetZoneLockdownsResultConfigurationResult', 'GetZoneMetaResult', 'GetZoneOwnerResult', 'GetZonePlanResult', 'GetZoneSubscriptionRatePlanResult', 'GetZoneTenantResult', 'GetZoneTenantUnitResult', 'GetZoneTracingRulesRuleResult', 'GetZoneTracingRulesRuleActionParametersResult', 'GetZonesAccountResult', 'GetZonesResultResult', 'GetZonesResultAccountResult', 'GetZonesResultMetaResult', 'GetZonesResultOwnerResult', 'GetZonesResultPlanResult', 'GetZonesResultTenantResult', 'GetZonesResultTenantUnitResult']
 @pulumi.output_type
 class AccessApplicationCorsHeaders(dict):
     def __getitem__(self, key: str) -> Any:
@@ -108,13 +108,14 @@ class AccessApplicationDestination(dict):
     def get(self, key: str, default=...) -> Any:
         ...
     
-    def __init__(__self__, *, cidr: Optional[_builtins.str] = ..., hostname: Optional[_builtins.str] = ..., l4_protocol: Optional[_builtins.str] = ..., mcp_server_id: Optional[_builtins.str] = ..., port_range: Optional[_builtins.str] = ..., type: Optional[_builtins.str] = ..., uri: Optional[_builtins.str] = ..., vnet_id: Optional[_builtins.str] = ..., worker_id: Optional[_builtins.str] = ...) -> None:
+    def __init__(__self__, *, cidr: Optional[_builtins.str] = ..., hostname: Optional[_builtins.str] = ..., l4_protocol: Optional[_builtins.str] = ..., mcp_server_id: Optional[_builtins.str] = ..., overrides: Optional[Sequence[outputs.AccessApplicationDestinationOverride]] = ..., port_range: Optional[_builtins.str] = ..., type: Optional[_builtins.str] = ..., uri: Optional[_builtins.str] = ..., vnet_id: Optional[_builtins.str] = ..., worker_id: Optional[_builtins.str] = ...) -> None:
         """
         :param _builtins.str cidr: The CIDR range of the destination. Single IPs will be computed as /32.
         :param _builtins.str hostname: The hostname of the destination. Matches a valid SNI served by an HTTPS origin.
         :param _builtins.str l4_protocol: The L4 protocol of the destination. When omitted, both UDP and TCP traffic will match.
                Available values: "tcp", "udp".
         :param _builtins.str mcp_server_id: A MCP server id configured in ai-controls. Access will secure the MCP server if accessed through a MCP portal.
+        :param Sequence['AccessApplicationDestinationOverrideArgs'] overrides: Rules that override how Access handles requests to this destination. Each rule can make a matching path public, bypassing Access authentication. Overrides are supported for public destinations and Worker destinations.
         :param _builtins.str port_range: The port range of the destination. Can be a single port or a range of ports. When omitted, all ports will match.
         :param _builtins.str type: Available values: "public", "private", "via*mcp*server*portal", "worker", "preview*worker", "all*workers", "all*preview_workers".
         :param _builtins.str uri: The URI of the destination. Public destinations' URIs can include a domain and path with [wildcards](https://developers.cloudflare.com/cloudflare-one/policies/access/app-paths/).
@@ -157,6 +158,14 @@ class AccessApplicationDestination(dict):
         ...
     
     @_builtins.property
+    @pulumi.getter
+    def overrides(self) -> Optional[Sequence[outputs.AccessApplicationDestinationOverride]]:
+        """
+        Rules that override how Access handles requests to this destination. Each rule can make a matching path public, bypassing Access authentication. Overrides are supported for public destinations and Worker destinations.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="portRange")
     def port_range(self) -> Optional[_builtins.str]:
         """
@@ -193,6 +202,41 @@ class AccessApplicationDestination(dict):
     def worker_id(self) -> Optional[_builtins.str]:
         """
         The ID of the Cloudflare Worker to protect with Access. Required when type is `worker` or `preview_worker`.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class AccessApplicationDestinationOverride(dict):
+    def __getitem__(self, key: str) -> Any:
+        ...
+    
+    def get(self, key: str, default=...) -> Any:
+        ...
+    
+    def __init__(__self__, *, behavior: _builtins.str, path_pattern: _builtins.str) -> None:
+        """
+        :param _builtins.str behavior: The behavior to apply to matching requests.
+               Available value: "public".
+        :param _builtins.str path_pattern: The request path pattern to match. Wildcards (`*`) are supported, but each path segment may have at most one wildcard. Unlike the `uri` in public destinations, override path patterns do not implicitly cover subpaths; to do that, use a wildcard.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def behavior(self) -> _builtins.str:
+        """
+        The behavior to apply to matching requests.
+        Available value: "public".
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="pathPattern")
+    def path_pattern(self) -> _builtins.str:
+        """
+        The request path pattern to match. Wildcards (`*`) are supported, but each path segment may have at most one wildcard. Unlike the `uri` in public destinations, override path patterns do not implicitly cover subpaths; to do that, use a wildcard.
         """
         ...
     
@@ -463,7 +507,7 @@ class AccessApplicationPolicy(dict):
     def get(self, key: str, default=...) -> Any:
         ...
     
-    def __init__(__self__, *, connection_rules: Optional[outputs.AccessApplicationPolicyConnectionRules] = ..., decision: Optional[_builtins.str] = ..., excludes: Optional[Sequence[outputs.AccessApplicationPolicyExclude]] = ..., id: Optional[_builtins.str] = ..., includes: Optional[Sequence[outputs.AccessApplicationPolicyInclude]] = ..., mfa_config: Optional[outputs.AccessApplicationPolicyMfaConfig] = ..., name: Optional[_builtins.str] = ..., precedence: Optional[_builtins.int] = ..., requires: Optional[Sequence[outputs.AccessApplicationPolicyRequire]] = ...) -> None:
+    def __init__(__self__, *, connection_rules: Optional[outputs.AccessApplicationPolicyConnectionRules] = ..., decision: Optional[_builtins.str] = ..., excludes: Optional[Sequence[outputs.AccessApplicationPolicyExclude]] = ..., id: Optional[_builtins.str] = ..., includes: Optional[Sequence[outputs.AccessApplicationPolicyInclude]] = ..., mfa_config: Optional[outputs.AccessApplicationPolicyMfaConfig] = ..., name: Optional[_builtins.str] = ..., precedence: Optional[_builtins.int] = ..., requires: Optional[Sequence[outputs.AccessApplicationPolicyRequire]] = ..., session_duration: Optional[_builtins.str] = ...) -> None:
         """
         :param 'AccessApplicationPolicyConnectionRulesArgs' connection_rules: The rules that define how users may connect to the targets secured by your application.
         :param _builtins.str decision: The action Access will take if a user matches this policy. Infrastructure application policies can only use the Allow action.
@@ -475,6 +519,7 @@ class AccessApplicationPolicy(dict):
         :param _builtins.str name: The name of the Access policy.
         :param _builtins.int precedence: The order of execution for this policy. Must be unique for each policy within an app.
         :param Sequence['AccessApplicationPolicyRequireArgs'] requires: Rules evaluated with an AND logical operator. To match the policy, a user must meet all of the Require rules.
+        :param _builtins.str session_duration: The amount of time that tokens issued for the application will be valid. Must be in the format `300ms` or `2h45m`. Valid time units are: ns, us (or µs), ms, s, m, h. Takes precedence over the application's `session_duration`. Only for policies created in the application (with `include`), and not supported by infrastructure applications.
         """
         ...
     
@@ -548,6 +593,14 @@ class AccessApplicationPolicy(dict):
     def requires(self) -> Optional[Sequence[outputs.AccessApplicationPolicyRequire]]:
         """
         Rules evaluated with an AND logical operator. To match the policy, a user must meet all of the Require rules.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="sessionDuration")
+    def session_duration(self) -> Optional[_builtins.str]:
+        """
+        The amount of time that tokens issued for the application will be valid. Must be in the format `300ms` or `2h45m`. Valid time units are: ns, us (or µs), ms, s, m, h. Takes precedence over the application's `session_duration`. Only for policies created in the application (with `include`), and not supported by infrastructure applications.
         """
         ...
     
@@ -6376,7 +6429,7 @@ class AccessIdentityProviderConfig(dict):
     def get(self, key: str, default=...) -> Any:
         ...
     
-    def __init__(__self__, *, apps_domain: Optional[_builtins.str] = ..., attributes: Optional[Sequence[_builtins.str]] = ..., auth_url: Optional[_builtins.str] = ..., authorization_server_id: Optional[_builtins.str] = ..., centrify_account: Optional[_builtins.str] = ..., centrify_app_id: Optional[_builtins.str] = ..., certs_url: Optional[_builtins.str] = ..., claims: Optional[Sequence[_builtins.str]] = ..., client_id: Optional[_builtins.str] = ..., client_secret: Optional[_builtins.str] = ..., conditional_access_enabled: Optional[_builtins.bool] = ..., directory_id: Optional[_builtins.str] = ..., email_attribute_name: Optional[_builtins.str] = ..., email_claim_name: Optional[_builtins.str] = ..., enable_encryption: Optional[_builtins.bool] = ..., force_authn: Optional[_builtins.bool] = ..., header_attributes: Optional[Sequence[outputs.AccessIdentityProviderConfigHeaderAttribute]] = ..., idp_public_certs: Optional[Sequence[_builtins.str]] = ..., issuer_url: Optional[_builtins.str] = ..., login_page_auto_prompt: Optional[_builtins.bool] = ..., max_sso_url_length: Optional[_builtins.int] = ..., okta_account: Optional[_builtins.str] = ..., onelogin_account: Optional[_builtins.str] = ..., ping_env_id: Optional[_builtins.str] = ..., pkce_enabled: Optional[_builtins.bool] = ..., prompt: Optional[_builtins.str] = ..., redirect_url: Optional[_builtins.str] = ..., restrict_to_account_members: Optional[_builtins.bool] = ..., scopes: Optional[Sequence[_builtins.str]] = ..., sign_request: Optional[_builtins.bool] = ..., sso_target_url: Optional[_builtins.str] = ..., support_groups: Optional[_builtins.bool] = ..., token_url: Optional[_builtins.str] = ..., use_login_hint: Optional[_builtins.bool] = ...) -> None:
+    def __init__(__self__, *, apps_domain: Optional[_builtins.str] = ..., attributes: Optional[Sequence[_builtins.str]] = ..., auth_url: Optional[_builtins.str] = ..., authorization_server_id: Optional[_builtins.str] = ..., centrify_account: Optional[_builtins.str] = ..., centrify_app_id: Optional[_builtins.str] = ..., certs_url: Optional[_builtins.str] = ..., claims: Optional[Sequence[_builtins.str]] = ..., client_id: Optional[_builtins.str] = ..., client_secret: Optional[_builtins.str] = ..., conditional_access_enabled: Optional[_builtins.bool] = ..., directory_id: Optional[_builtins.str] = ..., email_attribute_name: Optional[_builtins.str] = ..., email_claim_name: Optional[_builtins.str] = ..., enable_encryption: Optional[_builtins.bool] = ..., force_authn: Optional[_builtins.bool] = ..., header_attributes: Optional[Sequence[outputs.AccessIdentityProviderConfigHeaderAttribute]] = ..., idp_public_certs: Optional[Sequence[_builtins.str]] = ..., issuer_url: Optional[_builtins.str] = ..., login_page_auto_prompt: Optional[_builtins.bool] = ..., max_sso_url_length: Optional[_builtins.int] = ..., metadata_url: Optional[_builtins.str] = ..., okta_account: Optional[_builtins.str] = ..., onelogin_account: Optional[_builtins.str] = ..., ping_env_id: Optional[_builtins.str] = ..., pkce_enabled: Optional[_builtins.bool] = ..., prompt: Optional[_builtins.str] = ..., redirect_url: Optional[_builtins.str] = ..., restrict_to_account_members: Optional[_builtins.bool] = ..., scopes: Optional[Sequence[_builtins.str]] = ..., sign_request: Optional[_builtins.bool] = ..., sso_target_url: Optional[_builtins.str] = ..., support_groups: Optional[_builtins.bool] = ..., token_url: Optional[_builtins.str] = ..., use_login_hint: Optional[_builtins.bool] = ...) -> None:
         """
         :param _builtins.str apps_domain: Your companies TLD
         :param Sequence[_builtins.str] attributes: A list of SAML attribute names that will be added to your signed JWT token and can be used in SAML policy rules.
@@ -6405,7 +6458,7 @@ class AccessIdentityProviderConfig(dict):
                Note: Requires `saml_certificate_set_id` to be set when `true`.
         :param _builtins.bool force_authn: Asks the IdP to reauthenticate the user for each SAML authentication request.
         :param Sequence['AccessIdentityProviderConfigHeaderAttributeArgs'] header_attributes: Add a list of attribute names that will be returned in the response header from the Access callback.
-        :param Sequence[_builtins.str] idp_public_certs: X509 certificate to verify the signature in the SAML authentication response
+        :param Sequence[_builtins.str] idp_public_certs: X509 certificate to verify the signature in the SAML authentication response. Mutually exclusive with `metadata_url`.
         :param _builtins.str issuer_url: The issuer URL from the Duo Generic OIDC Relying Party metadata.
                
                IdP Entity ID or Issuer URL
@@ -6414,6 +6467,7 @@ class AccessIdentityProviderConfig(dict):
                When the constructed SSO URL would exceed this length, the RelayState
                is stored server-side and a short nonce is passed to the IdP instead.
                Set this if your IdP enforces a URL length limit.
+        :param _builtins.str metadata_url: HTTPS URL of the IdP's SAML metadata document from which Access reads the signing certificates used to verify SAML authentication responses. Mutually exclusive with `idp_public_certs`.
         :param _builtins.str okta_account: Your okta account url
         :param _builtins.str onelogin_account: Your OneLogin account url
         :param _builtins.str ping_env_id: Your PingOne environment identifier
@@ -6582,7 +6636,7 @@ class AccessIdentityProviderConfig(dict):
     @pulumi.getter(name="idpPublicCerts")
     def idp_public_certs(self) -> Optional[Sequence[_builtins.str]]:
         """
-        X509 certificate to verify the signature in the SAML authentication response
+        X509 certificate to verify the signature in the SAML authentication response. Mutually exclusive with `metadata_url`.
         """
         ...
     
@@ -6612,6 +6666,14 @@ class AccessIdentityProviderConfig(dict):
         When the constructed SSO URL would exceed this length, the RelayState
         is stored server-side and a short nonce is passed to the IdP instead.
         Set this if your IdP enforces a URL length limit.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="metadataUrl")
+    def metadata_url(self) -> Optional[_builtins.str]:
+        """
+        HTTPS URL of the IdP's SAML metadata document from which Access reads the signing certificates used to verify SAML authentication responses. Mutually exclusive with `idp_public_certs`.
         """
         ...
     
@@ -12018,11 +12080,20 @@ class AiSearchInstanceIndexingOptions(dict):
     def get(self, key: str, default=...) -> Any:
         ...
     
-    def __init__(__self__, *, keyword_tokenizer: Optional[_builtins.str] = ..., use_ocr: Optional[_builtins.bool] = ...) -> None:
+    def __init__(__self__, *, file_summary: Optional[_builtins.bool] = ..., keyword_tokenizer: Optional[_builtins.str] = ..., use_ocr: Optional[_builtins.bool] = ...) -> None:
         """
-        :param _builtins.str keyword_tokenizer: Tokenizer used for keyword search indexing. porter provides word-level tokenization with Porter stemming (good for natural language queries). trigram enables character-level substring matching (good for partial matches, code, identifiers). Changing this triggers a full re-index. Defaults to porter.
+        :param _builtins.bool file_summary: Generates a per-file summary, topics, and keywords during indexing for text files and media transcripts of at least three chunks. The summary and keywords are stored as the item's context metadata (a context you set is kept), and the topics are added to chunk context headers where they fit. Best effort: a file whose summary fails is indexed without one. The model calls are billed to your account through the instance's AI Gateway. Changing this triggers a full re-index. Defaults to false.
+        :param _builtins.str keyword_tokenizer: Tokenizer used for keyword search indexing. porter provides word-level tokenization with Porter stemming (good for natural language queries). trigram enables character-level substring matching (good for partial matches, code, identifiers). Changing this rebuilds the keyword index and triggers a full re-index. Defaults to porter on create; on update, omitting it keeps the current tokenizer.
                Available values: "porter", "trigram".
         :param _builtins.bool use_ocr: Enables OCR ingestion for PDFs and images. Changing this triggers a full re-index. Defaults to false.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="fileSummary")
+    def file_summary(self) -> Optional[_builtins.bool]:
+        """
+        Generates a per-file summary, topics, and keywords during indexing for text files and media transcripts of at least three chunks. The summary and keywords are stored as the item's context metadata (a context you set is kept), and the topics are added to chunk context headers where they fit. Best effort: a file whose summary fails is indexed without one. The model calls are billed to your account through the instance's AI Gateway. Changing this triggers a full re-index. Defaults to false.
         """
         ...
     
@@ -12030,7 +12101,7 @@ class AiSearchInstanceIndexingOptions(dict):
     @pulumi.getter(name="keywordTokenizer")
     def keyword_tokenizer(self) -> Optional[_builtins.str]:
         """
-        Tokenizer used for keyword search indexing. porter provides word-level tokenization with Porter stemming (good for natural language queries). trigram enables character-level substring matching (good for partial matches, code, identifiers). Changing this triggers a full re-index. Defaults to porter.
+        Tokenizer used for keyword search indexing. porter provides word-level tokenization with Porter stemming (good for natural language queries). trigram enables character-level substring matching (good for partial matches, code, identifiers). Changing this rebuilds the keyword index and triggers a full re-index. Defaults to porter on create; on update, omitting it keeps the current tokenizer.
         Available values: "porter", "trigram".
         """
         ...
@@ -12324,10 +12395,19 @@ class AiSearchInstanceSourceParams(dict):
     def get(self, key: str, default=...) -> Any:
         ...
     
-    def __init__(__self__, *, exclude_items: Optional[Sequence[_builtins.str]] = ..., include_items: Optional[Sequence[_builtins.str]] = ..., prefix: Optional[_builtins.str] = ..., r2_jurisdiction: Optional[_builtins.str] = ..., web_crawler: Optional[outputs.AiSearchInstanceSourceParamsWebCrawler] = ...) -> None:
+    def __init__(__self__, *, d1: Optional[outputs.AiSearchInstanceSourceParamsD1] = ..., exclude_items: Optional[Sequence[_builtins.str]] = ..., include_items: Optional[Sequence[_builtins.str]] = ..., prefix: Optional[_builtins.str] = ..., r2_jurisdiction: Optional[_builtins.str] = ..., web_crawler: Optional[outputs.AiSearchInstanceSourceParamsWebCrawler] = ...) -> None:
         """
+        :param 'AiSearchInstanceSourceParamsD1Args' d1: D1 source configuration. Required when creating a d1 instance and ignored for other types. For d1, include*items and exclude*items match each row's item key, `<id>.md`; a submitted source*params replaces both lists (an omitted list is cleared), so omit source*params to keep them.
         :param Sequence[_builtins.str] exclude_items: List of path patterns to exclude. Uses micromatch glob syntax: * matches within a path segment, ** matches across path segments (e.g., /admin/** matches /admin/users and /admin/settings/advanced). Most accounts have a limit of 10 rules; contact support to raise it.
         :param Sequence[_builtins.str] include_items: List of path patterns to include. Uses micromatch glob syntax: * matches within a path segment, ** matches across path segments (e.g., /blog/** matches /blog/post and /blog/2024/post). Most accounts have a limit of 10 rules; contact support to raise it.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def d1(self) -> Optional[outputs.AiSearchInstanceSourceParamsD1]:
+        """
+        D1 source configuration. Required when creating a d1 instance and ignored for other types. For d1, include*items and exclude*items match each row's item key, `<id>.md`; a submitted source*params replaces both lists (an omitted list is cleared), so omit source*params to keep them.
         """
         ...
     
@@ -12360,6 +12440,35 @@ class AiSearchInstanceSourceParams(dict):
     @_builtins.property
     @pulumi.getter(name="webCrawler")
     def web_crawler(self) -> Optional[outputs.AiSearchInstanceSourceParamsWebCrawler]:
+        ...
+    
+
+
+@pulumi.output_type
+class AiSearchInstanceSourceParamsD1(dict):
+    def __init__(__self__, *, query: _builtins.str, template: Optional[_builtins.str] = ...) -> None:
+        """
+        :param _builtins.str query: Read-only SELECT query run against the D1 database. It must return an `id` column that uniquely identifies each row. Columns named `title` and `content` set the document title and body, and up to 5 `meta_*` columns become filterable custom metadata; any other column is indexed as a labelled field. Every sync reads the full result, up to 100,000 rows, with the instance's token, and those reads count against your D1 usage. Leading and trailing whitespace is trimmed before the query is stored.
+        :param _builtins.str template: How each row is rendered into the indexed document: labelled renders the title, the labelled fields, then the content; content*only renders the title and content (labelled fields only when there is no content); key*value renders every column as name: value; json renders every column as a JSON object.
+               Available values: "labelled", "content*only", "key*value", "json".
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def query(self) -> _builtins.str:
+        """
+        Read-only SELECT query run against the D1 database. It must return an `id` column that uniquely identifies each row. Columns named `title` and `content` set the document title and body, and up to 5 `meta_*` columns become filterable custom metadata; any other column is indexed as a labelled field. Every sync reads the full result, up to 100,000 rows, with the instance's token, and those reads count against your D1 usage. Leading and trailing whitespace is trimmed before the query is stored.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def template(self) -> Optional[_builtins.str]:
+        """
+        How each row is rendered into the indexed document: labelled renders the title, the labelled fields, then the content; content*only renders the title and content (labelled fields only when there is no content); key*value renders every column as name: value; json renders every column as a JSON object.
+        Available values: "labelled", "content*only", "key*value", "json".
+        """
         ...
     
 
@@ -12483,11 +12592,22 @@ class AiSearchInstanceSourceParamsWebCrawlerParseOptions(dict):
     def get(self, key: str, default=...) -> Any:
         ...
     
-    def __init__(__self__, *, content_selectors: Optional[Sequence[outputs.AiSearchInstanceSourceParamsWebCrawlerParseOptionsContentSelector]] = ..., include_headers: Optional[Mapping[str, _builtins.str]] = ..., include_images: Optional[_builtins.bool] = ..., specific_sitemaps: Optional[Sequence[_builtins.str]] = ..., use_browser_rendering: Optional[_builtins.bool] = ...) -> None:
+    def __init__(__self__, *, browser_rendering_wait_until: Optional[_builtins.str] = ..., content_selectors: Optional[Sequence[outputs.AiSearchInstanceSourceParamsWebCrawlerParseOptionsContentSelector]] = ..., include_headers: Optional[Mapping[str, _builtins.str]] = ..., include_images: Optional[_builtins.bool] = ..., specific_sitemaps: Optional[Sequence[_builtins.str]] = ..., use_browser_rendering: Optional[_builtins.bool] = ...) -> None:
         """
+        :param _builtins.str browser_rendering_wait_until: Page load event Browser Rendering waits for before capturing content. Defaults to `networkidle2` when omitted. Use `load` or `domcontentloaded` for pages that keep network connections open and never reach network idle. Ignored when `use_browser_rendering` is false.
+               Available values: "load", "domcontentloaded", "networkidle0", "networkidle2".
         :param Sequence['AiSearchInstanceSourceParamsWebCrawlerParseOptionsContentSelectorArgs'] content_selectors: List of path-to-selector mappings for extracting specific content from crawled pages. Each entry pairs a URL glob pattern with a CSS selector. The first matching path wins. The crawler stores and indexes only the matched HTML fragment. Omit the field to disable content selection; the API rejects empty arrays.
         :param Mapping[str, _builtins.str] include_headers: Up to 5 custom HTTP headers sent with each crawl request. Names must use RFC-7230 token characters, excluding spaces, colons, and control characters. Values must use HTAB and printable ASCII only, excluding CR and LF.
         :param Sequence[_builtins.str] specific_sitemaps: List of specific sitemap URLs to use for crawling. Only valid when parse_type is 'sitemap'.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="browserRenderingWaitUntil")
+    def browser_rendering_wait_until(self) -> Optional[_builtins.str]:
+        """
+        Page load event Browser Rendering waits for before capturing content. Defaults to `networkidle2` when omitted. Use `load` or `domcontentloaded` for pages that keep network connections open and never reach network idle. Ignored when `use_browser_rendering` is false.
+        Available values: "load", "domcontentloaded", "networkidle0", "networkidle2".
         """
         ...
     
@@ -15000,7 +15120,7 @@ class DevicePostureRuleInput(dict):
         :param _builtins.bool check_private_key: Confirm the certificate was not imported from another device. We recommend keeping this enabled unless the certificate was deployed without a private key.
         :param _builtins.str cn: Common Name that is protected by the certificate.
         :param _builtins.str compliance_status: Compliance Status.
-               Available values: "compliant", "noncompliant", "unknown", "notapplicable", "ingraceperiod", "error".
+               Available values: "compliant", "noncompliant", "unknown", "notapplicable", "ingraceperiod", "error", "conflict", "configmanager".
         :param _builtins.str connection_id: Posture Integration ID.
         :param _builtins.str count_operator: Count Operator.
                Available values: "<", "<=", ">", ">=", "==".
@@ -15109,7 +15229,7 @@ class DevicePostureRuleInput(dict):
     def compliance_status(self) -> Optional[_builtins.str]:
         """
         Compliance Status.
-        Available values: "compliant", "noncompliant", "unknown", "notapplicable", "ingraceperiod", "error".
+        Available values: "compliant", "noncompliant", "unknown", "notapplicable", "ingraceperiod", "error", "conflict", "configmanager".
         """
         ...
     
@@ -16169,7 +16289,7 @@ class EmailRoutingRuleMatcher(dict):
         """
         :param _builtins.str type: Type of matcher.
                Available values: "all", "literal".
-        :param _builtins.str field: Field for type matcher.
+        :param _builtins.str field: Field for type matcher. Required for `literal` matchers, and must be `to`.
                Available values: "to".
         :param _builtins.str value: Value for matcher.
         """
@@ -16188,7 +16308,7 @@ class EmailRoutingRuleMatcher(dict):
     @pulumi.getter
     def field(self) -> Optional[_builtins.str]:
         """
-        Field for type matcher.
+        Field for type matcher. Required for `literal` matchers, and must be `to`.
         Available values: "to".
         """
         ...
@@ -20193,7 +20313,7 @@ class NotificationPolicyFilters(dict):
     def get(self, key: str, default=...) -> Any:
         ...
     
-    def __init__(__self__, *, actions: Optional[Sequence[_builtins.str]] = ..., affected_asns: Optional[Sequence[_builtins.str]] = ..., affected_components: Optional[Sequence[_builtins.str]] = ..., affected_locations: Optional[Sequence[_builtins.str]] = ..., airport_codes: Optional[Sequence[_builtins.str]] = ..., alert_trigger_preferences: Optional[Sequence[_builtins.str]] = ..., alert_trigger_preferences_values: Optional[Sequence[_builtins.str]] = ..., enableds: Optional[Sequence[_builtins.str]] = ..., environments: Optional[Sequence[_builtins.str]] = ..., event_sources: Optional[Sequence[_builtins.str]] = ..., event_types: Optional[Sequence[_builtins.str]] = ..., events: Optional[Sequence[_builtins.str]] = ..., group_bies: Optional[Sequence[_builtins.str]] = ..., health_check_ids: Optional[Sequence[_builtins.str]] = ..., incident_impacts: Optional[Sequence[_builtins.str]] = ..., input_ids: Optional[Sequence[_builtins.str]] = ..., insight_classes: Optional[Sequence[_builtins.str]] = ..., limits: Optional[Sequence[_builtins.str]] = ..., logo_tags: Optional[Sequence[_builtins.str]] = ..., megabits_per_seconds: Optional[Sequence[_builtins.str]] = ..., new_healths: Optional[Sequence[_builtins.str]] = ..., new_statuses: Optional[Sequence[_builtins.str]] = ..., packets_per_seconds: Optional[Sequence[_builtins.str]] = ..., pool_ids: Optional[Sequence[_builtins.str]] = ..., pop_names: Optional[Sequence[_builtins.str]] = ..., products: Optional[Sequence[_builtins.str]] = ..., project_ids: Optional[Sequence[_builtins.str]] = ..., protocols: Optional[Sequence[_builtins.str]] = ..., query_tags: Optional[Sequence[_builtins.str]] = ..., requests_per_seconds: Optional[Sequence[_builtins.str]] = ..., selectors: Optional[Sequence[_builtins.str]] = ..., services: Optional[Sequence[_builtins.str]] = ..., slos: Optional[Sequence[_builtins.str]] = ..., statuses: Optional[Sequence[_builtins.str]] = ..., target_hostnames: Optional[Sequence[_builtins.str]] = ..., target_ips: Optional[Sequence[_builtins.str]] = ..., target_zone_names: Optional[Sequence[_builtins.str]] = ..., token_ids: Optional[Sequence[_builtins.str]] = ..., traffic_exclusions: Optional[Sequence[_builtins.str]] = ..., tunnel_ids: Optional[Sequence[_builtins.str]] = ..., tunnel_names: Optional[Sequence[_builtins.str]] = ..., types: Optional[Sequence[_builtins.str]] = ..., wheres: Optional[Sequence[_builtins.str]] = ..., zones: Optional[Sequence[_builtins.str]] = ...) -> None:
+    def __init__(__self__, *, actions: Optional[Sequence[_builtins.str]] = ..., affected_asns: Optional[Sequence[_builtins.str]] = ..., affected_components: Optional[Sequence[_builtins.str]] = ..., affected_locations: Optional[Sequence[_builtins.str]] = ..., airport_codes: Optional[Sequence[_builtins.str]] = ..., alert_trigger_preferences: Optional[Sequence[_builtins.str]] = ..., alert_trigger_preferences_long_windows: Optional[Sequence[_builtins.str]] = ..., alert_trigger_preferences_minimum_thresholds: Optional[Sequence[_builtins.str]] = ..., alert_trigger_preferences_operators: Optional[Sequence[_builtins.str]] = ..., alert_trigger_preferences_short_windows: Optional[Sequence[_builtins.str]] = ..., alert_trigger_preferences_values: Optional[Sequence[_builtins.str]] = ..., check_ids: Optional[Sequence[_builtins.str]] = ..., enableds: Optional[Sequence[_builtins.str]] = ..., environments: Optional[Sequence[_builtins.str]] = ..., event_sources: Optional[Sequence[_builtins.str]] = ..., event_types: Optional[Sequence[_builtins.str]] = ..., events: Optional[Sequence[_builtins.str]] = ..., execution_intervals: Optional[Sequence[_builtins.str]] = ..., group_bies: Optional[Sequence[_builtins.str]] = ..., health_check_ids: Optional[Sequence[_builtins.str]] = ..., incident_impacts: Optional[Sequence[_builtins.str]] = ..., input_ids: Optional[Sequence[_builtins.str]] = ..., insight_classes: Optional[Sequence[_builtins.str]] = ..., limits: Optional[Sequence[_builtins.str]] = ..., logo_tags: Optional[Sequence[_builtins.str]] = ..., megabits_per_seconds: Optional[Sequence[_builtins.str]] = ..., new_healths: Optional[Sequence[_builtins.str]] = ..., new_statuses: Optional[Sequence[_builtins.str]] = ..., packets_per_seconds: Optional[Sequence[_builtins.str]] = ..., pool_ids: Optional[Sequence[_builtins.str]] = ..., pop_names: Optional[Sequence[_builtins.str]] = ..., products: Optional[Sequence[_builtins.str]] = ..., project_ids: Optional[Sequence[_builtins.str]] = ..., protocols: Optional[Sequence[_builtins.str]] = ..., query_ids: Optional[Sequence[_builtins.str]] = ..., query_tags: Optional[Sequence[_builtins.str]] = ..., requests_per_seconds: Optional[Sequence[_builtins.str]] = ..., selectors: Optional[Sequence[_builtins.str]] = ..., services: Optional[Sequence[_builtins.str]] = ..., slos: Optional[Sequence[_builtins.str]] = ..., sources: Optional[Sequence[_builtins.str]] = ..., statuses: Optional[Sequence[_builtins.str]] = ..., target_hostnames: Optional[Sequence[_builtins.str]] = ..., target_ips: Optional[Sequence[_builtins.str]] = ..., target_zone_names: Optional[Sequence[_builtins.str]] = ..., token_ids: Optional[Sequence[_builtins.str]] = ..., total_spend_dollars: Optional[Sequence[_builtins.str]] = ..., traffic_exclusions: Optional[Sequence[_builtins.str]] = ..., tunnel_ids: Optional[Sequence[_builtins.str]] = ..., tunnel_names: Optional[Sequence[_builtins.str]] = ..., types: Optional[Sequence[_builtins.str]] = ..., wheres: Optional[Sequence[_builtins.str]] = ..., zones: Optional[Sequence[_builtins.str]] = ...) -> None:
         """
         :param Sequence[_builtins.str] actions: Usage depends on specific alert type
         :param Sequence[_builtins.str] affected_asns: Used for configuring radar_notification
@@ -20201,12 +20321,18 @@ class NotificationPolicyFilters(dict):
         :param Sequence[_builtins.str] affected_locations: Used for configuring radar_notification
         :param Sequence[_builtins.str] airport_codes: Used for configuring maintenance*event*notification
         :param Sequence[_builtins.str] alert_trigger_preferences: Usage depends on specific alert type
+        :param Sequence[_builtins.str] alert_trigger_preferences_long_windows: Usage depends on specific alert type. Takes at most one value, a duration such as `4h`. custom*analytics requires it when alert*trigger*preferences is slo, zscore*spike, zscore*drop or zscore*spike*and*drop. There it must be at most 24h, and for the z-score types at least six times alert*trigger*preferences*short*window.
+        :param Sequence[_builtins.str] alert_trigger_preferences_minimum_thresholds: Usage depends on specific alert type. Takes at most one value, a number as a string.
+        :param Sequence[_builtins.str] alert_trigger_preferences_operators: Used for configuring custom*analytics, which requires it. Takes exactly one value, the operator that compares the result with alert*trigger*preferences*value. It must be `<` unless alert*trigger*preferences is threshold.
+        :param Sequence[_builtins.str] alert_trigger_preferences_short_windows: Usage depends on specific alert type. Takes at most one value, a duration such as `5m`. custom*analytics requires it, and it must be at least 1m there. queues*lag_alert requires it, at least 5m.
         :param Sequence[_builtins.str] alert_trigger_preferences_values: Usage depends on specific alert type
+        :param Sequence[_builtins.str] check_ids: Used for configuring magic*endpoint*healthcheck*alert. Takes one or more health check IDs, each a UUID. That alert type requires check*id together with alert*trigger*preferences set to slo, a numeric alert*trigger*preferences_value, and selectors set to failures.
         :param Sequence[_builtins.str] enableds: Used for configuring load*balancing*pool*enablement*alert
         :param Sequence[_builtins.str] environments: Used for configuring pages*event*alert
         :param Sequence[_builtins.str] event_sources: Used for configuring load*balancing*health_alert
         :param Sequence[_builtins.str] event_types: Usage depends on specific alert type
         :param Sequence[_builtins.str] events: Used for configuring pages*event*alert
+        :param Sequence[_builtins.str] execution_intervals: Used for configuring custom*analytics when source is sql*api. Other sources reject it. Takes at most one value, how often the query runs, as a duration in whole seconds such as `5m`. It can't be shorter than the minimum for the query, which is 1m, or 10m for Log Explorer datasets. If it's omitted, the API sets it to that minimum. Removing it from the configuration while nothing else changes keeps the stored value.
         :param Sequence[_builtins.str] group_bies: Usage depends on specific alert type
         :param Sequence[_builtins.str] health_check_ids: Used for configuring health*check*status_notification
         :param Sequence[_builtins.str] incident_impacts: Used for configuring incident_alert
@@ -20223,16 +20349,19 @@ class NotificationPolicyFilters(dict):
         :param Sequence[_builtins.str] products: Used for configuring billing*usage*alert
         :param Sequence[_builtins.str] project_ids: Used for configuring pages*event*alert
         :param Sequence[_builtins.str] protocols: Used for configuring advanced*ddos*attack*l4*alert
+        :param Sequence[_builtins.str] query_ids: Used for configuring stakeout*saved*query*daily*digest*alert and stakeout*saved*query*immediate_alert, which require it. Takes exactly one value, the saved query ID.
         :param Sequence[_builtins.str] query_tags: Usage depends on specific alert type
         :param Sequence[_builtins.str] requests_per_seconds: Used for configuring advanced*ddos*attack*l7*alert
         :param Sequence[_builtins.str] selectors: Usage depends on specific alert type
         :param Sequence[_builtins.str] services: Used for configuring clickhouse*alert*fw*ent*anomaly
         :param Sequence[_builtins.str] slos: Usage depends on specific alert type
+        :param Sequence[_builtins.str] sources: Used for configuring custom_analytics, which requires it. Takes exactly one value, the dataset the alert queries.
         :param Sequence[_builtins.str] statuses: Used for configuring health*check*status_notification
         :param Sequence[_builtins.str] target_hostnames: Used for configuring advanced*ddos*attack*l7*alert
         :param Sequence[_builtins.str] target_ips: Used for configuring advanced*ddos*attack*l4*alert
         :param Sequence[_builtins.str] target_zone_names: Used for configuring advanced*ddos*attack*l7*alert
         :param Sequence[_builtins.str] token_ids: Access service token IDs to include for expiring*service*token_alert. Omit this property to include all current and future service tokens.
+        :param Sequence[_builtins.str] total_spend_dollars: Used for configuring billing*budget*alert. Takes exactly one value, the budget threshold in US dollars, as a string greater than zero.
         :param Sequence[_builtins.str] traffic_exclusions: Used for configuring traffic*anomalies*alert
         :param Sequence[_builtins.str] tunnel_ids: Used for configuring tunnel*health*event
         :param Sequence[_builtins.str] tunnel_names: Usage depends on specific alert type
@@ -20291,10 +20420,50 @@ class NotificationPolicyFilters(dict):
         ...
     
     @_builtins.property
+    @pulumi.getter(name="alertTriggerPreferencesLongWindows")
+    def alert_trigger_preferences_long_windows(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        Usage depends on specific alert type. Takes at most one value, a duration such as `4h`. custom*analytics requires it when alert*trigger*preferences is slo, zscore*spike, zscore*drop or zscore*spike*and*drop. There it must be at most 24h, and for the z-score types at least six times alert*trigger*preferences*short*window.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="alertTriggerPreferencesMinimumThresholds")
+    def alert_trigger_preferences_minimum_thresholds(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        Usage depends on specific alert type. Takes at most one value, a number as a string.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="alertTriggerPreferencesOperators")
+    def alert_trigger_preferences_operators(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        Used for configuring custom*analytics, which requires it. Takes exactly one value, the operator that compares the result with alert*trigger*preferences*value. It must be `<` unless alert*trigger*preferences is threshold.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="alertTriggerPreferencesShortWindows")
+    def alert_trigger_preferences_short_windows(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        Usage depends on specific alert type. Takes at most one value, a duration such as `5m`. custom*analytics requires it, and it must be at least 1m there. queues*lag_alert requires it, at least 5m.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="alertTriggerPreferencesValues")
     def alert_trigger_preferences_values(self) -> Optional[Sequence[_builtins.str]]:
         """
         Usage depends on specific alert type
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="checkIds")
+    def check_ids(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        Used for configuring magic*endpoint*healthcheck*alert. Takes one or more health check IDs, each a UUID. That alert type requires check*id together with alert*trigger*preferences set to slo, a numeric alert*trigger*preferences_value, and selectors set to failures.
         """
         ...
     
@@ -20335,6 +20504,14 @@ class NotificationPolicyFilters(dict):
     def events(self) -> Optional[Sequence[_builtins.str]]:
         """
         Used for configuring pages*event*alert
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="executionIntervals")
+    def execution_intervals(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        Used for configuring custom*analytics when source is sql*api. Other sources reject it. Takes at most one value, how often the query runs, as a duration in whole seconds such as `5m`. It can't be shorter than the minimum for the query, which is 1m, or 10m for Log Explorer datasets. If it's omitted, the API sets it to that minimum. Removing it from the configuration while nothing else changes keeps the stored value.
         """
         ...
     
@@ -20467,6 +20644,14 @@ class NotificationPolicyFilters(dict):
         ...
     
     @_builtins.property
+    @pulumi.getter(name="queryIds")
+    def query_ids(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        Used for configuring stakeout*saved*query*daily*digest*alert and stakeout*saved*query*immediate_alert, which require it. Takes exactly one value, the saved query ID.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="queryTags")
     def query_tags(self) -> Optional[Sequence[_builtins.str]]:
         """
@@ -20508,6 +20693,14 @@ class NotificationPolicyFilters(dict):
     
     @_builtins.property
     @pulumi.getter
+    def sources(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        Used for configuring custom_analytics, which requires it. Takes exactly one value, the dataset the alert queries.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
     def statuses(self) -> Optional[Sequence[_builtins.str]]:
         """
         Used for configuring health*check*status_notification
@@ -20543,6 +20736,14 @@ class NotificationPolicyFilters(dict):
     def token_ids(self) -> Optional[Sequence[_builtins.str]]:
         """
         Access service token IDs to include for expiring*service*token_alert. Omit this property to include all current and future service tokens.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="totalSpendDollars")
+    def total_spend_dollars(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        Used for configuring billing*budget*alert. Takes exactly one value, the budget threshold in US dollars, as a string greater than zero.
         """
         ...
     
@@ -24724,6 +24925,44 @@ class PipelineSinkSchemaField(dict):
 
 
 @pulumi.output_type
+class PipelineSinkUsedBy(dict):
+    def __init__(__self__, *, href: Optional[_builtins.str] = ..., id: Optional[_builtins.str] = ..., type: Optional[_builtins.str] = ...) -> None:
+        """
+        :param _builtins.str href: Indicates the API URL of the pipeline.
+        :param _builtins.str id: Indicates the unique identifier of the pipeline.
+        :param _builtins.str type: Indicates the type of resource using this sink.
+               Available values: "pipeline".
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def href(self) -> Optional[_builtins.str]:
+        """
+        Indicates the API URL of the pipeline.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def id(self) -> Optional[_builtins.str]:
+        """
+        Indicates the unique identifier of the pipeline.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def type(self) -> Optional[_builtins.str]:
+        """
+        Indicates the type of resource using this sink.
+        Available values: "pipeline".
+        """
+        ...
+    
+
+
+@pulumi.output_type
 class PipelineStreamFormat(dict):
     def __getitem__(self, key: str) -> Any:
         ...
@@ -26755,21 +26994,36 @@ class RiskBehaviorBehaviors(dict):
     def get(self, key: str, default=...) -> Any:
         ...
     
-    def __init__(__self__, *, enabled: _builtins.bool, risk_level: _builtins.str) -> None:
+    def __init__(__self__, *, enabled: _builtins.bool, points: Optional[_builtins.int] = ..., risk_level: Optional[_builtins.str] = ...) -> None:
         """
-        :param _builtins.str risk_level: Available values: "info", "low", "medium", "high".
+        :param _builtins.bool enabled: Whether the behavior counts toward the risk score.
+        :param _builtins.int points: Risk score points of the behavior. A null value is the same as an omitted value.
+        :param _builtins.str risk_level: Risk level of a behavior or an event.
+               Available values: "info", "low", "medium", "high".
         """
         ...
     
     @_builtins.property
     @pulumi.getter
     def enabled(self) -> _builtins.bool:
+        """
+        Whether the behavior counts toward the risk score.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def points(self) -> Optional[_builtins.int]:
+        """
+        Risk score points of the behavior. A null value is the same as an omitted value.
+        """
         ...
     
     @_builtins.property
     @pulumi.getter(name="riskLevel")
-    def risk_level(self) -> _builtins.str:
+    def risk_level(self) -> Optional[_builtins.str]:
         """
+        Risk level of a behavior or an event.
         Available values: "info", "low", "medium", "high".
         """
         ...
@@ -30768,7 +31022,7 @@ class TeamsAccountSettings(dict):
     def get(self, key: str, default=...) -> Any:
         ...
     
-    def __init__(__self__, *, activity_log: Optional[outputs.TeamsAccountSettingsActivityLog] = ..., antivirus: Optional[outputs.TeamsAccountSettingsAntivirus] = ..., block_page: Optional[outputs.TeamsAccountSettingsBlockPage] = ..., body_scanning: Optional[outputs.TeamsAccountSettingsBodyScanning] = ..., browser_isolation: Optional[outputs.TeamsAccountSettingsBrowserIsolation] = ..., certificate: Optional[outputs.TeamsAccountSettingsCertificate] = ..., custom_certificate: Optional[outputs.TeamsAccountSettingsCustomCertificate] = ..., extended_email_matching: Optional[outputs.TeamsAccountSettingsExtendedEmailMatching] = ..., fips: Optional[outputs.TeamsAccountSettingsFips] = ..., host_selector: Optional[outputs.TeamsAccountSettingsHostSelector] = ..., inspection: Optional[outputs.TeamsAccountSettingsInspection] = ..., max_ttl_secs: Optional[_builtins.int] = ..., protocol_detection: Optional[outputs.TeamsAccountSettingsProtocolDetection] = ..., sandbox: Optional[outputs.TeamsAccountSettingsSandbox] = ..., tls_decrypt: Optional[outputs.TeamsAccountSettingsTlsDecrypt] = ...) -> None:
+    def __init__(__self__, *, activity_log: Optional[outputs.TeamsAccountSettingsActivityLog] = ..., antivirus: Optional[outputs.TeamsAccountSettingsAntivirus] = ..., block_page: Optional[outputs.TeamsAccountSettingsBlockPage] = ..., body_scanning: Optional[outputs.TeamsAccountSettingsBodyScanning] = ..., browser_isolation: Optional[outputs.TeamsAccountSettingsBrowserIsolation] = ..., certificate: Optional[outputs.TeamsAccountSettingsCertificate] = ..., custom_certificate: Optional[outputs.TeamsAccountSettingsCustomCertificate] = ..., extended_email_matching: Optional[outputs.TeamsAccountSettingsExtendedEmailMatching] = ..., fips: Optional[outputs.TeamsAccountSettingsFips] = ..., host_selector: Optional[outputs.TeamsAccountSettingsHostSelector] = ..., inspection: Optional[outputs.TeamsAccountSettingsInspection] = ..., max_ttl_secs: Optional[_builtins.int] = ..., protocol_detection: Optional[outputs.TeamsAccountSettingsProtocolDetection] = ..., regions: Optional[Mapping[str, outputs.TeamsAccountSettingsRegions]] = ..., sandbox: Optional[outputs.TeamsAccountSettingsSandbox] = ..., tls_decrypt: Optional[outputs.TeamsAccountSettingsTlsDecrypt] = ...) -> None:
         """
         :param 'TeamsAccountSettingsActivityLogArgs' activity_log: Specify activity log settings.
         :param 'TeamsAccountSettingsAntivirusArgs' antivirus: Specify anti-virus settings.
@@ -30783,6 +31037,7 @@ class TeamsAccountSettings(dict):
         :param 'TeamsAccountSettingsInspectionArgs' inspection: Define the proxy inspection mode.
         :param _builtins.int max_ttl_secs: Account-level cap on DNS response TTLs, in seconds. Gateway rewrites DNS responses so returned record TTLs do not exceed this value. Null means no cap. Each DNS location can inherit, override, or disable it through the location `max_ttl` setting.
         :param 'TeamsAccountSettingsProtocolDetectionArgs' protocol_detection: Specify whether to detect protocols from the initial bytes of client traffic.
+        :param Mapping[str, 'TeamsAccountSettingsRegionsArgs'] regions: Specify per-region TLS interception and certificate settings for Gateway, keyed by Data Localization Suite region key. Relies on the Zero Trust account region setting  (`GET`/`PUT /accounts/{account_id}/zerotrust/region`) - the account must select a region before Gateway applies these settings for it.
         :param 'TeamsAccountSettingsSandboxArgs' sandbox: Specify whether to enable the sandbox.
         :param 'TeamsAccountSettingsTlsDecryptArgs' tls_decrypt: Specify whether to inspect encrypted HTTP traffic.
         """
@@ -30890,6 +31145,14 @@ class TeamsAccountSettings(dict):
     def protocol_detection(self) -> Optional[outputs.TeamsAccountSettingsProtocolDetection]:
         """
         Specify whether to detect protocols from the initial bytes of client traffic.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def regions(self) -> Optional[Mapping[str, outputs.TeamsAccountSettingsRegions]]:
+        """
+        Specify per-region TLS interception and certificate settings for Gateway, keyed by Data Localization Suite region key. Relies on the Zero Trust account region setting  (`GET`/`PUT /accounts/{account_id}/zerotrust/region`) - the account must select a region before Gateway applies these settings for it.
         """
         ...
     
@@ -31398,7 +31661,7 @@ class TeamsAccountSettingsHostSelector(dict):
 class TeamsAccountSettingsInspection(dict):
     def __init__(__self__, *, mode: Optional[_builtins.str] = ...) -> None:
         """
-        :param _builtins.str mode: Define the proxy inspection mode.   1. static: Gateway applies static inspection to HTTP on TCP(80). With TLS decryption on, Gateway inspects HTTPS traffic on TCP(443) and UDP(443).   2. dynamic: Gateway applies protocol detection to inspect HTTP and HTTPS traffic on any port. TLS decryption must remain on to inspect HTTPS traffic.
+        :param _builtins.str mode: Define the proxy inspection mode. 1. static: Gateway applies static inspection to HTTP on TCP(80). With TLS decryption on, Gateway inspects HTTPS traffic on TCP(443) and UDP(443). 2. dynamic: Gateway applies protocol detection to inspect HTTP and HTTPS traffic on any port. TLS decryption must remain on to inspect HTTPS traffic.
                Available values: "static", "dynamic".
         """
         ...
@@ -31407,7 +31670,7 @@ class TeamsAccountSettingsInspection(dict):
     @pulumi.getter
     def mode(self) -> Optional[_builtins.str]:
         """
-        Define the proxy inspection mode.   1. static: Gateway applies static inspection to HTTP on TCP(80). With TLS decryption on, Gateway inspects HTTPS traffic on TCP(443) and UDP(443).   2. dynamic: Gateway applies protocol detection to inspect HTTP and HTTPS traffic on any port. TLS decryption must remain on to inspect HTTPS traffic.
+        Define the proxy inspection mode. 1. static: Gateway applies static inspection to HTTP on TCP(80). With TLS decryption on, Gateway inspects HTTPS traffic on TCP(443) and UDP(443). 2. dynamic: Gateway applies protocol detection to inspect HTTP and HTTPS traffic on any port. TLS decryption must remain on to inspect HTTPS traffic.
         Available values: "static", "dynamic".
         """
         ...
@@ -31427,6 +31690,75 @@ class TeamsAccountSettingsProtocolDetection(dict):
     def enabled(self) -> Optional[_builtins.bool]:
         """
         Specify whether to detect protocols from the initial bytes of client traffic.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class TeamsAccountSettingsRegions(dict):
+    def __getitem__(self, key: str) -> Any:
+        ...
+    
+    def get(self, key: str, default=...) -> Any:
+        ...
+    
+    def __init__(__self__, *, certificate: Optional[outputs.TeamsAccountSettingsRegionsCertificate] = ..., tls_decrypt: Optional[outputs.TeamsAccountSettingsRegionsTlsDecrypt] = ...) -> None:
+        """
+        :param 'TeamsAccountSettingsRegionsCertificateArgs' certificate: Specify certificate settings for Gateway TLS interception. If unset, the Cloudflare Root CA handles interception.
+        :param 'TeamsAccountSettingsRegionsTlsDecryptArgs' tls_decrypt: Specify whether to inspect encrypted HTTP traffic.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def certificate(self) -> Optional[outputs.TeamsAccountSettingsRegionsCertificate]:
+        """
+        Specify certificate settings for Gateway TLS interception. If unset, the Cloudflare Root CA handles interception.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="tlsDecrypt")
+    def tls_decrypt(self) -> Optional[outputs.TeamsAccountSettingsRegionsTlsDecrypt]:
+        """
+        Specify whether to inspect encrypted HTTP traffic.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class TeamsAccountSettingsRegionsCertificate(dict):
+    def __init__(__self__, *, id: _builtins.str) -> None:
+        """
+        :param _builtins.str id: Specify the UUID of the certificate used for interception. Ensure the certificate is available at the edge(previously called 'active'). A nil UUID directs Cloudflare to use the Root CA.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def id(self) -> _builtins.str:
+        """
+        Specify the UUID of the certificate used for interception. Ensure the certificate is available at the edge(previously called 'active'). A nil UUID directs Cloudflare to use the Root CA.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class TeamsAccountSettingsRegionsTlsDecrypt(dict):
+    def __init__(__self__, *, enabled: Optional[_builtins.bool] = ...) -> None:
+        """
+        :param _builtins.bool enabled: Specify whether to inspect encrypted HTTP traffic.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def enabled(self) -> Optional[_builtins.bool]:
+        """
+        Specify whether to inspect encrypted HTTP traffic.
         """
         ...
     
@@ -31770,7 +32102,7 @@ class TeamsRuleExpiration(dict):
     
     def __init__(__self__, *, expires_at: _builtins.str, duration: Optional[_builtins.int] = ..., expired: Optional[_builtins.bool] = ...) -> None:
         """
-        :param _builtins.str expires_at: Show the timestamp when the policy expires and stops applying.  The value must follow RFC 3339 and include a UTC offset.  The system accepts non-zero offsets but converts them to the equivalent UTC+00:00  value and returns timestamps with a trailing Z. Expiration policies ignore client  timezones and expire globally at the specified expires_at time.
+        :param _builtins.str expires_at: Show the timestamp when the policy expires and stops applying. The value must follow RFC 3339 and include a UTC offset. The system accepts non-zero offsets but converts them to the equivalent UTC+00:00 value and returns timestamps with a trailing Z. Expiration policies ignore client timezones and expire globally at the specified expires_at time.
         :param _builtins.int duration: Defines the default duration a policy active in minutes. Must set in order to use the `reset_expiration` endpoint on this rule.
         :param _builtins.bool expired: Indicates whether the policy is expired.
         """
@@ -31780,7 +32112,7 @@ class TeamsRuleExpiration(dict):
     @pulumi.getter(name="expiresAt")
     def expires_at(self) -> _builtins.str:
         """
-        Show the timestamp when the policy expires and stops applying.  The value must follow RFC 3339 and include a UTC offset.  The system accepts non-zero offsets but converts them to the equivalent UTC+00:00  value and returns timestamps with a trailing Z. Expiration policies ignore client  timezones and expire globally at the specified expires_at time.
+        Show the timestamp when the policy expires and stops applying. The value must follow RFC 3339 and include a UTC offset. The system accepts non-zero offsets but converts them to the equivalent UTC+00:00 value and returns timestamps with a trailing Z. Expiration policies ignore client timezones and expire globally at the specified expires_at time.
         """
         ...
     
@@ -34007,13 +34339,23 @@ class WorkerObservability(dict):
     def get(self, key: str, default=...) -> Any:
         ...
     
-    def __init__(__self__, *, enabled: Optional[_builtins.bool] = ..., head_sampling_rate: Optional[_builtins.float] = ..., issues: Optional[outputs.WorkerObservabilityIssues] = ..., logs: Optional[outputs.WorkerObservabilityLogs] = ..., traces: Optional[outputs.WorkerObservabilityTraces] = ...) -> None:
+    def __init__(__self__, *, agents: Optional[outputs.WorkerObservabilityAgents] = ..., enabled: Optional[_builtins.bool] = ..., head_sampling_rate: Optional[_builtins.float] = ..., issues: Optional[outputs.WorkerObservabilityIssues] = ..., logs: Optional[outputs.WorkerObservabilityLogs] = ..., redact_query_string: Optional[_builtins.bool] = ..., traces: Optional[outputs.WorkerObservabilityTraces] = ...) -> None:
         """
+        :param 'WorkerObservabilityAgentsArgs' agents: Agents observability settings for the Worker.
         :param _builtins.bool enabled: Whether observability is enabled for the Worker.
         :param _builtins.float head_sampling_rate: The sampling rate for observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
         :param 'WorkerObservabilityIssuesArgs' issues: Real-time Issues settings for the Worker.
         :param 'WorkerObservabilityLogsArgs' logs: Log settings for the Worker.
+        :param _builtins.bool redact_query_string: Whether query strings are removed from request URLs in logs and traces.
         :param 'WorkerObservabilityTracesArgs' traces: Trace settings for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def agents(self) -> Optional[outputs.WorkerObservabilityAgents]:
+        """
+        Agents observability settings for the Worker.
         """
         ...
     
@@ -34050,10 +34392,60 @@ class WorkerObservability(dict):
         ...
     
     @_builtins.property
+    @pulumi.getter(name="redactQueryString")
+    def redact_query_string(self) -> Optional[_builtins.bool]:
+        """
+        Whether query strings are removed from request URLs in logs and traces.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter
     def traces(self) -> Optional[outputs.WorkerObservabilityTraces]:
         """
         Trace settings for the Worker.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class WorkerObservabilityAgents(dict):
+    def __getitem__(self, key: str) -> Any:
+        ...
+    
+    def get(self, key: str, default=...) -> Any:
+        ...
+    
+    def __init__(__self__, *, enabled: Optional[_builtins.bool] = ..., head_sampling_rate: Optional[_builtins.float] = ..., persist: Optional[_builtins.bool] = ...) -> None:
+        """
+        :param _builtins.bool enabled: Whether Agents observability is enabled for the Worker.
+        :param _builtins.float head_sampling_rate: The sampling rate for Agents observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
+        :param _builtins.bool persist: Whether Agents observability data is persisted for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def enabled(self) -> Optional[_builtins.bool]:
+        """
+        Whether Agents observability is enabled for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="headSamplingRate")
+    def head_sampling_rate(self) -> Optional[_builtins.float]:
+        """
+        The sampling rate for Agents observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def persist(self) -> Optional[_builtins.bool]:
+        """
+        Whether Agents observability data is persisted for the Worker.
         """
         ...
     
@@ -34375,14 +34767,23 @@ class WorkerPreviewsBaseConfigObservability(dict):
     def get(self, key: str, default=...) -> Any:
         ...
     
-    def __init__(__self__, *, enabled: Optional[_builtins.bool] = ..., head_sampling_rate: Optional[_builtins.float] = ..., issues: Optional[outputs.WorkerPreviewsBaseConfigObservabilityIssues] = ..., logs: Optional[outputs.WorkerPreviewsBaseConfigObservabilityLogs] = ..., redact_query_string: Optional[_builtins.bool] = ..., traces: Optional[outputs.WorkerPreviewsBaseConfigObservabilityTraces] = ...) -> None:
+    def __init__(__self__, *, agents: Optional[outputs.WorkerPreviewsBaseConfigObservabilityAgents] = ..., enabled: Optional[_builtins.bool] = ..., head_sampling_rate: Optional[_builtins.float] = ..., issues: Optional[outputs.WorkerPreviewsBaseConfigObservabilityIssues] = ..., logs: Optional[outputs.WorkerPreviewsBaseConfigObservabilityLogs] = ..., redact_query_string: Optional[_builtins.bool] = ..., traces: Optional[outputs.WorkerPreviewsBaseConfigObservabilityTraces] = ...) -> None:
         """
+        :param 'WorkerPreviewsBaseConfigObservabilityAgentsArgs' agents: Agents observability settings for the Worker.
         :param _builtins.bool enabled: Whether observability is enabled for the Worker.
         :param _builtins.float head_sampling_rate: The sampling rate for observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
         :param 'WorkerPreviewsBaseConfigObservabilityIssuesArgs' issues: Real-time Issues settings for the Worker.
         :param 'WorkerPreviewsBaseConfigObservabilityLogsArgs' logs: Log settings for the Worker.
         :param _builtins.bool redact_query_string: Whether query strings are removed from request URLs in logs and traces.
         :param 'WorkerPreviewsBaseConfigObservabilityTracesArgs' traces: Trace settings for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def agents(self) -> Optional[outputs.WorkerPreviewsBaseConfigObservabilityAgents]:
+        """
+        Agents observability settings for the Worker.
         """
         ...
     
@@ -34431,6 +34832,48 @@ class WorkerPreviewsBaseConfigObservability(dict):
     def traces(self) -> Optional[outputs.WorkerPreviewsBaseConfigObservabilityTraces]:
         """
         Trace settings for the Worker.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class WorkerPreviewsBaseConfigObservabilityAgents(dict):
+    def __getitem__(self, key: str) -> Any:
+        ...
+    
+    def get(self, key: str, default=...) -> Any:
+        ...
+    
+    def __init__(__self__, *, enabled: Optional[_builtins.bool] = ..., head_sampling_rate: Optional[_builtins.float] = ..., persist: Optional[_builtins.bool] = ...) -> None:
+        """
+        :param _builtins.bool enabled: Whether Agents observability is enabled for the Worker.
+        :param _builtins.float head_sampling_rate: The sampling rate for Agents observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
+        :param _builtins.bool persist: Whether Agents observability data is persisted for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def enabled(self) -> Optional[_builtins.bool]:
+        """
+        Whether Agents observability is enabled for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="headSamplingRate")
+    def head_sampling_rate(self) -> Optional[_builtins.float]:
+        """
+        The sampling rate for Agents observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def persist(self) -> Optional[_builtins.bool]:
+        """
+        Whether Agents observability data is persisted for the Worker.
         """
         ...
     
@@ -35163,7 +35606,7 @@ class WorkerScriptBinding(dict):
         """
         :param _builtins.str name: A JavaScript variable name for the binding.
         :param _builtins.str type: The kind of resource that the binding provides.
-               Available values: "ai", "ai*search", "ai*search*namespace", "messaging", "analytics*engine", "artifacts", "assets", "browser", "d1", "data*blob", "dispatch*namespace", "durable*object*namespace", "hyperdrive", "inherit", "images", "json", "kv*namespace", "media", "mtls*certificate", "plain*text", "pipelines", "k2", "queue", "ratelimit", "r2*bucket", "secret*text", "send*email", "service", "text*blob", "vectorize", "version*metadata", "secrets*store*secret", "flagship", "secret*key", "workflow", "wasm*module", "vpc*service", "vpc*network".
+               Available values: "ai", "ai*search", "ai*search*namespace", "messaging", "analytics*engine", "artifacts", "assets", "browser", "d1", "data*blob", "dispatch*namespace", "durable*object*namespace", "hyperdrive", "inherit", "images", "json", "kv*namespace", "media", "mtls*certificate", "plain*text", "pipelines", "k2", "queue", "ratelimit", "r2*bucket", "secret*text", "send*email", "service", "text*blob", "vectorize", "version*metadata", "secrets*store*secret", "flagship", "secret*key", "workflow", "wasm*module", "vpc*service", "vpc*network", "worker_loader".
         :param _builtins.str algorithm: Algorithm-specific key parameters. [Learn more](https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/importKey#algorithm).
         :param Sequence[_builtins.str] allowed_destination_addresses: List of allowed destination addresses.
         :param Sequence[_builtins.str] allowed_sender_addresses: List of allowed sender addresses.
@@ -35224,7 +35667,7 @@ class WorkerScriptBinding(dict):
     def type(self) -> _builtins.str:
         """
         The kind of resource that the binding provides.
-        Available values: "ai", "ai*search", "ai*search*namespace", "messaging", "analytics*engine", "artifacts", "assets", "browser", "d1", "data*blob", "dispatch*namespace", "durable*object*namespace", "hyperdrive", "inherit", "images", "json", "kv*namespace", "media", "mtls*certificate", "plain*text", "pipelines", "k2", "queue", "ratelimit", "r2*bucket", "secret*text", "send*email", "service", "text*blob", "vectorize", "version*metadata", "secrets*store*secret", "flagship", "secret*key", "workflow", "wasm*module", "vpc*service", "vpc*network".
+        Available values: "ai", "ai*search", "ai*search*namespace", "messaging", "analytics*engine", "artifacts", "assets", "browser", "d1", "data*blob", "dispatch*namespace", "durable*object*namespace", "hyperdrive", "inherit", "images", "json", "kv*namespace", "media", "mtls*certificate", "plain*text", "pipelines", "k2", "queue", "ratelimit", "r2*bucket", "secret*text", "send*email", "service", "text*blob", "vectorize", "version*metadata", "secrets*store*secret", "flagship", "secret*key", "workflow", "wasm*module", "vpc*service", "vpc*network", "worker_loader".
         """
         ...
     
@@ -35570,16 +36013,16 @@ class WorkerScriptBinding(dict):
 
 @pulumi.output_type
 class WorkerScriptBindingOutbound(dict):
-    def __init__(__self__, *, params: Optional[Sequence[_builtins.str]] = ..., worker: Optional[outputs.WorkerScriptBindingOutboundWorker] = ...) -> None:
+    def __init__(__self__, *, params: Optional[Sequence[outputs.WorkerScriptBindingOutboundParam]] = ..., worker: Optional[outputs.WorkerScriptBindingOutboundWorker] = ...) -> None:
         """
-        :param Sequence[_builtins.str] params: Pass information from the Dispatch Worker to the Outbound Worker through the parameters.
+        :param Sequence['WorkerScriptBindingOutboundParamArgs'] params: Pass information from the Dispatch Worker to the Outbound Worker through the parameters.
         :param 'WorkerScriptBindingOutboundWorkerArgs' worker: Outbound worker.
         """
         ...
     
     @_builtins.property
     @pulumi.getter
-    def params(self) -> Optional[Sequence[_builtins.str]]:
+    def params(self) -> Optional[Sequence[outputs.WorkerScriptBindingOutboundParam]]:
         """
         Pass information from the Dispatch Worker to the Outbound Worker through the parameters.
         """
@@ -35596,11 +36039,38 @@ class WorkerScriptBindingOutbound(dict):
 
 
 @pulumi.output_type
-class WorkerScriptBindingOutboundWorker(dict):
-    def __init__(__self__, *, environment: Optional[_builtins.str] = ..., service: Optional[_builtins.str] = ...) -> None:
+class WorkerScriptBindingOutboundParam(dict):
+    def __init__(__self__, *, name: _builtins.str) -> None:
         """
+        :param _builtins.str name: Name of the parameter.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def name(self) -> _builtins.str:
+        """
+        Name of the parameter.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class WorkerScriptBindingOutboundWorker(dict):
+    def __init__(__self__, *, entrypoint: Optional[_builtins.str] = ..., environment: Optional[_builtins.str] = ..., service: Optional[_builtins.str] = ...) -> None:
+        """
+        :param _builtins.str entrypoint: Entrypoint to invoke on the outbound worker.
         :param _builtins.str environment: Environment of the outbound worker.
         :param _builtins.str service: Name of the outbound worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def entrypoint(self) -> Optional[_builtins.str]:
+        """
+        Entrypoint to invoke on the outbound worker.
         """
         ...
     
@@ -36184,12 +36654,14 @@ class WorkerScriptObservability(dict):
     def get(self, key: str, default=...) -> Any:
         ...
     
-    def __init__(__self__, *, enabled: _builtins.bool, head_sampling_rate: Optional[_builtins.float] = ..., issues: Optional[outputs.WorkerScriptObservabilityIssues] = ..., logs: Optional[outputs.WorkerScriptObservabilityLogs] = ..., traces: Optional[outputs.WorkerScriptObservabilityTraces] = ...) -> None:
+    def __init__(__self__, *, enabled: _builtins.bool, agents: Optional[outputs.WorkerScriptObservabilityAgents] = ..., head_sampling_rate: Optional[_builtins.float] = ..., issues: Optional[outputs.WorkerScriptObservabilityIssues] = ..., logs: Optional[outputs.WorkerScriptObservabilityLogs] = ..., redact_query_string: Optional[_builtins.bool] = ..., traces: Optional[outputs.WorkerScriptObservabilityTraces] = ...) -> None:
         """
         :param _builtins.bool enabled: Whether observability is enabled for the Worker.
+        :param 'WorkerScriptObservabilityAgentsArgs' agents: Agents observability settings for the Worker.
         :param _builtins.float head_sampling_rate: The sampling rate for incoming requests. From 0 to 1 (1 = 100%, 0.1 = 10%). Default is 1.
         :param 'WorkerScriptObservabilityIssuesArgs' issues: Real-time Issues settings for the Worker.
         :param 'WorkerScriptObservabilityLogsArgs' logs: Log settings for the Worker.
+        :param _builtins.bool redact_query_string: Whether query strings are removed from request URLs in logs and traces.
         :param 'WorkerScriptObservabilityTracesArgs' traces: Trace settings for the Worker.
         """
         ...
@@ -36199,6 +36671,14 @@ class WorkerScriptObservability(dict):
     def enabled(self) -> _builtins.bool:
         """
         Whether observability is enabled for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def agents(self) -> Optional[outputs.WorkerScriptObservabilityAgents]:
+        """
+        Agents observability settings for the Worker.
         """
         ...
     
@@ -36227,10 +36707,60 @@ class WorkerScriptObservability(dict):
         ...
     
     @_builtins.property
+    @pulumi.getter(name="redactQueryString")
+    def redact_query_string(self) -> Optional[_builtins.bool]:
+        """
+        Whether query strings are removed from request URLs in logs and traces.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter
     def traces(self) -> Optional[outputs.WorkerScriptObservabilityTraces]:
         """
         Trace settings for the Worker.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class WorkerScriptObservabilityAgents(dict):
+    def __getitem__(self, key: str) -> Any:
+        ...
+    
+    def get(self, key: str, default=...) -> Any:
+        ...
+    
+    def __init__(__self__, *, enabled: Optional[_builtins.bool] = ..., head_sampling_rate: Optional[_builtins.float] = ..., persist: Optional[_builtins.bool] = ...) -> None:
+        """
+        :param _builtins.bool enabled: Whether Agents observability is enabled for the Worker.
+        :param _builtins.float head_sampling_rate: The sampling rate for Agents observability. From 0 to 1 (1 = 100%, 0.1 = 10%). Defaults to the root head*sampling*rate.
+        :param _builtins.bool persist: Whether Agents observability data is persisted for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def enabled(self) -> Optional[_builtins.bool]:
+        """
+        Whether Agents observability is enabled for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="headSamplingRate")
+    def head_sampling_rate(self) -> Optional[_builtins.float]:
+        """
+        The sampling rate for Agents observability. From 0 to 1 (1 = 100%, 0.1 = 10%). Defaults to the root head*sampling*rate.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def persist(self) -> Optional[_builtins.bool]:
+        """
+        Whether Agents observability data is persisted for the Worker.
         """
         ...
     
@@ -36428,14 +36958,15 @@ class WorkerScriptPlacement(dict):
     
     def __init__(__self__, *, host: Optional[_builtins.str] = ..., hostname: Optional[_builtins.str] = ..., last_analyzed_at: Optional[_builtins.str] = ..., mode: Optional[_builtins.str] = ..., region: Optional[_builtins.str] = ..., status: Optional[_builtins.str] = ..., targets: Optional[Sequence[outputs.WorkerScriptPlacementTarget]] = ...) -> None:
         """
-        :param _builtins.str host: TCP host and port for targeted placement.
-        :param _builtins.str hostname: HTTP hostname for targeted placement.
+        :param _builtins.str host: Not supported: setting it fails validation. Use mode='targeted' and target = [{ host = "db.example.com:5432" }] instead.
+        :param _builtins.str hostname: Not supported: setting it fails validation. Use mode='targeted' and target = [{ hostname = "api.example.com" }] instead.
         :param _builtins.str last_analyzed_at: The last time the script was analyzed for [Smart Placement](https://developers.cloudflare.com/workers/configuration/smart-placement).
-        :param _builtins.str mode: Enables [Smart Placement](https://developers.cloudflare.com/workers/configuration/smart-placement).
-        :param _builtins.str region: Cloud region for targeted placement in format 'provider:region'.
+        :param _builtins.str mode: Placement mode. "smart" enables [Smart Placement](https://developers.cloudflare.com/workers/configuration/smart-placement). "targeted" runs the Worker near the one entry in target, which is required.
+               Available values: "smart", "targeted".
+        :param _builtins.str region: Not supported: setting it fails validation. Use mode='targeted' and target = [{ region = "aws:us-east-1" }] instead.
         :param _builtins.str status: Status of [Smart Placement](https://developers.cloudflare.com/workers/configuration/smart-placement).
-               Available values: "SUCCESS", "UNSUPPORTED_APPLICATION", "INSUFFICIENT_INVOCATIONS".
-        :param Sequence['WorkerScriptPlacementTargetArgs'] targets: Array of placement targets (currently limited to single target).
+               Available values: "SUCCESS", "UNSUPPORTED*APPLICATION", "INSUFFICIENT*INVOCATIONS".
+        :param Sequence['WorkerScriptPlacementTargetArgs'] targets: Array of placement targets (currently limited to single target). Requires mode='targeted'.
         """
         ...
     
@@ -36443,7 +36974,7 @@ class WorkerScriptPlacement(dict):
     @pulumi.getter
     def host(self) -> Optional[_builtins.str]:
         """
-        TCP host and port for targeted placement.
+        Not supported: setting it fails validation. Use mode='targeted' and target = [{ host = "db.example.com:5432" }] instead.
         """
         ...
     
@@ -36451,7 +36982,7 @@ class WorkerScriptPlacement(dict):
     @pulumi.getter
     def hostname(self) -> Optional[_builtins.str]:
         """
-        HTTP hostname for targeted placement.
+        Not supported: setting it fails validation. Use mode='targeted' and target = [{ hostname = "api.example.com" }] instead.
         """
         ...
     
@@ -36467,7 +36998,8 @@ class WorkerScriptPlacement(dict):
     @pulumi.getter
     def mode(self) -> Optional[_builtins.str]:
         """
-        Enables [Smart Placement](https://developers.cloudflare.com/workers/configuration/smart-placement).
+        Placement mode. "smart" enables [Smart Placement](https://developers.cloudflare.com/workers/configuration/smart-placement). "targeted" runs the Worker near the one entry in target, which is required.
+        Available values: "smart", "targeted".
         """
         ...
     
@@ -36475,7 +37007,7 @@ class WorkerScriptPlacement(dict):
     @pulumi.getter
     def region(self) -> Optional[_builtins.str]:
         """
-        Cloud region for targeted placement in format 'provider:region'.
+        Not supported: setting it fails validation. Use mode='targeted' and target = [{ region = "aws:us-east-1" }] instead.
         """
         ...
     
@@ -36484,7 +37016,7 @@ class WorkerScriptPlacement(dict):
     def status(self) -> Optional[_builtins.str]:
         """
         Status of [Smart Placement](https://developers.cloudflare.com/workers/configuration/smart-placement).
-        Available values: "SUCCESS", "UNSUPPORTED_APPLICATION", "INSUFFICIENT_INVOCATIONS".
+        Available values: "SUCCESS", "UNSUPPORTED*APPLICATION", "INSUFFICIENT*INVOCATIONS".
         """
         ...
     
@@ -36492,7 +37024,7 @@ class WorkerScriptPlacement(dict):
     @pulumi.getter
     def targets(self) -> Optional[Sequence[outputs.WorkerScriptPlacementTarget]]:
         """
-        Array of placement targets (currently limited to single target).
+        Array of placement targets (currently limited to single target). Requires mode='targeted'.
         """
         ...
     
@@ -38717,7 +39249,7 @@ class WorkersScriptBinding(dict):
         """
         :param _builtins.str name: A JavaScript variable name for the binding.
         :param _builtins.str type: The kind of resource that the binding provides.
-               Available values: "ai", "ai*search", "ai*search*namespace", "messaging", "analytics*engine", "artifacts", "assets", "browser", "d1", "data*blob", "dispatch*namespace", "durable*object*namespace", "hyperdrive", "inherit", "images", "json", "kv*namespace", "media", "mtls*certificate", "plain*text", "pipelines", "k2", "queue", "ratelimit", "r2*bucket", "secret*text", "send*email", "service", "text*blob", "vectorize", "version*metadata", "secrets*store*secret", "flagship", "secret*key", "workflow", "wasm*module", "vpc*service", "vpc*network".
+               Available values: "ai", "ai*search", "ai*search*namespace", "messaging", "analytics*engine", "artifacts", "assets", "browser", "d1", "data*blob", "dispatch*namespace", "durable*object*namespace", "hyperdrive", "inherit", "images", "json", "kv*namespace", "media", "mtls*certificate", "plain*text", "pipelines", "k2", "queue", "ratelimit", "r2*bucket", "secret*text", "send*email", "service", "text*blob", "vectorize", "version*metadata", "secrets*store*secret", "flagship", "secret*key", "workflow", "wasm*module", "vpc*service", "vpc*network", "worker_loader".
         :param _builtins.str algorithm: Algorithm-specific key parameters. [Learn more](https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/importKey#algorithm).
         :param Sequence[_builtins.str] allowed_destination_addresses: List of allowed destination addresses.
         :param Sequence[_builtins.str] allowed_sender_addresses: List of allowed sender addresses.
@@ -38778,7 +39310,7 @@ class WorkersScriptBinding(dict):
     def type(self) -> _builtins.str:
         """
         The kind of resource that the binding provides.
-        Available values: "ai", "ai*search", "ai*search*namespace", "messaging", "analytics*engine", "artifacts", "assets", "browser", "d1", "data*blob", "dispatch*namespace", "durable*object*namespace", "hyperdrive", "inherit", "images", "json", "kv*namespace", "media", "mtls*certificate", "plain*text", "pipelines", "k2", "queue", "ratelimit", "r2*bucket", "secret*text", "send*email", "service", "text*blob", "vectorize", "version*metadata", "secrets*store*secret", "flagship", "secret*key", "workflow", "wasm*module", "vpc*service", "vpc*network".
+        Available values: "ai", "ai*search", "ai*search*namespace", "messaging", "analytics*engine", "artifacts", "assets", "browser", "d1", "data*blob", "dispatch*namespace", "durable*object*namespace", "hyperdrive", "inherit", "images", "json", "kv*namespace", "media", "mtls*certificate", "plain*text", "pipelines", "k2", "queue", "ratelimit", "r2*bucket", "secret*text", "send*email", "service", "text*blob", "vectorize", "version*metadata", "secrets*store*secret", "flagship", "secret*key", "workflow", "wasm*module", "vpc*service", "vpc*network", "worker_loader".
         """
         ...
     
@@ -39124,16 +39656,16 @@ class WorkersScriptBinding(dict):
 
 @pulumi.output_type
 class WorkersScriptBindingOutbound(dict):
-    def __init__(__self__, *, params: Optional[Sequence[_builtins.str]] = ..., worker: Optional[outputs.WorkersScriptBindingOutboundWorker] = ...) -> None:
+    def __init__(__self__, *, params: Optional[Sequence[outputs.WorkersScriptBindingOutboundParam]] = ..., worker: Optional[outputs.WorkersScriptBindingOutboundWorker] = ...) -> None:
         """
-        :param Sequence[_builtins.str] params: Pass information from the Dispatch Worker to the Outbound Worker through the parameters.
+        :param Sequence['WorkersScriptBindingOutboundParamArgs'] params: Pass information from the Dispatch Worker to the Outbound Worker through the parameters.
         :param 'WorkersScriptBindingOutboundWorkerArgs' worker: Outbound worker.
         """
         ...
     
     @_builtins.property
     @pulumi.getter
-    def params(self) -> Optional[Sequence[_builtins.str]]:
+    def params(self) -> Optional[Sequence[outputs.WorkersScriptBindingOutboundParam]]:
         """
         Pass information from the Dispatch Worker to the Outbound Worker through the parameters.
         """
@@ -39150,11 +39682,38 @@ class WorkersScriptBindingOutbound(dict):
 
 
 @pulumi.output_type
-class WorkersScriptBindingOutboundWorker(dict):
-    def __init__(__self__, *, environment: Optional[_builtins.str] = ..., service: Optional[_builtins.str] = ...) -> None:
+class WorkersScriptBindingOutboundParam(dict):
+    def __init__(__self__, *, name: _builtins.str) -> None:
         """
+        :param _builtins.str name: Name of the parameter.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def name(self) -> _builtins.str:
+        """
+        Name of the parameter.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class WorkersScriptBindingOutboundWorker(dict):
+    def __init__(__self__, *, entrypoint: Optional[_builtins.str] = ..., environment: Optional[_builtins.str] = ..., service: Optional[_builtins.str] = ...) -> None:
+        """
+        :param _builtins.str entrypoint: Entrypoint to invoke on the outbound worker.
         :param _builtins.str environment: Environment of the outbound worker.
         :param _builtins.str service: Name of the outbound worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def entrypoint(self) -> Optional[_builtins.str]:
+        """
+        Entrypoint to invoke on the outbound worker.
         """
         ...
     
@@ -39738,12 +40297,14 @@ class WorkersScriptObservability(dict):
     def get(self, key: str, default=...) -> Any:
         ...
     
-    def __init__(__self__, *, enabled: _builtins.bool, head_sampling_rate: Optional[_builtins.float] = ..., issues: Optional[outputs.WorkersScriptObservabilityIssues] = ..., logs: Optional[outputs.WorkersScriptObservabilityLogs] = ..., traces: Optional[outputs.WorkersScriptObservabilityTraces] = ...) -> None:
+    def __init__(__self__, *, enabled: _builtins.bool, agents: Optional[outputs.WorkersScriptObservabilityAgents] = ..., head_sampling_rate: Optional[_builtins.float] = ..., issues: Optional[outputs.WorkersScriptObservabilityIssues] = ..., logs: Optional[outputs.WorkersScriptObservabilityLogs] = ..., redact_query_string: Optional[_builtins.bool] = ..., traces: Optional[outputs.WorkersScriptObservabilityTraces] = ...) -> None:
         """
         :param _builtins.bool enabled: Whether observability is enabled for the Worker.
+        :param 'WorkersScriptObservabilityAgentsArgs' agents: Agents observability settings for the Worker.
         :param _builtins.float head_sampling_rate: The sampling rate for incoming requests. From 0 to 1 (1 = 100%, 0.1 = 10%). Default is 1.
         :param 'WorkersScriptObservabilityIssuesArgs' issues: Real-time Issues settings for the Worker.
         :param 'WorkersScriptObservabilityLogsArgs' logs: Log settings for the Worker.
+        :param _builtins.bool redact_query_string: Whether query strings are removed from request URLs in logs and traces.
         :param 'WorkersScriptObservabilityTracesArgs' traces: Trace settings for the Worker.
         """
         ...
@@ -39753,6 +40314,14 @@ class WorkersScriptObservability(dict):
     def enabled(self) -> _builtins.bool:
         """
         Whether observability is enabled for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def agents(self) -> Optional[outputs.WorkersScriptObservabilityAgents]:
+        """
+        Agents observability settings for the Worker.
         """
         ...
     
@@ -39781,10 +40350,60 @@ class WorkersScriptObservability(dict):
         ...
     
     @_builtins.property
+    @pulumi.getter(name="redactQueryString")
+    def redact_query_string(self) -> Optional[_builtins.bool]:
+        """
+        Whether query strings are removed from request URLs in logs and traces.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter
     def traces(self) -> Optional[outputs.WorkersScriptObservabilityTraces]:
         """
         Trace settings for the Worker.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class WorkersScriptObservabilityAgents(dict):
+    def __getitem__(self, key: str) -> Any:
+        ...
+    
+    def get(self, key: str, default=...) -> Any:
+        ...
+    
+    def __init__(__self__, *, enabled: Optional[_builtins.bool] = ..., head_sampling_rate: Optional[_builtins.float] = ..., persist: Optional[_builtins.bool] = ...) -> None:
+        """
+        :param _builtins.bool enabled: Whether Agents observability is enabled for the Worker.
+        :param _builtins.float head_sampling_rate: The sampling rate for Agents observability. From 0 to 1 (1 = 100%, 0.1 = 10%). Defaults to the root head*sampling*rate.
+        :param _builtins.bool persist: Whether Agents observability data is persisted for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def enabled(self) -> Optional[_builtins.bool]:
+        """
+        Whether Agents observability is enabled for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="headSamplingRate")
+    def head_sampling_rate(self) -> Optional[_builtins.float]:
+        """
+        The sampling rate for Agents observability. From 0 to 1 (1 = 100%, 0.1 = 10%). Defaults to the root head*sampling*rate.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def persist(self) -> Optional[_builtins.bool]:
+        """
+        Whether Agents observability data is persisted for the Worker.
         """
         ...
     
@@ -39982,14 +40601,15 @@ class WorkersScriptPlacement(dict):
     
     def __init__(__self__, *, host: Optional[_builtins.str] = ..., hostname: Optional[_builtins.str] = ..., last_analyzed_at: Optional[_builtins.str] = ..., mode: Optional[_builtins.str] = ..., region: Optional[_builtins.str] = ..., status: Optional[_builtins.str] = ..., targets: Optional[Sequence[outputs.WorkersScriptPlacementTarget]] = ...) -> None:
         """
-        :param _builtins.str host: TCP host and port for targeted placement.
-        :param _builtins.str hostname: HTTP hostname for targeted placement.
+        :param _builtins.str host: Not supported: setting it fails validation. Use mode='targeted' and target = [{ host = "db.example.com:5432" }] instead.
+        :param _builtins.str hostname: Not supported: setting it fails validation. Use mode='targeted' and target = [{ hostname = "api.example.com" }] instead.
         :param _builtins.str last_analyzed_at: The last time the script was analyzed for [Smart Placement](https://developers.cloudflare.com/workers/configuration/smart-placement).
-        :param _builtins.str mode: Enables [Smart Placement](https://developers.cloudflare.com/workers/configuration/smart-placement).
-        :param _builtins.str region: Cloud region for targeted placement in format 'provider:region'.
+        :param _builtins.str mode: Placement mode. "smart" enables [Smart Placement](https://developers.cloudflare.com/workers/configuration/smart-placement). "targeted" runs the Worker near the one entry in target, which is required.
+               Available values: "smart", "targeted".
+        :param _builtins.str region: Not supported: setting it fails validation. Use mode='targeted' and target = [{ region = "aws:us-east-1" }] instead.
         :param _builtins.str status: Status of [Smart Placement](https://developers.cloudflare.com/workers/configuration/smart-placement).
-               Available values: "SUCCESS", "UNSUPPORTED_APPLICATION", "INSUFFICIENT_INVOCATIONS".
-        :param Sequence['WorkersScriptPlacementTargetArgs'] targets: Array of placement targets (currently limited to single target).
+               Available values: "SUCCESS", "UNSUPPORTED*APPLICATION", "INSUFFICIENT*INVOCATIONS".
+        :param Sequence['WorkersScriptPlacementTargetArgs'] targets: Array of placement targets (currently limited to single target). Requires mode='targeted'.
         """
         ...
     
@@ -39997,7 +40617,7 @@ class WorkersScriptPlacement(dict):
     @pulumi.getter
     def host(self) -> Optional[_builtins.str]:
         """
-        TCP host and port for targeted placement.
+        Not supported: setting it fails validation. Use mode='targeted' and target = [{ host = "db.example.com:5432" }] instead.
         """
         ...
     
@@ -40005,7 +40625,7 @@ class WorkersScriptPlacement(dict):
     @pulumi.getter
     def hostname(self) -> Optional[_builtins.str]:
         """
-        HTTP hostname for targeted placement.
+        Not supported: setting it fails validation. Use mode='targeted' and target = [{ hostname = "api.example.com" }] instead.
         """
         ...
     
@@ -40021,7 +40641,8 @@ class WorkersScriptPlacement(dict):
     @pulumi.getter
     def mode(self) -> Optional[_builtins.str]:
         """
-        Enables [Smart Placement](https://developers.cloudflare.com/workers/configuration/smart-placement).
+        Placement mode. "smart" enables [Smart Placement](https://developers.cloudflare.com/workers/configuration/smart-placement). "targeted" runs the Worker near the one entry in target, which is required.
+        Available values: "smart", "targeted".
         """
         ...
     
@@ -40029,7 +40650,7 @@ class WorkersScriptPlacement(dict):
     @pulumi.getter
     def region(self) -> Optional[_builtins.str]:
         """
-        Cloud region for targeted placement in format 'provider:region'.
+        Not supported: setting it fails validation. Use mode='targeted' and target = [{ region = "aws:us-east-1" }] instead.
         """
         ...
     
@@ -40038,7 +40659,7 @@ class WorkersScriptPlacement(dict):
     def status(self) -> Optional[_builtins.str]:
         """
         Status of [Smart Placement](https://developers.cloudflare.com/workers/configuration/smart-placement).
-        Available values: "SUCCESS", "UNSUPPORTED_APPLICATION", "INSUFFICIENT_INVOCATIONS".
+        Available values: "SUCCESS", "UNSUPPORTED*APPLICATION", "INSUFFICIENT*INVOCATIONS".
         """
         ...
     
@@ -40046,7 +40667,7 @@ class WorkersScriptPlacement(dict):
     @pulumi.getter
     def targets(self) -> Optional[Sequence[outputs.WorkersScriptPlacementTarget]]:
         """
-        Array of placement targets (currently limited to single target).
+        Array of placement targets (currently limited to single target). Requires mode='targeted'.
         """
         ...
     
@@ -40709,13 +41330,14 @@ class ZeroTrustAccessApplicationDestination(dict):
     def get(self, key: str, default=...) -> Any:
         ...
     
-    def __init__(__self__, *, cidr: Optional[_builtins.str] = ..., hostname: Optional[_builtins.str] = ..., l4_protocol: Optional[_builtins.str] = ..., mcp_server_id: Optional[_builtins.str] = ..., port_range: Optional[_builtins.str] = ..., type: Optional[_builtins.str] = ..., uri: Optional[_builtins.str] = ..., vnet_id: Optional[_builtins.str] = ..., worker_id: Optional[_builtins.str] = ...) -> None:
+    def __init__(__self__, *, cidr: Optional[_builtins.str] = ..., hostname: Optional[_builtins.str] = ..., l4_protocol: Optional[_builtins.str] = ..., mcp_server_id: Optional[_builtins.str] = ..., overrides: Optional[Sequence[outputs.ZeroTrustAccessApplicationDestinationOverride]] = ..., port_range: Optional[_builtins.str] = ..., type: Optional[_builtins.str] = ..., uri: Optional[_builtins.str] = ..., vnet_id: Optional[_builtins.str] = ..., worker_id: Optional[_builtins.str] = ...) -> None:
         """
         :param _builtins.str cidr: The CIDR range of the destination. Single IPs will be computed as /32.
         :param _builtins.str hostname: The hostname of the destination. Matches a valid SNI served by an HTTPS origin.
         :param _builtins.str l4_protocol: The L4 protocol of the destination. When omitted, both UDP and TCP traffic will match.
                Available values: "tcp", "udp".
         :param _builtins.str mcp_server_id: A MCP server id configured in ai-controls. Access will secure the MCP server if accessed through a MCP portal.
+        :param Sequence['ZeroTrustAccessApplicationDestinationOverrideArgs'] overrides: Rules that override how Access handles requests to this destination. Each rule can make a matching path public, bypassing Access authentication. Overrides are supported for public destinations and Worker destinations.
         :param _builtins.str port_range: The port range of the destination. Can be a single port or a range of ports. When omitted, all ports will match.
         :param _builtins.str type: Available values: "public", "private", "via*mcp*server*portal", "worker", "preview*worker", "all*workers", "all*preview_workers".
         :param _builtins.str uri: The URI of the destination. Public destinations' URIs can include a domain and path with [wildcards](https://developers.cloudflare.com/cloudflare-one/policies/access/app-paths/).
@@ -40758,6 +41380,14 @@ class ZeroTrustAccessApplicationDestination(dict):
         ...
     
     @_builtins.property
+    @pulumi.getter
+    def overrides(self) -> Optional[Sequence[outputs.ZeroTrustAccessApplicationDestinationOverride]]:
+        """
+        Rules that override how Access handles requests to this destination. Each rule can make a matching path public, bypassing Access authentication. Overrides are supported for public destinations and Worker destinations.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="portRange")
     def port_range(self) -> Optional[_builtins.str]:
         """
@@ -40794,6 +41424,41 @@ class ZeroTrustAccessApplicationDestination(dict):
     def worker_id(self) -> Optional[_builtins.str]:
         """
         The ID of the Cloudflare Worker to protect with Access. Required when type is `worker` or `preview_worker`.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class ZeroTrustAccessApplicationDestinationOverride(dict):
+    def __getitem__(self, key: str) -> Any:
+        ...
+    
+    def get(self, key: str, default=...) -> Any:
+        ...
+    
+    def __init__(__self__, *, behavior: _builtins.str, path_pattern: _builtins.str) -> None:
+        """
+        :param _builtins.str behavior: The behavior to apply to matching requests.
+               Available value: "public".
+        :param _builtins.str path_pattern: The request path pattern to match. Wildcards (`*`) are supported, but each path segment may have at most one wildcard. Unlike the `uri` in public destinations, override path patterns do not implicitly cover subpaths; to do that, use a wildcard.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def behavior(self) -> _builtins.str:
+        """
+        The behavior to apply to matching requests.
+        Available value: "public".
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="pathPattern")
+    def path_pattern(self) -> _builtins.str:
+        """
+        The request path pattern to match. Wildcards (`*`) are supported, but each path segment may have at most one wildcard. Unlike the `uri` in public destinations, override path patterns do not implicitly cover subpaths; to do that, use a wildcard.
         """
         ...
     
@@ -41064,7 +41729,7 @@ class ZeroTrustAccessApplicationPolicy(dict):
     def get(self, key: str, default=...) -> Any:
         ...
     
-    def __init__(__self__, *, connection_rules: Optional[outputs.ZeroTrustAccessApplicationPolicyConnectionRules] = ..., decision: Optional[_builtins.str] = ..., excludes: Optional[Sequence[outputs.ZeroTrustAccessApplicationPolicyExclude]] = ..., id: Optional[_builtins.str] = ..., includes: Optional[Sequence[outputs.ZeroTrustAccessApplicationPolicyInclude]] = ..., mfa_config: Optional[outputs.ZeroTrustAccessApplicationPolicyMfaConfig] = ..., name: Optional[_builtins.str] = ..., precedence: Optional[_builtins.int] = ..., requires: Optional[Sequence[outputs.ZeroTrustAccessApplicationPolicyRequire]] = ...) -> None:
+    def __init__(__self__, *, connection_rules: Optional[outputs.ZeroTrustAccessApplicationPolicyConnectionRules] = ..., decision: Optional[_builtins.str] = ..., excludes: Optional[Sequence[outputs.ZeroTrustAccessApplicationPolicyExclude]] = ..., id: Optional[_builtins.str] = ..., includes: Optional[Sequence[outputs.ZeroTrustAccessApplicationPolicyInclude]] = ..., mfa_config: Optional[outputs.ZeroTrustAccessApplicationPolicyMfaConfig] = ..., name: Optional[_builtins.str] = ..., precedence: Optional[_builtins.int] = ..., requires: Optional[Sequence[outputs.ZeroTrustAccessApplicationPolicyRequire]] = ..., session_duration: Optional[_builtins.str] = ...) -> None:
         """
         :param 'ZeroTrustAccessApplicationPolicyConnectionRulesArgs' connection_rules: The rules that define how users may connect to the targets secured by your application.
         :param _builtins.str decision: The action Access will take if a user matches this policy. Infrastructure application policies can only use the Allow action.
@@ -41076,6 +41741,7 @@ class ZeroTrustAccessApplicationPolicy(dict):
         :param _builtins.str name: The name of the Access policy.
         :param _builtins.int precedence: The order of execution for this policy. Must be unique for each policy within an app.
         :param Sequence['ZeroTrustAccessApplicationPolicyRequireArgs'] requires: Rules evaluated with an AND logical operator. To match the policy, a user must meet all of the Require rules.
+        :param _builtins.str session_duration: The amount of time that tokens issued for the application will be valid. Must be in the format `300ms` or `2h45m`. Valid time units are: ns, us (or µs), ms, s, m, h. Takes precedence over the application's `session_duration`. Only for policies created in the application (with `include`), and not supported by infrastructure applications.
         """
         ...
     
@@ -41149,6 +41815,14 @@ class ZeroTrustAccessApplicationPolicy(dict):
     def requires(self) -> Optional[Sequence[outputs.ZeroTrustAccessApplicationPolicyRequire]]:
         """
         Rules evaluated with an AND logical operator. To match the policy, a user must meet all of the Require rules.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="sessionDuration")
+    def session_duration(self) -> Optional[_builtins.str]:
+        """
+        The amount of time that tokens issued for the application will be valid. Must be in the format `300ms` or `2h45m`. Valid time units are: ns, us (or µs), ms, s, m, h. Takes precedence over the application's `session_duration`. Only for policies created in the application (with `include`), and not supported by infrastructure applications.
         """
         ...
     
@@ -46977,7 +47651,7 @@ class ZeroTrustAccessIdentityProviderConfig(dict):
     def get(self, key: str, default=...) -> Any:
         ...
     
-    def __init__(__self__, *, apps_domain: Optional[_builtins.str] = ..., attributes: Optional[Sequence[_builtins.str]] = ..., auth_url: Optional[_builtins.str] = ..., authorization_server_id: Optional[_builtins.str] = ..., centrify_account: Optional[_builtins.str] = ..., centrify_app_id: Optional[_builtins.str] = ..., certs_url: Optional[_builtins.str] = ..., claims: Optional[Sequence[_builtins.str]] = ..., client_id: Optional[_builtins.str] = ..., client_secret: Optional[_builtins.str] = ..., conditional_access_enabled: Optional[_builtins.bool] = ..., directory_id: Optional[_builtins.str] = ..., email_attribute_name: Optional[_builtins.str] = ..., email_claim_name: Optional[_builtins.str] = ..., enable_encryption: Optional[_builtins.bool] = ..., force_authn: Optional[_builtins.bool] = ..., header_attributes: Optional[Sequence[outputs.ZeroTrustAccessIdentityProviderConfigHeaderAttribute]] = ..., idp_public_certs: Optional[Sequence[_builtins.str]] = ..., issuer_url: Optional[_builtins.str] = ..., login_page_auto_prompt: Optional[_builtins.bool] = ..., max_sso_url_length: Optional[_builtins.int] = ..., okta_account: Optional[_builtins.str] = ..., onelogin_account: Optional[_builtins.str] = ..., ping_env_id: Optional[_builtins.str] = ..., pkce_enabled: Optional[_builtins.bool] = ..., prompt: Optional[_builtins.str] = ..., redirect_url: Optional[_builtins.str] = ..., restrict_to_account_members: Optional[_builtins.bool] = ..., scopes: Optional[Sequence[_builtins.str]] = ..., sign_request: Optional[_builtins.bool] = ..., sso_target_url: Optional[_builtins.str] = ..., support_groups: Optional[_builtins.bool] = ..., token_url: Optional[_builtins.str] = ..., use_login_hint: Optional[_builtins.bool] = ...) -> None:
+    def __init__(__self__, *, apps_domain: Optional[_builtins.str] = ..., attributes: Optional[Sequence[_builtins.str]] = ..., auth_url: Optional[_builtins.str] = ..., authorization_server_id: Optional[_builtins.str] = ..., centrify_account: Optional[_builtins.str] = ..., centrify_app_id: Optional[_builtins.str] = ..., certs_url: Optional[_builtins.str] = ..., claims: Optional[Sequence[_builtins.str]] = ..., client_id: Optional[_builtins.str] = ..., client_secret: Optional[_builtins.str] = ..., conditional_access_enabled: Optional[_builtins.bool] = ..., directory_id: Optional[_builtins.str] = ..., email_attribute_name: Optional[_builtins.str] = ..., email_claim_name: Optional[_builtins.str] = ..., enable_encryption: Optional[_builtins.bool] = ..., force_authn: Optional[_builtins.bool] = ..., header_attributes: Optional[Sequence[outputs.ZeroTrustAccessIdentityProviderConfigHeaderAttribute]] = ..., idp_public_certs: Optional[Sequence[_builtins.str]] = ..., issuer_url: Optional[_builtins.str] = ..., login_page_auto_prompt: Optional[_builtins.bool] = ..., max_sso_url_length: Optional[_builtins.int] = ..., metadata_url: Optional[_builtins.str] = ..., okta_account: Optional[_builtins.str] = ..., onelogin_account: Optional[_builtins.str] = ..., ping_env_id: Optional[_builtins.str] = ..., pkce_enabled: Optional[_builtins.bool] = ..., prompt: Optional[_builtins.str] = ..., redirect_url: Optional[_builtins.str] = ..., restrict_to_account_members: Optional[_builtins.bool] = ..., scopes: Optional[Sequence[_builtins.str]] = ..., sign_request: Optional[_builtins.bool] = ..., sso_target_url: Optional[_builtins.str] = ..., support_groups: Optional[_builtins.bool] = ..., token_url: Optional[_builtins.str] = ..., use_login_hint: Optional[_builtins.bool] = ...) -> None:
         """
         :param _builtins.str apps_domain: Your companies TLD
         :param Sequence[_builtins.str] attributes: A list of SAML attribute names that will be added to your signed JWT token and can be used in SAML policy rules.
@@ -47006,7 +47680,7 @@ class ZeroTrustAccessIdentityProviderConfig(dict):
                Note: Requires `saml_certificate_set_id` to be set when `true`.
         :param _builtins.bool force_authn: Asks the IdP to reauthenticate the user for each SAML authentication request.
         :param Sequence['ZeroTrustAccessIdentityProviderConfigHeaderAttributeArgs'] header_attributes: Add a list of attribute names that will be returned in the response header from the Access callback.
-        :param Sequence[_builtins.str] idp_public_certs: X509 certificate to verify the signature in the SAML authentication response
+        :param Sequence[_builtins.str] idp_public_certs: X509 certificate to verify the signature in the SAML authentication response. Mutually exclusive with `metadata_url`.
         :param _builtins.str issuer_url: The issuer URL from the Duo Generic OIDC Relying Party metadata.
                
                IdP Entity ID or Issuer URL
@@ -47015,6 +47689,7 @@ class ZeroTrustAccessIdentityProviderConfig(dict):
                When the constructed SSO URL would exceed this length, the RelayState
                is stored server-side and a short nonce is passed to the IdP instead.
                Set this if your IdP enforces a URL length limit.
+        :param _builtins.str metadata_url: HTTPS URL of the IdP's SAML metadata document from which Access reads the signing certificates used to verify SAML authentication responses. Mutually exclusive with `idp_public_certs`.
         :param _builtins.str okta_account: Your okta account url
         :param _builtins.str onelogin_account: Your OneLogin account url
         :param _builtins.str ping_env_id: Your PingOne environment identifier
@@ -47183,7 +47858,7 @@ class ZeroTrustAccessIdentityProviderConfig(dict):
     @pulumi.getter(name="idpPublicCerts")
     def idp_public_certs(self) -> Optional[Sequence[_builtins.str]]:
         """
-        X509 certificate to verify the signature in the SAML authentication response
+        X509 certificate to verify the signature in the SAML authentication response. Mutually exclusive with `metadata_url`.
         """
         ...
     
@@ -47213,6 +47888,14 @@ class ZeroTrustAccessIdentityProviderConfig(dict):
         When the constructed SSO URL would exceed this length, the RelayState
         is stored server-side and a short nonce is passed to the IdP instead.
         Set this if your IdP enforces a URL length limit.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="metadataUrl")
+    def metadata_url(self) -> Optional[_builtins.str]:
+        """
+        HTTPS URL of the IdP's SAML metadata document from which Access reads the signing certificates used to verify SAML authentication responses. Mutually exclusive with `idp_public_certs`.
         """
         ...
     
@@ -51300,8 +51983,8 @@ class ZeroTrustDeviceCustomProfileLocalDomainFallbackDomain(dict):
     def __init__(__self__, *, suffix: _builtins.str, description: Optional[_builtins.str] = ..., dns_servers: Optional[Sequence[_builtins.str]] = ...) -> None:
         """
         :param _builtins.str suffix: The domain suffix to match when resolving locally.
-        :param _builtins.str description: A description of the fallback domain, displayed in the client UI.
-        :param Sequence[_builtins.str] dns_servers: A list of IP addresses to handle domain resolution.
+        :param _builtins.str description: A description of the fallback domain, displayed in the client UI. Null is treated as an empty description.
+        :param Sequence[_builtins.str] dns_servers: A list of IP addresses to handle domain resolution. Null is treated as an empty list.
         """
         ...
     
@@ -51317,7 +52000,7 @@ class ZeroTrustDeviceCustomProfileLocalDomainFallbackDomain(dict):
     @pulumi.getter
     def description(self) -> Optional[_builtins.str]:
         """
-        A description of the fallback domain, displayed in the client UI.
+        A description of the fallback domain, displayed in the client UI. Null is treated as an empty description.
         """
         ...
     
@@ -51325,7 +52008,7 @@ class ZeroTrustDeviceCustomProfileLocalDomainFallbackDomain(dict):
     @pulumi.getter(name="dnsServers")
     def dns_servers(self) -> Optional[Sequence[_builtins.str]]:
         """
-        A list of IP addresses to handle domain resolution.
+        A list of IP addresses to handle domain resolution. Null is treated as an empty list.
         """
         ...
     
@@ -51633,8 +52316,8 @@ class ZeroTrustDeviceDefaultProfileLocalDomainFallbackDomain(dict):
     def __init__(__self__, *, suffix: _builtins.str, description: Optional[_builtins.str] = ..., dns_servers: Optional[Sequence[_builtins.str]] = ...) -> None:
         """
         :param _builtins.str suffix: The domain suffix to match when resolving locally.
-        :param _builtins.str description: A description of the fallback domain, displayed in the client UI.
-        :param Sequence[_builtins.str] dns_servers: A list of IP addresses to handle domain resolution.
+        :param _builtins.str description: A description of the fallback domain, displayed in the client UI. Null is treated as an empty description.
+        :param Sequence[_builtins.str] dns_servers: A list of IP addresses to handle domain resolution. Null is treated as an empty list.
         """
         ...
     
@@ -51650,7 +52333,7 @@ class ZeroTrustDeviceDefaultProfileLocalDomainFallbackDomain(dict):
     @pulumi.getter
     def description(self) -> Optional[_builtins.str]:
         """
-        A description of the fallback domain, displayed in the client UI.
+        A description of the fallback domain, displayed in the client UI. Null is treated as an empty description.
         """
         ...
     
@@ -51658,7 +52341,7 @@ class ZeroTrustDeviceDefaultProfileLocalDomainFallbackDomain(dict):
     @pulumi.getter(name="dnsServers")
     def dns_servers(self) -> Optional[Sequence[_builtins.str]]:
         """
-        A list of IP addresses to handle domain resolution.
+        A list of IP addresses to handle domain resolution. Null is treated as an empty list.
         """
         ...
     
@@ -51693,7 +52376,7 @@ class ZeroTrustDeviceDefaultProfileServiceModeV2(dict):
 
 @pulumi.output_type
 class ZeroTrustDeviceDefaultProfileVirtualNetworks(dict):
-    def __init__(__self__, *, alloweds: Sequence[_builtins.str], default: _builtins.str) -> None:
+    def __init__(__self__, *, alloweds: Optional[Sequence[_builtins.str]] = ..., default: Optional[_builtins.str] = ...) -> None:
         """
         :param Sequence[_builtins.str] alloweds: List of virtual network IDs the device is allowed to access. When virtual_networks is set, at least one entry is required.
         :param _builtins.str default: The default virtual network ID. Must be included in the `allowed` list.
@@ -51702,7 +52385,7 @@ class ZeroTrustDeviceDefaultProfileVirtualNetworks(dict):
     
     @_builtins.property
     @pulumi.getter
-    def alloweds(self) -> Sequence[_builtins.str]:
+    def alloweds(self) -> Optional[Sequence[_builtins.str]]:
         """
         List of virtual network IDs the device is allowed to access. When virtual_networks is set, at least one entry is required.
         """
@@ -51710,7 +52393,7 @@ class ZeroTrustDeviceDefaultProfileVirtualNetworks(dict):
     
     @_builtins.property
     @pulumi.getter
-    def default(self) -> _builtins.str:
+    def default(self) -> Optional[_builtins.str]:
         """
         The default virtual network ID. Must be included in the `allowed` list.
         """
@@ -51956,7 +52639,7 @@ class ZeroTrustDevicePostureRuleInput(dict):
         :param _builtins.bool check_private_key: Confirm the certificate was not imported from another device. We recommend keeping this enabled unless the certificate was deployed without a private key.
         :param _builtins.str cn: Common Name that is protected by the certificate.
         :param _builtins.str compliance_status: Compliance Status.
-               Available values: "compliant", "noncompliant", "unknown", "notapplicable", "ingraceperiod", "error".
+               Available values: "compliant", "noncompliant", "unknown", "notapplicable", "ingraceperiod", "error", "conflict", "configmanager".
         :param _builtins.str connection_id: Posture Integration ID.
         :param _builtins.str count_operator: Count Operator.
                Available values: "<", "<=", ">", ">=", "==".
@@ -52065,7 +52748,7 @@ class ZeroTrustDevicePostureRuleInput(dict):
     def compliance_status(self) -> Optional[_builtins.str]:
         """
         Compliance Status.
-        Available values: "compliant", "noncompliant", "unknown", "notapplicable", "ingraceperiod", "error".
+        Available values: "compliant", "noncompliant", "unknown", "notapplicable", "ingraceperiod", "error", "conflict", "configmanager".
         """
         ...
     
@@ -54117,7 +54800,7 @@ class ZeroTrustGatewayPolicyExpiration(dict):
     
     def __init__(__self__, *, expires_at: _builtins.str, duration: Optional[_builtins.int] = ..., expired: Optional[_builtins.bool] = ...) -> None:
         """
-        :param _builtins.str expires_at: Show the timestamp when the policy expires and stops applying.  The value must follow RFC 3339 and include a UTC offset.  The system accepts non-zero offsets but converts them to the equivalent UTC+00:00  value and returns timestamps with a trailing Z. Expiration policies ignore client  timezones and expire globally at the specified expires_at time.
+        :param _builtins.str expires_at: Show the timestamp when the policy expires and stops applying. The value must follow RFC 3339 and include a UTC offset. The system accepts non-zero offsets but converts them to the equivalent UTC+00:00 value and returns timestamps with a trailing Z. Expiration policies ignore client timezones and expire globally at the specified expires_at time.
         :param _builtins.int duration: Defines the default duration a policy active in minutes. Must set in order to use the `reset_expiration` endpoint on this rule.
         :param _builtins.bool expired: Indicates whether the policy is expired.
         """
@@ -54127,7 +54810,7 @@ class ZeroTrustGatewayPolicyExpiration(dict):
     @pulumi.getter(name="expiresAt")
     def expires_at(self) -> _builtins.str:
         """
-        Show the timestamp when the policy expires and stops applying.  The value must follow RFC 3339 and include a UTC offset.  The system accepts non-zero offsets but converts them to the equivalent UTC+00:00  value and returns timestamps with a trailing Z. Expiration policies ignore client  timezones and expire globally at the specified expires_at time.
+        Show the timestamp when the policy expires and stops applying. The value must follow RFC 3339 and include a UTC offset. The system accepts non-zero offsets but converts them to the equivalent UTC+00:00 value and returns timestamps with a trailing Z. Expiration policies ignore client timezones and expire globally at the specified expires_at time.
         """
         ...
     
@@ -55137,7 +55820,7 @@ class ZeroTrustGatewaySettingsSettings(dict):
     def get(self, key: str, default=...) -> Any:
         ...
     
-    def __init__(__self__, *, activity_log: Optional[outputs.ZeroTrustGatewaySettingsSettingsActivityLog] = ..., antivirus: Optional[outputs.ZeroTrustGatewaySettingsSettingsAntivirus] = ..., block_page: Optional[outputs.ZeroTrustGatewaySettingsSettingsBlockPage] = ..., body_scanning: Optional[outputs.ZeroTrustGatewaySettingsSettingsBodyScanning] = ..., browser_isolation: Optional[outputs.ZeroTrustGatewaySettingsSettingsBrowserIsolation] = ..., certificate: Optional[outputs.ZeroTrustGatewaySettingsSettingsCertificate] = ..., custom_certificate: Optional[outputs.ZeroTrustGatewaySettingsSettingsCustomCertificate] = ..., extended_email_matching: Optional[outputs.ZeroTrustGatewaySettingsSettingsExtendedEmailMatching] = ..., fips: Optional[outputs.ZeroTrustGatewaySettingsSettingsFips] = ..., host_selector: Optional[outputs.ZeroTrustGatewaySettingsSettingsHostSelector] = ..., inspection: Optional[outputs.ZeroTrustGatewaySettingsSettingsInspection] = ..., max_ttl_secs: Optional[_builtins.int] = ..., protocol_detection: Optional[outputs.ZeroTrustGatewaySettingsSettingsProtocolDetection] = ..., sandbox: Optional[outputs.ZeroTrustGatewaySettingsSettingsSandbox] = ..., tls_decrypt: Optional[outputs.ZeroTrustGatewaySettingsSettingsTlsDecrypt] = ...) -> None:
+    def __init__(__self__, *, activity_log: Optional[outputs.ZeroTrustGatewaySettingsSettingsActivityLog] = ..., antivirus: Optional[outputs.ZeroTrustGatewaySettingsSettingsAntivirus] = ..., block_page: Optional[outputs.ZeroTrustGatewaySettingsSettingsBlockPage] = ..., body_scanning: Optional[outputs.ZeroTrustGatewaySettingsSettingsBodyScanning] = ..., browser_isolation: Optional[outputs.ZeroTrustGatewaySettingsSettingsBrowserIsolation] = ..., certificate: Optional[outputs.ZeroTrustGatewaySettingsSettingsCertificate] = ..., custom_certificate: Optional[outputs.ZeroTrustGatewaySettingsSettingsCustomCertificate] = ..., extended_email_matching: Optional[outputs.ZeroTrustGatewaySettingsSettingsExtendedEmailMatching] = ..., fips: Optional[outputs.ZeroTrustGatewaySettingsSettingsFips] = ..., host_selector: Optional[outputs.ZeroTrustGatewaySettingsSettingsHostSelector] = ..., inspection: Optional[outputs.ZeroTrustGatewaySettingsSettingsInspection] = ..., max_ttl_secs: Optional[_builtins.int] = ..., protocol_detection: Optional[outputs.ZeroTrustGatewaySettingsSettingsProtocolDetection] = ..., regions: Optional[Mapping[str, outputs.ZeroTrustGatewaySettingsSettingsRegions]] = ..., sandbox: Optional[outputs.ZeroTrustGatewaySettingsSettingsSandbox] = ..., tls_decrypt: Optional[outputs.ZeroTrustGatewaySettingsSettingsTlsDecrypt] = ...) -> None:
         """
         :param 'ZeroTrustGatewaySettingsSettingsActivityLogArgs' activity_log: Specify activity log settings.
         :param 'ZeroTrustGatewaySettingsSettingsAntivirusArgs' antivirus: Specify anti-virus settings.
@@ -55152,6 +55835,7 @@ class ZeroTrustGatewaySettingsSettings(dict):
         :param 'ZeroTrustGatewaySettingsSettingsInspectionArgs' inspection: Define the proxy inspection mode.
         :param _builtins.int max_ttl_secs: Account-level cap on DNS response TTLs, in seconds. Gateway rewrites DNS responses so returned record TTLs do not exceed this value. Null means no cap. Each DNS location can inherit, override, or disable it through the location `max_ttl` setting.
         :param 'ZeroTrustGatewaySettingsSettingsProtocolDetectionArgs' protocol_detection: Specify whether to detect protocols from the initial bytes of client traffic.
+        :param Mapping[str, 'ZeroTrustGatewaySettingsSettingsRegionsArgs'] regions: Specify per-region TLS interception and certificate settings for Gateway, keyed by Data Localization Suite region key. Relies on the Zero Trust account region setting  (`GET`/`PUT /accounts/{account_id}/zerotrust/region`) - the account must select a region before Gateway applies these settings for it.
         :param 'ZeroTrustGatewaySettingsSettingsSandboxArgs' sandbox: Specify whether to enable the sandbox.
         :param 'ZeroTrustGatewaySettingsSettingsTlsDecryptArgs' tls_decrypt: Specify whether to inspect encrypted HTTP traffic.
         """
@@ -55259,6 +55943,14 @@ class ZeroTrustGatewaySettingsSettings(dict):
     def protocol_detection(self) -> Optional[outputs.ZeroTrustGatewaySettingsSettingsProtocolDetection]:
         """
         Specify whether to detect protocols from the initial bytes of client traffic.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def regions(self) -> Optional[Mapping[str, outputs.ZeroTrustGatewaySettingsSettingsRegions]]:
+        """
+        Specify per-region TLS interception and certificate settings for Gateway, keyed by Data Localization Suite region key. Relies on the Zero Trust account region setting  (`GET`/`PUT /accounts/{account_id}/zerotrust/region`) - the account must select a region before Gateway applies these settings for it.
         """
         ...
     
@@ -55767,7 +56459,7 @@ class ZeroTrustGatewaySettingsSettingsHostSelector(dict):
 class ZeroTrustGatewaySettingsSettingsInspection(dict):
     def __init__(__self__, *, mode: Optional[_builtins.str] = ...) -> None:
         """
-        :param _builtins.str mode: Define the proxy inspection mode.   1. static: Gateway applies static inspection to HTTP on TCP(80). With TLS decryption on, Gateway inspects HTTPS traffic on TCP(443) and UDP(443).   2. dynamic: Gateway applies protocol detection to inspect HTTP and HTTPS traffic on any port. TLS decryption must remain on to inspect HTTPS traffic.
+        :param _builtins.str mode: Define the proxy inspection mode. 1. static: Gateway applies static inspection to HTTP on TCP(80). With TLS decryption on, Gateway inspects HTTPS traffic on TCP(443) and UDP(443). 2. dynamic: Gateway applies protocol detection to inspect HTTP and HTTPS traffic on any port. TLS decryption must remain on to inspect HTTPS traffic.
                Available values: "static", "dynamic".
         """
         ...
@@ -55776,7 +56468,7 @@ class ZeroTrustGatewaySettingsSettingsInspection(dict):
     @pulumi.getter
     def mode(self) -> Optional[_builtins.str]:
         """
-        Define the proxy inspection mode.   1. static: Gateway applies static inspection to HTTP on TCP(80). With TLS decryption on, Gateway inspects HTTPS traffic on TCP(443) and UDP(443).   2. dynamic: Gateway applies protocol detection to inspect HTTP and HTTPS traffic on any port. TLS decryption must remain on to inspect HTTPS traffic.
+        Define the proxy inspection mode. 1. static: Gateway applies static inspection to HTTP on TCP(80). With TLS decryption on, Gateway inspects HTTPS traffic on TCP(443) and UDP(443). 2. dynamic: Gateway applies protocol detection to inspect HTTP and HTTPS traffic on any port. TLS decryption must remain on to inspect HTTPS traffic.
         Available values: "static", "dynamic".
         """
         ...
@@ -55796,6 +56488,75 @@ class ZeroTrustGatewaySettingsSettingsProtocolDetection(dict):
     def enabled(self) -> Optional[_builtins.bool]:
         """
         Specify whether to detect protocols from the initial bytes of client traffic.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class ZeroTrustGatewaySettingsSettingsRegions(dict):
+    def __getitem__(self, key: str) -> Any:
+        ...
+    
+    def get(self, key: str, default=...) -> Any:
+        ...
+    
+    def __init__(__self__, *, certificate: Optional[outputs.ZeroTrustGatewaySettingsSettingsRegionsCertificate] = ..., tls_decrypt: Optional[outputs.ZeroTrustGatewaySettingsSettingsRegionsTlsDecrypt] = ...) -> None:
+        """
+        :param 'ZeroTrustGatewaySettingsSettingsRegionsCertificateArgs' certificate: Specify certificate settings for Gateway TLS interception. If unset, the Cloudflare Root CA handles interception.
+        :param 'ZeroTrustGatewaySettingsSettingsRegionsTlsDecryptArgs' tls_decrypt: Specify whether to inspect encrypted HTTP traffic.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def certificate(self) -> Optional[outputs.ZeroTrustGatewaySettingsSettingsRegionsCertificate]:
+        """
+        Specify certificate settings for Gateway TLS interception. If unset, the Cloudflare Root CA handles interception.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="tlsDecrypt")
+    def tls_decrypt(self) -> Optional[outputs.ZeroTrustGatewaySettingsSettingsRegionsTlsDecrypt]:
+        """
+        Specify whether to inspect encrypted HTTP traffic.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class ZeroTrustGatewaySettingsSettingsRegionsCertificate(dict):
+    def __init__(__self__, *, id: _builtins.str) -> None:
+        """
+        :param _builtins.str id: Specify the UUID of the certificate used for interception. Ensure the certificate is available at the edge(previously called 'active'). A nil UUID directs Cloudflare to use the Root CA.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def id(self) -> _builtins.str:
+        """
+        Specify the UUID of the certificate used for interception. Ensure the certificate is available at the edge(previously called 'active'). A nil UUID directs Cloudflare to use the Root CA.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class ZeroTrustGatewaySettingsSettingsRegionsTlsDecrypt(dict):
+    def __init__(__self__, *, enabled: Optional[_builtins.bool] = ...) -> None:
+        """
+        :param _builtins.bool enabled: Specify whether to inspect encrypted HTTP traffic.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def enabled(self) -> Optional[_builtins.bool]:
+        """
+        Specify whether to inspect encrypted HTTP traffic.
         """
         ...
     
@@ -55892,8 +56653,8 @@ class ZeroTrustLocalFallbackDomainDomain(dict):
     def __init__(__self__, *, suffix: _builtins.str, description: Optional[_builtins.str] = ..., dns_servers: Optional[Sequence[_builtins.str]] = ...) -> None:
         """
         :param _builtins.str suffix: The domain suffix to match when resolving locally.
-        :param _builtins.str description: A description of the fallback domain, displayed in the client UI.
-        :param Sequence[_builtins.str] dns_servers: A list of IP addresses to handle domain resolution.
+        :param _builtins.str description: A description of the fallback domain, displayed in the client UI. Null is treated as an empty description.
+        :param Sequence[_builtins.str] dns_servers: A list of IP addresses to handle domain resolution. Null is treated as an empty list.
         """
         ...
     
@@ -55909,7 +56670,7 @@ class ZeroTrustLocalFallbackDomainDomain(dict):
     @pulumi.getter
     def description(self) -> Optional[_builtins.str]:
         """
-        A description of the fallback domain, displayed in the client UI.
+        A description of the fallback domain, displayed in the client UI. Null is treated as an empty description.
         """
         ...
     
@@ -55917,7 +56678,7 @@ class ZeroTrustLocalFallbackDomainDomain(dict):
     @pulumi.getter(name="dnsServers")
     def dns_servers(self) -> Optional[Sequence[_builtins.str]]:
         """
-        A list of IP addresses to handle domain resolution.
+        A list of IP addresses to handle domain resolution. Null is treated as an empty list.
         """
         ...
     
@@ -56183,21 +56944,36 @@ class ZeroTrustRiskBehaviorBehaviors(dict):
     def get(self, key: str, default=...) -> Any:
         ...
     
-    def __init__(__self__, *, enabled: _builtins.bool, risk_level: _builtins.str) -> None:
+    def __init__(__self__, *, enabled: _builtins.bool, points: Optional[_builtins.int] = ..., risk_level: Optional[_builtins.str] = ...) -> None:
         """
-        :param _builtins.str risk_level: Available values: "info", "low", "medium", "high".
+        :param _builtins.bool enabled: Whether the behavior counts toward the risk score.
+        :param _builtins.int points: Risk score points of the behavior. A null value is the same as an omitted value.
+        :param _builtins.str risk_level: Risk level of a behavior or an event.
+               Available values: "info", "low", "medium", "high".
         """
         ...
     
     @_builtins.property
     @pulumi.getter
     def enabled(self) -> _builtins.bool:
+        """
+        Whether the behavior counts toward the risk score.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def points(self) -> Optional[_builtins.int]:
+        """
+        Risk score points of the behavior. A null value is the same as an omitted value.
+        """
         ...
     
     @_builtins.property
     @pulumi.getter(name="riskLevel")
-    def risk_level(self) -> _builtins.str:
+    def risk_level(self) -> Optional[_builtins.str]:
         """
+        Risk level of a behavior or an event.
         Available values: "info", "low", "medium", "high".
         """
         ...
@@ -61509,7 +62285,7 @@ class GetAccountsResultResult(dict):
         :param _builtins.str id: Identifier
         :param 'GetAccountsResultLegacyFlagsArgs' legacy_flags: Legacy account flags.
         :param 'GetAccountsResultManagedByArgs' managed_by: Parent container details
-        :param _builtins.str name: Account name
+        :param _builtins.str name: Account name. When creating or updating an account, the name is limited to 65 UTF-8 bytes.
         :param 'GetAccountsResultSettingsArgs' settings: Account settings
         :param _builtins.str type: Available values: "standard", "enterprise".
         """
@@ -61551,7 +62327,7 @@ class GetAccountsResultResult(dict):
     @pulumi.getter
     def name(self) -> _builtins.str:
         """
-        Account name
+        Account name. When creating or updating an account, the name is limited to 65 UTF-8 bytes.
         """
         ...
     
@@ -62694,7 +63470,7 @@ class GetAiGatewayStripeUsageEventResult(dict):
 
 @pulumi.output_type
 class GetAiGatewaysResultResult(dict):
-    def __init__(__self__, *, authentication: _builtins.bool, byok_only: _builtins.bool, cache_invalidate_on_update: _builtins.bool, cache_ttl: _builtins.int, collect_logs: _builtins.bool, created_at: _builtins.str, dlp: outputs.GetAiGatewaysResultDlpResult, fedramp_level: _builtins.str, fedramp_mode: _builtins.str, guardrails: outputs.GetAiGatewaysResultGuardrailsResult, id: _builtins.str, is_default: _builtins.bool, log_classification: _builtins.bool, log_management: _builtins.int, log_management_strategy: _builtins.str, logpush: _builtins.bool, logpush_public_key: _builtins.str, modified_at: _builtins.str, otels: Sequence[outputs.GetAiGatewaysResultOtelResult], rate_limiting_interval: _builtins.int, rate_limiting_limit: _builtins.int, rate_limiting_technique: _builtins.str, retry_backoff: _builtins.str, retry_delay: _builtins.int, retry_max_attempts: _builtins.int, spend_limits: outputs.GetAiGatewaysResultSpendLimitsResult, store_id: _builtins.str, stripe: outputs.GetAiGatewaysResultStripeResult, workers_ai_billing_mode: _builtins.str, zdr: _builtins.bool) -> None:
+    def __init__(__self__, *, authentication: _builtins.bool, byok_only: _builtins.bool, cache_invalidate_on_update: _builtins.bool, cache_ttl: _builtins.int, collect_logs: _builtins.bool, created_at: _builtins.str, dlp: outputs.GetAiGatewaysResultDlpResult, fedramp_level: _builtins.str, fedramp_mode: _builtins.str, guardrails: outputs.GetAiGatewaysResultGuardrailsResult, id: _builtins.str, internal_id: _builtins.str, is_default: _builtins.bool, log_classification: _builtins.bool, log_management: _builtins.int, log_management_strategy: _builtins.str, logpush: _builtins.bool, logpush_public_key: _builtins.str, modified_at: _builtins.str, multiprovider_enabled: _builtins.bool, otels: Sequence[outputs.GetAiGatewaysResultOtelResult], rate_limiting_interval: _builtins.int, rate_limiting_limit: _builtins.int, rate_limiting_technique: _builtins.str, retry_backoff: _builtins.str, retry_delay: _builtins.int, retry_max_attempts: _builtins.int, spend_limits: outputs.GetAiGatewaysResultSpendLimitsResult, store_id: _builtins.str, stripe: outputs.GetAiGatewaysResultStripeResult, workers_ai_billing_mode: _builtins.str, zdr: _builtins.bool) -> None:
         """
         :param _builtins.bool authentication: Require authentication for gateway access. New gateways must have authentication enabled. Once enabled, authentication cannot be disabled.
         :param _builtins.bool byok_only: Requires customer-provided provider credentials and prevents fallback to Unified Billing.
@@ -62703,7 +63479,9 @@ class GetAiGatewaysResultResult(dict):
         :param _builtins.str fedramp_mode: FedRAMP enforcement mode. "prefer" prioritizes compliant connectors but allows fallback. "require" strictly filters.
                Available values: "prefer", "require".
         :param _builtins.str id: Unique identifier of the AI Gateway within the account.
+        :param _builtins.str internal_id: Identifier of the AI Gateway that never changes and is never reused, even after the gateway is deleted. Accepted in place of the gateway ID in any gateway path.
         :param _builtins.str log_management_strategy: Available values: "STOP*INSERTING", "DELETE*OLDEST".
+        :param _builtins.bool multiprovider_enabled: Lets requests to a model use every provider that serves it. When off, a model uses only the providers it launched with, so a provider added later receives none of its traffic. A request that names providers (the cf-aig-allowed-providers header or routing.allowedProviders) can still use any of them. Model aliases (custom/) are not restricted.
         :param _builtins.str rate_limiting_technique: Available values: "fixed", "sliding".
         :param _builtins.str retry_backoff: Backoff strategy for retry delays
                Available values: "constant", "linear", "exponential".
@@ -62788,6 +63566,14 @@ class GetAiGatewaysResultResult(dict):
         ...
     
     @_builtins.property
+    @pulumi.getter(name="internalId")
+    def internal_id(self) -> _builtins.str:
+        """
+        Identifier of the AI Gateway that never changes and is never reused, even after the gateway is deleted. Accepted in place of the gateway ID in any gateway path.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="isDefault")
     def is_default(self) -> _builtins.bool:
         ...
@@ -62823,6 +63609,14 @@ class GetAiGatewaysResultResult(dict):
     @_builtins.property
     @pulumi.getter(name="modifiedAt")
     def modified_at(self) -> _builtins.str:
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="multiproviderEnabled")
+    def multiprovider_enabled(self) -> _builtins.bool:
+        """
+        Lets requests to a model use every provider that serves it. When off, a model uses only the providers it launched with, so a provider added later receives none of its traffic. A request that names providers (the cf-aig-allowed-providers header or routing.allowedProviders) can still use any of them. Model aliases (custom/) are not restricted.
+        """
         ...
     
     @_builtins.property
@@ -63594,11 +64388,20 @@ class GetAiSearchInstanceIndexMethodResult(dict):
 
 @pulumi.output_type
 class GetAiSearchInstanceIndexingOptionsResult(dict):
-    def __init__(__self__, *, keyword_tokenizer: _builtins.str, use_ocr: _builtins.bool) -> None:
+    def __init__(__self__, *, file_summary: _builtins.bool, keyword_tokenizer: _builtins.str, use_ocr: _builtins.bool) -> None:
         """
-        :param _builtins.str keyword_tokenizer: Tokenizer used for keyword search indexing. porter provides word-level tokenization with Porter stemming (good for natural language queries). trigram enables character-level substring matching (good for partial matches, code, identifiers). Changing this triggers a full re-index. Defaults to porter.
+        :param _builtins.bool file_summary: Generates a per-file summary, topics, and keywords during indexing for text files and media transcripts of at least three chunks. The summary and keywords are stored as the item's context metadata (a context you set is kept), and the topics are added to chunk context headers where they fit. Best effort: a file whose summary fails is indexed without one. The model calls are billed to your account through the instance's AI Gateway. Changing this triggers a full re-index. Defaults to false.
+        :param _builtins.str keyword_tokenizer: Tokenizer used for keyword search indexing. porter provides word-level tokenization with Porter stemming (good for natural language queries). trigram enables character-level substring matching (good for partial matches, code, identifiers). Changing this rebuilds the keyword index and triggers a full re-index. Defaults to porter on create; on update, omitting it keeps the current tokenizer.
                Available values: "porter", "trigram".
         :param _builtins.bool use_ocr: Enables OCR ingestion for PDFs and images. Changing this triggers a full re-index. Defaults to false.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="fileSummary")
+    def file_summary(self) -> _builtins.bool:
+        """
+        Generates a per-file summary, topics, and keywords during indexing for text files and media transcripts of at least three chunks. The summary and keywords are stored as the item's context metadata (a context you set is kept), and the topics are added to chunk context headers where they fit. Best effort: a file whose summary fails is indexed without one. The model calls are billed to your account through the instance's AI Gateway. Changing this triggers a full re-index. Defaults to false.
         """
         ...
     
@@ -63606,7 +64409,7 @@ class GetAiSearchInstanceIndexingOptionsResult(dict):
     @pulumi.getter(name="keywordTokenizer")
     def keyword_tokenizer(self) -> _builtins.str:
         """
-        Tokenizer used for keyword search indexing. porter provides word-level tokenization with Porter stemming (good for natural language queries). trigram enables character-level substring matching (good for partial matches, code, identifiers). Changing this triggers a full re-index. Defaults to porter.
+        Tokenizer used for keyword search indexing. porter provides word-level tokenization with Porter stemming (good for natural language queries). trigram enables character-level substring matching (good for partial matches, code, identifiers). Changing this rebuilds the keyword index and triggers a full re-index. Defaults to porter on create; on update, omitting it keeps the current tokenizer.
         Available values: "porter", "trigram".
         """
         ...
@@ -63870,10 +64673,19 @@ class GetAiSearchInstanceRetrievalOptionsBoostByResult(dict):
 
 @pulumi.output_type
 class GetAiSearchInstanceSourceParamsResult(dict):
-    def __init__(__self__, *, exclude_items: Sequence[_builtins.str], include_items: Sequence[_builtins.str], prefix: _builtins.str, r2_jurisdiction: _builtins.str, web_crawler: outputs.GetAiSearchInstanceSourceParamsWebCrawlerResult) -> None:
+    def __init__(__self__, *, d1: outputs.GetAiSearchInstanceSourceParamsD1Result, exclude_items: Sequence[_builtins.str], include_items: Sequence[_builtins.str], prefix: _builtins.str, r2_jurisdiction: _builtins.str, web_crawler: outputs.GetAiSearchInstanceSourceParamsWebCrawlerResult) -> None:
         """
+        :param 'GetAiSearchInstanceSourceParamsD1Args' d1: D1 source configuration. Required when creating a d1 instance and ignored for other types. For d1, include*items and exclude*items match each row's item key, `<id>.md`; a submitted source*params replaces both lists (an omitted list is cleared), so omit source*params to keep them.
         :param Sequence[_builtins.str] exclude_items: List of path patterns to exclude. Uses micromatch glob syntax: * matches within a path segment, ** matches across path segments (e.g., /admin/** matches /admin/users and /admin/settings/advanced). Most accounts have a limit of 10 rules; contact support to raise it.
         :param Sequence[_builtins.str] include_items: List of path patterns to include. Uses micromatch glob syntax: * matches within a path segment, ** matches across path segments (e.g., /blog/** matches /blog/post and /blog/2024/post). Most accounts have a limit of 10 rules; contact support to raise it.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def d1(self) -> outputs.GetAiSearchInstanceSourceParamsD1Result:
+        """
+        D1 source configuration. Required when creating a d1 instance and ignored for other types. For d1, include*items and exclude*items match each row's item key, `<id>.md`; a submitted source*params replaces both lists (an omitted list is cleared), so omit source*params to keep them.
         """
         ...
     
@@ -63906,6 +64718,35 @@ class GetAiSearchInstanceSourceParamsResult(dict):
     @_builtins.property
     @pulumi.getter(name="webCrawler")
     def web_crawler(self) -> outputs.GetAiSearchInstanceSourceParamsWebCrawlerResult:
+        ...
+    
+
+
+@pulumi.output_type
+class GetAiSearchInstanceSourceParamsD1Result(dict):
+    def __init__(__self__, *, query: _builtins.str, template: _builtins.str) -> None:
+        """
+        :param _builtins.str query: Read-only SELECT query run against the D1 database. It must return an `id` column that uniquely identifies each row. Columns named `title` and `content` set the document title and body, and up to 5 `meta_*` columns become filterable custom metadata; any other column is indexed as a labelled field. Every sync reads the full result, up to 100,000 rows, with the instance's token, and those reads count against your D1 usage. Leading and trailing whitespace is trimmed before the query is stored.
+        :param _builtins.str template: How each row is rendered into the indexed document: labelled renders the title, the labelled fields, then the content; content*only renders the title and content (labelled fields only when there is no content); key*value renders every column as name: value; json renders every column as a JSON object.
+               Available values: "labelled", "content*only", "key*value", "json".
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def query(self) -> _builtins.str:
+        """
+        Read-only SELECT query run against the D1 database. It must return an `id` column that uniquely identifies each row. Columns named `title` and `content` set the document title and body, and up to 5 `meta_*` columns become filterable custom metadata; any other column is indexed as a labelled field. Every sync reads the full result, up to 100,000 rows, with the instance's token, and those reads count against your D1 usage. Leading and trailing whitespace is trimmed before the query is stored.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def template(self) -> _builtins.str:
+        """
+        How each row is rendered into the indexed document: labelled renders the title, the labelled fields, then the content; content*only renders the title and content (labelled fields only when there is no content); key*value renders every column as name: value; json renders every column as a JSON object.
+        Available values: "labelled", "content*only", "key*value", "json".
+        """
         ...
     
 
@@ -64011,11 +64852,22 @@ class GetAiSearchInstanceSourceParamsWebCrawlerDiscoverOptionsResult(dict):
 
 @pulumi.output_type
 class GetAiSearchInstanceSourceParamsWebCrawlerParseOptionsResult(dict):
-    def __init__(__self__, *, content_selectors: Sequence[outputs.GetAiSearchInstanceSourceParamsWebCrawlerParseOptionsContentSelectorResult], include_headers: Mapping[str, _builtins.str], include_images: _builtins.bool, specific_sitemaps: Sequence[_builtins.str], use_browser_rendering: _builtins.bool) -> None:
+    def __init__(__self__, *, browser_rendering_wait_until: _builtins.str, content_selectors: Sequence[outputs.GetAiSearchInstanceSourceParamsWebCrawlerParseOptionsContentSelectorResult], include_headers: Mapping[str, _builtins.str], include_images: _builtins.bool, specific_sitemaps: Sequence[_builtins.str], use_browser_rendering: _builtins.bool) -> None:
         """
+        :param _builtins.str browser_rendering_wait_until: Page load event Browser Rendering waits for before capturing content. Defaults to `networkidle2` when omitted. Use `load` or `domcontentloaded` for pages that keep network connections open and never reach network idle. Ignored when `use_browser_rendering` is false.
+               Available values: "load", "domcontentloaded", "networkidle0", "networkidle2".
         :param Sequence['GetAiSearchInstanceSourceParamsWebCrawlerParseOptionsContentSelectorArgs'] content_selectors: List of path-to-selector mappings for extracting specific content from crawled pages. Each entry pairs a URL glob pattern with a CSS selector. The first matching path wins. The crawler stores and indexes only the matched HTML fragment. Omit the field to disable content selection; the API rejects empty arrays.
         :param Mapping[str, _builtins.str] include_headers: Up to 5 custom HTTP headers sent with each crawl request. Names must use RFC-7230 token characters, excluding spaces, colons, and control characters. Values must use HTAB and printable ASCII only, excluding CR and LF.
         :param Sequence[_builtins.str] specific_sitemaps: List of specific sitemap URLs to use for crawling. Only valid when parse_type is 'sitemap'.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="browserRenderingWaitUntil")
+    def browser_rendering_wait_until(self) -> _builtins.str:
+        """
+        Page load event Browser Rendering waits for before capturing content. Defaults to `networkidle2` when omitted. Use `load` or `domcontentloaded` for pages that keep network connections open and never reach network idle. Ignored when `use_browser_rendering` is false.
+        Available values: "load", "domcontentloaded", "networkidle0", "networkidle2".
         """
         ...
     
@@ -64089,8 +64941,11 @@ class GetAiSearchInstancesResultResult(dict):
         :param _builtins.str cache_threshold: Available values: "super*strict*match", "close*enough", "flexible*friend", "anything_goes".
         :param _builtins.float cache_ttl: Available values: 600, 1800, 3600, 7200, 21600, 43200, 86400, 172800, 259200, 518400.
         :param _builtins.str fusion_method: Available values: "max", "rrf".
+        :param _builtins.bool summarization: Deprecated and ignored during indexing and search; changing it still re-indexes existing files on the next sync. Use indexing*options.file*summary instead.
+        :param _builtins.str summarization_model: Deprecated and ignored during indexing and search; changing it still re-indexes existing files on the next sync. Use indexing*options.file*summary instead.
         :param _builtins.float sync_interval: Available values: 900, 1800, 3600, 7200, 14400, 21600, 43200, 86400.
-        :param _builtins.str type: Available values: "r2", "web-crawler".
+        :param _builtins.str system_prompt_index_summarization: Deprecated and has no effect. Use indexing*options.file*summary instead.
+        :param _builtins.str type: Available values: "r2", "web-crawler", "d1".
         """
         ...
     
@@ -64290,12 +65145,20 @@ class GetAiSearchInstancesResultResult(dict):
     
     @_builtins.property
     @pulumi.getter
+    @_utilities.deprecated("""This attribute is deprecated.""")
     def summarization(self) -> _builtins.bool:
+        """
+        Deprecated and ignored during indexing and search; changing it still re-indexes existing files on the next sync. Use indexing*options.file*summary instead.
+        """
         ...
     
     @_builtins.property
     @pulumi.getter(name="summarizationModel")
+    @_utilities.deprecated("""This attribute is deprecated.""")
     def summarization_model(self) -> _builtins.str:
+        """
+        Deprecated and ignored during indexing and search; changing it still re-indexes existing files on the next sync. Use indexing*options.file*summary instead.
+        """
         ...
     
     @_builtins.property
@@ -64313,7 +65176,11 @@ class GetAiSearchInstancesResultResult(dict):
     
     @_builtins.property
     @pulumi.getter(name="systemPromptIndexSummarization")
+    @_utilities.deprecated("""This attribute is deprecated.""")
     def system_prompt_index_summarization(self) -> _builtins.str:
+        """
+        Deprecated and has no effect. Use indexing*options.file*summary instead.
+        """
         ...
     
     @_builtins.property
@@ -64330,7 +65197,7 @@ class GetAiSearchInstancesResultResult(dict):
     @pulumi.getter
     def type(self) -> _builtins.str:
         """
-        Available values: "r2", "web-crawler".
+        Available values: "r2", "web-crawler", "d1".
         """
         ...
     
@@ -64378,9 +65245,18 @@ class GetAiSearchInstancesResultIndexMethodResult(dict):
 
 @pulumi.output_type
 class GetAiSearchInstancesResultIndexingOptionsResult(dict):
-    def __init__(__self__, *, keyword_tokenizer: _builtins.str, use_ocr: _builtins.bool) -> None:
+    def __init__(__self__, *, file_summary: _builtins.bool, keyword_tokenizer: _builtins.str, use_ocr: _builtins.bool) -> None:
         """
+        :param _builtins.bool file_summary: Generates a per-file summary, topics, and keywords during indexing for text files and media transcripts of at least three chunks. The summary and keywords are stored as the item's context metadata (a context you set is kept), and the topics are added to chunk context headers where they fit. Best effort: a file whose summary fails is indexed without one. The model calls are billed to your account through the instance's AI Gateway. Changing this triggers a full re-index. Defaults to false.
         :param _builtins.str keyword_tokenizer: Available values: "porter", "trigram".
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="fileSummary")
+    def file_summary(self) -> _builtins.bool:
+        """
+        Generates a per-file summary, topics, and keywords during indexing for text files and media transcripts of at least three chunks. The summary and keywords are stored as the item's context metadata (a context you set is kept), and the topics are added to chunk context headers where they fit. Best effort: a file whose summary fails is indexed without one. The model calls are billed to your account through the instance's AI Gateway. Changing this triggers a full re-index. Defaults to false.
         """
         ...
     
@@ -64617,7 +65493,18 @@ class GetAiSearchInstancesResultRetrievalOptionsBoostByResult(dict):
 
 @pulumi.output_type
 class GetAiSearchInstancesResultSourceParamsResult(dict):
-    def __init__(__self__, *, exclude_items: Sequence[_builtins.str], include_items: Sequence[_builtins.str], prefix: _builtins.str, r2_jurisdiction: _builtins.str, web_crawler: outputs.GetAiSearchInstancesResultSourceParamsWebCrawlerResult) -> None:
+    def __init__(__self__, *, d1: outputs.GetAiSearchInstancesResultSourceParamsD1Result, exclude_items: Sequence[_builtins.str], include_items: Sequence[_builtins.str], prefix: _builtins.str, r2_jurisdiction: _builtins.str, web_crawler: outputs.GetAiSearchInstancesResultSourceParamsWebCrawlerResult) -> None:
+        """
+        :param 'GetAiSearchInstancesResultSourceParamsD1Args' d1: D1 source configuration of a d1 instance.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def d1(self) -> outputs.GetAiSearchInstancesResultSourceParamsD1Result:
+        """
+        D1 source configuration of a d1 instance.
+        """
         ...
     
     @_builtins.property
@@ -64643,6 +65530,33 @@ class GetAiSearchInstancesResultSourceParamsResult(dict):
     @_builtins.property
     @pulumi.getter(name="webCrawler")
     def web_crawler(self) -> outputs.GetAiSearchInstancesResultSourceParamsWebCrawlerResult:
+        ...
+    
+
+
+@pulumi.output_type
+class GetAiSearchInstancesResultSourceParamsD1Result(dict):
+    def __init__(__self__, *, query: _builtins.str, template: _builtins.str) -> None:
+        """
+        :param _builtins.str query: Read-only SELECT query run against the D1 database. It must return an `id` column that uniquely identifies each row. Columns named `title` and `content` set the document title and body, and up to 5 `meta_*` columns become filterable custom metadata; any other column is indexed as a labelled field. Every sync reads the full result, up to 100,000 rows, with the instance's token, and those reads count against your D1 usage. Leading and trailing whitespace is trimmed before the query is stored.
+        :param _builtins.str template: How each row is rendered into the indexed document: labelled renders the title, the labelled fields, then the content; content*only renders the title and content (labelled fields only when there is no content); key*value renders every column as name: value; json renders every column as a JSON object.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def query(self) -> _builtins.str:
+        """
+        Read-only SELECT query run against the D1 database. It must return an `id` column that uniquely identifies each row. Columns named `title` and `content` set the document title and body, and up to 5 `meta_*` columns become filterable custom metadata; any other column is indexed as a labelled field. Every sync reads the full result, up to 100,000 rows, with the instance's token, and those reads count against your D1 usage. Leading and trailing whitespace is trimmed before the query is stored.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def template(self) -> _builtins.str:
+        """
+        How each row is rendered into the indexed document: labelled renders the title, the labelled fields, then the content; content*only renders the title and content (labelled fields only when there is no content); key*value renders every column as name: value; json renders every column as a JSON object.
+        """
         ...
     
 
@@ -64724,7 +65638,18 @@ class GetAiSearchInstancesResultSourceParamsWebCrawlerDiscoverOptionsResult(dict
 
 @pulumi.output_type
 class GetAiSearchInstancesResultSourceParamsWebCrawlerParseOptionsResult(dict):
-    def __init__(__self__, *, content_selectors: Sequence[outputs.GetAiSearchInstancesResultSourceParamsWebCrawlerParseOptionsContentSelectorResult], include_headers: Mapping[str, _builtins.str], include_images: _builtins.bool, specific_sitemaps: Sequence[_builtins.str], use_browser_rendering: _builtins.bool) -> None:
+    def __init__(__self__, *, browser_rendering_wait_until: _builtins.str, content_selectors: Sequence[outputs.GetAiSearchInstancesResultSourceParamsWebCrawlerParseOptionsContentSelectorResult], include_headers: Mapping[str, _builtins.str], include_images: _builtins.bool, specific_sitemaps: Sequence[_builtins.str], use_browser_rendering: _builtins.bool) -> None:
+        """
+        :param _builtins.str browser_rendering_wait_until: Available values: "load", "domcontentloaded", "networkidle0", "networkidle2".
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="browserRenderingWaitUntil")
+    def browser_rendering_wait_until(self) -> _builtins.str:
+        """
+        Available values: "load", "domcontentloaded", "networkidle0", "networkidle2".
+        """
         ...
     
     @_builtins.property
@@ -71427,9 +72352,18 @@ class GetCustomSslsResultKeylessServerTunnelResult(dict):
 
 @pulumi.output_type
 class GetD1DatabaseFilterResult(dict):
-    def __init__(__self__, *, name: Optional[_builtins.str] = ...) -> None:
+    def __init__(__self__, *, fields: Optional[Sequence[_builtins.str]] = ..., name: Optional[_builtins.str] = ...) -> None:
         """
+        :param Sequence[_builtins.str] fields: Comma-separated list of fields to include for each database. When omitted, every field except `recommendation_count` is returned.
         :param _builtins.str name: a database name to search for.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def fields(self) -> Optional[Sequence[_builtins.str]]:
+        """
+        Comma-separated list of fields to include for each database. When omitted, every field except `recommendation_count` is returned.
         """
         ...
     
@@ -71465,13 +72399,17 @@ class GetD1DatabaseReadReplicationResult(dict):
 
 @pulumi.output_type
 class GetD1DatabasesResultResult(dict):
-    def __init__(__self__, *, created_at: _builtins.str, id: _builtins.str, jurisdiction: _builtins.str, name: _builtins.str, uuid: _builtins.str, version: _builtins.str) -> None:
+    def __init__(__self__, *, created_at: _builtins.str, file_size: _builtins.float, id: _builtins.str, jurisdiction: _builtins.str, name: _builtins.str, num_tables: _builtins.float, recommendation_count: _builtins.int, uuid: _builtins.str, version: _builtins.str) -> None:
         """
         :param _builtins.str created_at: Specifies the timestamp the resource was created as an ISO8601 string.
+        :param _builtins.float file_size: The D1 database's size, in bytes.
         :param _builtins.str id: D1 database identifier (UUID).
         :param _builtins.str jurisdiction: Specify the location to restrict the D1 database to run and store data. If this option is present, the location hint is ignored.
                Available values: "eu", "fedramp", "us".
         :param _builtins.str name: D1 database name.
+        :param _builtins.float num_tables: The number of tables in the D1 database. This count is no longer accurate and should not be relied upon.
+        :param _builtins.int recommendation_count: Number of current index recommendations for the database. To list them, use
+               `GET /accounts/{account_id}/d1/insights/recommendations?database_id={database_id}`.
         :param _builtins.str uuid: D1 database identifier (UUID).
         """
         ...
@@ -71481,6 +72419,14 @@ class GetD1DatabasesResultResult(dict):
     def created_at(self) -> _builtins.str:
         """
         Specifies the timestamp the resource was created as an ISO8601 string.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="fileSize")
+    def file_size(self) -> _builtins.float:
+        """
+        The D1 database's size, in bytes.
         """
         ...
     
@@ -71506,6 +72452,24 @@ class GetD1DatabasesResultResult(dict):
     def name(self) -> _builtins.str:
         """
         D1 database name.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="numTables")
+    @_utilities.deprecated("""This attribute is deprecated.""")
+    def num_tables(self) -> _builtins.float:
+        """
+        The number of tables in the D1 database. This count is no longer accurate and should not be relied upon.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="recommendationCount")
+    def recommendation_count(self) -> _builtins.int:
+        """
+        Number of current index recommendations for the database. To list them, use
+        `GET /accounts/{account_id}/d1/insights/recommendations?database_id={database_id}`.
         """
         ...
     
@@ -72124,17 +73088,19 @@ class GetDnsRecordDataResult(dict):
 
 @pulumi.output_type
 class GetDnsRecordFilterResult(dict):
-    def __init__(__self__, *, direction: _builtins.str, match: _builtins.str, order: _builtins.str, proxied: _builtins.bool, tag_match: _builtins.str, comment: Optional[outputs.GetDnsRecordFilterCommentResult] = ..., content: Optional[outputs.GetDnsRecordFilterContentResult] = ..., name: Optional[outputs.GetDnsRecordFilterNameResult] = ..., search: Optional[_builtins.str] = ..., shadowed_by_name: Optional[_builtins.str] = ..., shadowing_name: Optional[_builtins.str] = ..., tag: Optional[outputs.GetDnsRecordFilterTagResult] = ..., type: Optional[_builtins.str] = ...) -> None:
+    def __init__(__self__, *, direction: _builtins.str, match: _builtins.str, order: _builtins.str, proxied: _builtins.bool, tag_match: _builtins.str, comment: Optional[outputs.GetDnsRecordFilterCommentResult] = ..., content: Optional[outputs.GetDnsRecordFilterContentResult] = ..., cursor: Optional[_builtins.str] = ..., name: Optional[outputs.GetDnsRecordFilterNameResult] = ..., prev_cursor: Optional[_builtins.str] = ..., search: Optional[_builtins.str] = ..., shadowed_by_name: Optional[_builtins.str] = ..., shadowing_name: Optional[_builtins.str] = ..., tag: Optional[outputs.GetDnsRecordFilterTagResult] = ..., type: Optional[_builtins.str] = ...) -> None:
         """
         :param _builtins.str direction: Direction to order DNS records in.
                Available values: "asc", "desc".
         :param _builtins.str match: Whether to match all search requirements or at least one (any). If set to `all`, acts like a logical AND between filters. If set to `any`, acts like a logical OR instead. Note that the interaction between tag filters is controlled by the `tag-match` parameter instead.
                Available values: "any", "all".
         :param _builtins.str order: Field to order DNS records by.
-               Available values: "type", "name", "content", "ttl", "proxied".
+               Available values: "type", "name", "content", "ttl", "proxied", "created*on", "modified*on".
         :param _builtins.bool proxied: Whether the record is receiving the performance and security benefits of Cloudflare.
-        :param _builtins.str tag_match: Whether to match all tag search requirements or at least one (any). If set to `all`, acts like a logical AND between tag filters. If set to `any`, acts like a logical OR instead. Note that the regular `match` parameter is still used to combine the resulting condition with other filters that aren't related to tags.
+        :param _builtins.str tag_match: Whether to match all tag search requirements or at least one (any). If set to `all`, acts like a logical AND between tag filters. If set to `any`, acts like a logical OR instead. Note that the regular `match` parameter is still used to combine the resulting condition with other filters that aren't related to tags. The legacy `tag-match` parameter is an alias for this parameter.
                Available values: "any", "all".
+        :param _builtins.str cursor: Opaque token for cursor pagination, obtained from `result_info.cursor` of the previous response. An empty value starts cursor pagination. Mutually exclusive with `page` and `prev_cursor`.
+        :param _builtins.str prev_cursor: Opaque token for requesting the previous page in cursor pagination, obtained from `result_info.prev_cursor` of the previous response. Mutually exclusive with `page` and `cursor`.
         :param _builtins.str search: Allows searching in multiple properties of a DNS record simultaneously. This parameter is intended for human users, not automation. Its exact behavior is intentionally left unspecified and is subject to change in the future. This parameter works independently of the `match` setting. For automated searches, please use the other available parameters.
         :param _builtins.str shadowed_by_name: Filters the response to records at or below the specified NS delegation name. NS, DS, and NSEC records at the delegation name are excluded because they are not shadowed by that delegation. Those record types are included only when they exist below the delegation. The value must be a non-apex subdomain of the zone. Requires `include_shadow_metadata=true`. See [Shadowed records](https://developers.cloudflare.com/dns/manage-dns-records/reference/shadowed-records).
         :param _builtins.str shadowing_name: Returns NS records that shadow the given name, searching at the name itself and each of its ancestor names within the zone, excluding the zone apex. The value must be a subdomain of the zone; the zone apex is not accepted. See [Shadowed records](https://developers.cloudflare.com/dns/manage-dns-records/reference/shadowed-records).
@@ -72166,7 +73132,7 @@ class GetDnsRecordFilterResult(dict):
     def order(self) -> _builtins.str:
         """
         Field to order DNS records by.
-        Available values: "type", "name", "content", "ttl", "proxied".
+        Available values: "type", "name", "content", "ttl", "proxied", "created*on", "modified*on".
         """
         ...
     
@@ -72182,7 +73148,7 @@ class GetDnsRecordFilterResult(dict):
     @pulumi.getter(name="tagMatch")
     def tag_match(self) -> _builtins.str:
         """
-        Whether to match all tag search requirements or at least one (any). If set to `all`, acts like a logical AND between tag filters. If set to `any`, acts like a logical OR instead. Note that the regular `match` parameter is still used to combine the resulting condition with other filters that aren't related to tags.
+        Whether to match all tag search requirements or at least one (any). If set to `all`, acts like a logical AND between tag filters. If set to `any`, acts like a logical OR instead. Note that the regular `match` parameter is still used to combine the resulting condition with other filters that aren't related to tags. The legacy `tag-match` parameter is an alias for this parameter.
         Available values: "any", "all".
         """
         ...
@@ -72199,7 +73165,23 @@ class GetDnsRecordFilterResult(dict):
     
     @_builtins.property
     @pulumi.getter
+    def cursor(self) -> Optional[_builtins.str]:
+        """
+        Opaque token for cursor pagination, obtained from `result_info.cursor` of the previous response. An empty value starts cursor pagination. Mutually exclusive with `page` and `prev_cursor`.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
     def name(self) -> Optional[outputs.GetDnsRecordFilterNameResult]:
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="prevCursor")
+    def prev_cursor(self) -> Optional[_builtins.str]:
+        """
+        Opaque token for requesting the previous page in cursor pagination, obtained from `result_info.prev_cursor` of the previous response. Mutually exclusive with `page` and `cursor`.
+        """
         ...
     
     @_builtins.property
@@ -73682,7 +74664,7 @@ class GetEmailRoutingRuleFilterResult(dict):
 class GetEmailRoutingRuleMatcherResult(dict):
     def __init__(__self__, *, field: _builtins.str, type: _builtins.str, value: _builtins.str) -> None:
         """
-        :param _builtins.str field: Field for type matcher.
+        :param _builtins.str field: Field for type matcher. Required for `literal` matchers, and must be `to`.
                Available values: "to".
         :param _builtins.str type: Type of matcher.
                Available values: "all", "literal".
@@ -73694,7 +74676,7 @@ class GetEmailRoutingRuleMatcherResult(dict):
     @pulumi.getter
     def field(self) -> _builtins.str:
         """
-        Field for type matcher.
+        Field for type matcher. Required for `literal` matchers, and must be `to`.
         Available values: "to".
         """
         ...
@@ -73725,7 +74707,7 @@ class GetEmailRoutingRulesResultResult(dict):
         :param Sequence['GetEmailRoutingRulesResultActionArgs'] actions: List actions patterns.
         :param _builtins.bool enabled: Routing rule status.
         :param _builtins.str id: Routing rule identifier.
-        :param Sequence['GetEmailRoutingRulesResultMatcherArgs'] matchers: Matching patterns to forward to your actions.
+        :param Sequence['GetEmailRoutingRulesResultMatcherArgs'] matchers: Matching patterns to forward to your actions. Creating or updating a rule requires exactly one matcher.
         :param _builtins.str name: Routing rule name.
         :param _builtins.float priority: Priority of the routing rule.
         :param _builtins.str tag: Routing rule tag. (Deprecated, replaced by routing rule identifier)
@@ -73760,7 +74742,7 @@ class GetEmailRoutingRulesResultResult(dict):
     @pulumi.getter
     def matchers(self) -> Sequence[outputs.GetEmailRoutingRulesResultMatcherResult]:
         """
-        Matching patterns to forward to your actions.
+        Matching patterns to forward to your actions. Creating or updating a rule requires exactly one matcher.
         """
         ...
     
@@ -73824,7 +74806,7 @@ class GetEmailRoutingRulesResultActionResult(dict):
 class GetEmailRoutingRulesResultMatcherResult(dict):
     def __init__(__self__, *, field: _builtins.str, type: _builtins.str, value: _builtins.str) -> None:
         """
-        :param _builtins.str field: Field for type matcher.
+        :param _builtins.str field: Field for type matcher. Required for `literal` matchers, and must be `to`.
                Available values: "to".
         :param _builtins.str type: Type of matcher.
                Available values: "all", "literal".
@@ -73836,7 +74818,7 @@ class GetEmailRoutingRulesResultMatcherResult(dict):
     @pulumi.getter
     def field(self) -> _builtins.str:
         """
-        Field for type matcher.
+        Field for type matcher. Required for `literal` matchers, and must be `to`.
         Available values: "to".
         """
         ...
@@ -80518,11 +81500,12 @@ class GetLogpushJobOutputOptionsResult(dict):
 
 @pulumi.output_type
 class GetLogpushJobsResultResult(dict):
-    def __init__(__self__, *, dataset: _builtins.str, destination_conf: _builtins.str, enabled: _builtins.bool, error_message: _builtins.str, filter_attack_traffic: _builtins.bool, frequency: _builtins.str, id: _builtins.int, kind: _builtins.str, last_complete: _builtins.str, last_error: _builtins.str, logpull_options: _builtins.str, max_upload_bytes: _builtins.int, max_upload_interval_seconds: _builtins.int, max_upload_records: _builtins.int, name: _builtins.str, output_options: outputs.GetLogpushJobsResultOutputOptionsResult) -> None:
+    def __init__(__self__, *, dataset: _builtins.str, destination_conf: _builtins.str, destination_name: _builtins.str, enabled: _builtins.bool, error_message: _builtins.str, filter_attack_traffic: _builtins.bool, frequency: _builtins.str, id: _builtins.int, kind: _builtins.str, last_complete: _builtins.str, last_error: _builtins.str, logpull_options: _builtins.str, max_upload_bytes: _builtins.int, max_upload_interval_seconds: _builtins.int, max_upload_records: _builtins.int, name: _builtins.str, output_options: outputs.GetLogpushJobsResultOutputOptionsResult) -> None:
         """
         :param _builtins.str dataset: Name of the dataset. A list of supported datasets can be found on the [Developer Docs](https://developers.cloudflare.com/logs/reference/log-fields/).
                Available values: "access*requests", "account*abuse*protection*events", "ai*gateway*events", "audit*logs", "audit*logs*v2", "biso*user*actions", "casb*findings", "device*posture*results", "dex*application*tests", "dex*device*state*events", "dlp*forensic*copies", "dns*firewall*logs", "dns*logs", "email*security*alerts", "email*security*post*delivery*events", "firewall*events", "gateway*dns", "gateway*http", "gateway*network", "http*requests", "ipsec*logs", "magic*bgp*logs", "magic*ids*detections", "mcp*portal*logs", "mnm*flow*logs", "nel*reports", "network*analytics*logs", "page*shield*events", "sinkhole*http*logs", "spectrum*events", "ssh*logs", "turnstile*events", "warp*config*changes", "warp*toggle*changes", "websocket*analytics", "workers*trace*events", "zaraz*events", "zero*trust*network_sessions".
         :param _builtins.str destination_conf: Uniquely identifies a resource (such as an s3 bucket) where data. will be pushed. Additional configuration parameters supported by the destination may be included.
+        :param _builtins.str destination_name: Sanitized destination descriptor with credentials removed.
         :param _builtins.bool enabled: Flag that indicates if the job is enabled.
         :param _builtins.str error_message: If not null, the job is currently failing. Failures are usually. repetitive (example: no permissions to write to destination bucket). Only the last failure is recorded. On successful execution of a job the error*message and last*error are set to null.
         :param _builtins.bool filter_attack_traffic: When true, excludes DDoS attack traffic from logs. This option is supported for the `http_requests`, `firewall_events`, and `network_analytics_logs` datasets.
@@ -80556,6 +81539,14 @@ class GetLogpushJobsResultResult(dict):
     def destination_conf(self) -> _builtins.str:
         """
         Uniquely identifies a resource (such as an s3 bucket) where data. will be pushed. Additional configuration parameters supported by the destination may be included.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="destinationName")
+    def destination_name(self) -> _builtins.str:
+        """
+        Sanitized destination descriptor with credentials removed.
         """
         ...
     
@@ -83771,8 +84762,8 @@ class GetNotificationPoliciesResultResult(dict):
     def __init__(__self__, *, alert_interval: _builtins.str, alert_type: _builtins.str, created: _builtins.str, description: _builtins.str, enabled: _builtins.bool, filters: outputs.GetNotificationPoliciesResultFiltersResult, id: _builtins.str, mechanisms: outputs.GetNotificationPoliciesResultMechanismsResult, modified: _builtins.str, name: _builtins.str) -> None:
         """
         :param _builtins.str alert_interval: Optional specification of how often to re-alert from the same incident, not support on all alert types.
-        :param _builtins.str alert_type: Refers to which event will trigger a Notification dispatch. You can use the endpoint to get available alert types which then will give you a list of possible values.
-               Available values: "abuse*report*alert", "access*custom*certificate*expiration*type", "advanced*ddos*attack*l4*alert", "advanced*ddos*attack*l7*alert", "advanced*http*alert*error", "bgp*hijack*notification", "billing*usage*alert", "block*notification*block*removed", "block*notification*new*block", "block*notification*review*rejected", "bot*traffic*basic*alert", "brand*protection*alert", "brand*protection*digest", "clickhouse*alert*fw*anomaly", "clickhouse*alert*fw*ent*anomaly", "cloudforce*one*request*notification", "cni*maintenance*notification", "custom*analytics", "custom*bot*detection*alert", "custom*ssl*certificate*event*type", "dedicated*ssl*certificate*event*type", "device*connectivity*anomaly*alert", "dos*attack*l4", "dos*attack*l7", "expiring*service*token*alert", "failing*logpush*job*disabled*alert", "fbm*auto*advertisement", "fbm*dosd*attack", "fbm*volumetric*attack", "health*check*status*notification", "hostname*aop*custom*certificate*expiration*type", "http*alert*edge*error", "http*alert*origin*error", "image*notification", "image*resizing*notification", "incident*alert", "load*balancing*health*alert", "load*balancing*pool*enablement*alert", "logo*match*alert", "magic*tunnel*health*check*event", "magic*wan*tunnel*health", "maintenance*event*notification", "mtls*certificate*store*certificate*expiration*type", "pages*event*alert", "radar*notification", "real*origin*monitoring", "scriptmonitor*alert*new*code*change*detections", "scriptmonitor*alert*new*hosts", "scriptmonitor*alert*new*malicious*hosts", "scriptmonitor*alert*new*malicious*scripts", "scriptmonitor*alert*new*malicious*url", "scriptmonitor*alert*new*max*length*resource*url", "scriptmonitor*alert*new*resources", "secondary*dns*all*primaries*failing", "secondary*dns*primaries*failing", "secondary*dns*warning", "secondary*dns*zone*successfully*updated", "secondary*dns*zone*validation*warning", "security*insights*alert", "sentinel*alert", "stream*live*notifications", "synthetic*test*latency*alert", "synthetic*test*low*availability*alert", "traffic*anomalies*alert", "tunnel*health*event", "tunnel*update*event", "universal*ssl*event*type", "web*analytics*metrics*update", "zone*aop*custom*certificate*expiration*type".
+        :param _builtins.str alert_type: Refers to which event will trigger a Notification dispatch. You can use the endpoint to get available alert types which then will give you a list of possible values. This enum lists every alert type, not the ones a given account can create, since some types depend on entitlements or account type. To get the alert types an account can create, call `GET /accounts/{account_id}/alerting/v3/available_alerts`.
+               Available values: "abuse*report*alert", "access*custom*certificate*expiration*type", "advanced*ddos*attack*l4*alert", "advanced*ddos*attack*l7*alert", "advanced*http*alert*error", "attack*lifecycle", "bgp*advertisement*change", "bgp*hijack*notification", "billing*budget*alert", "billing*usage*alert", "block*notification*block*removed", "block*notification*new*block", "block*notification*review*rejected", "bot*traffic*basic*alert", "brand*protection*alert", "brand*protection*digest", "casb*weekly*digest", "clickhouse*alert*fw*anomaly", "clickhouse*alert*fw*ent*anomaly", "closed*port*scan*alert", "cloudforce*one*request*notification", "cmd*managed*defense*notification", "cni*maintenance*notification", "containers*security*alert", "custom*analytics", "custom*bot*detection*alert", "custom*ssl*certificate*event*type", "dedicated*ssl*certificate*event*type", "device*connectivity*anomaly*alert", "dex*device*connectivity*alert", "dex*synthetic*test*availability*alert", "dex*synthetic*test*latency*alert", "dos*attack*l4", "dos*attack*l7", "executive*communications", "expiring*service*token*alert", "failing*logpush*job*disabled*alert", "fbm*auto*advertisement", "fbm*dosd*attack", "fbm*volumetric*attack", "health*check*status*notification", "hostname*aop*custom*certificate*expiration*type", "http*alert*edge*error", "http*alert*origin*error", "image*notification", "image*resizing*notification", "incident*alert", "leaked*service*token*alert", "load*balancing*health*alert", "load*balancing*pool*enablement*alert", "log*explorer*ingest*rate*limit", "log*explorer*scheduled*query*results*alert", "logo*match*alert", "magic*endpoint*healthcheck*alert", "magic*tunnel*health*check*event", "magic*wan*tunnel*health", "maintenance*event*notification", "mtls*certificate*store*certificate*expiration*type", "open*port*scan*alert", "pages*event*alert", "radar*notification", "real*origin*monitoring", "scriptmonitor*alert*new*code*change*detections", "scriptmonitor*alert*new*hosts", "scriptmonitor*alert*new*malicious*hosts", "scriptmonitor*alert*new*malicious*scripts", "scriptmonitor*alert*new*malicious*url", "scriptmonitor*alert*new*max*length*resource*url", "scriptmonitor*alert*new*resources", "secondary*dns*all*primaries*failing", "secondary*dns*primaries*failing", "secondary*dns*warning", "secondary*dns*zone*successfully*updated", "secondary*dns*zone*validation*warning", "security*insights*alert", "sentinel*alert", "stakeout*credential*leak*alert", "stakeout*saved*query*daily*digest*alert", "stakeout*saved*query*immediate*alert", "stream*live*notifications", "synthetic*test*latency*alert", "synthetic*test*low*availability*alert", "traffic*anomalies*alert", "tunnel*health*event", "tunnel*update*event", "universal*ssl*event*type", "web*analytics*metrics*update", "workers*for*platforms*security*alert", "workers*observability*alert", "workers*observability*real*time*issue", "zone*aop*custom*certificate*expiration_type".
         :param _builtins.str description: Optional description for the Notification policy.
         :param _builtins.bool enabled: Whether or not the Notification policy is enabled.
         :param 'GetNotificationPoliciesResultFiltersArgs' filters: Optional filters that allow you to be alerted only on a subset of events for that alert type based on some criteria. This is only available for select alert types. See alert type documentation for more details.
@@ -83794,8 +84785,8 @@ class GetNotificationPoliciesResultResult(dict):
     @pulumi.getter(name="alertType")
     def alert_type(self) -> _builtins.str:
         """
-        Refers to which event will trigger a Notification dispatch. You can use the endpoint to get available alert types which then will give you a list of possible values.
-        Available values: "abuse*report*alert", "access*custom*certificate*expiration*type", "advanced*ddos*attack*l4*alert", "advanced*ddos*attack*l7*alert", "advanced*http*alert*error", "bgp*hijack*notification", "billing*usage*alert", "block*notification*block*removed", "block*notification*new*block", "block*notification*review*rejected", "bot*traffic*basic*alert", "brand*protection*alert", "brand*protection*digest", "clickhouse*alert*fw*anomaly", "clickhouse*alert*fw*ent*anomaly", "cloudforce*one*request*notification", "cni*maintenance*notification", "custom*analytics", "custom*bot*detection*alert", "custom*ssl*certificate*event*type", "dedicated*ssl*certificate*event*type", "device*connectivity*anomaly*alert", "dos*attack*l4", "dos*attack*l7", "expiring*service*token*alert", "failing*logpush*job*disabled*alert", "fbm*auto*advertisement", "fbm*dosd*attack", "fbm*volumetric*attack", "health*check*status*notification", "hostname*aop*custom*certificate*expiration*type", "http*alert*edge*error", "http*alert*origin*error", "image*notification", "image*resizing*notification", "incident*alert", "load*balancing*health*alert", "load*balancing*pool*enablement*alert", "logo*match*alert", "magic*tunnel*health*check*event", "magic*wan*tunnel*health", "maintenance*event*notification", "mtls*certificate*store*certificate*expiration*type", "pages*event*alert", "radar*notification", "real*origin*monitoring", "scriptmonitor*alert*new*code*change*detections", "scriptmonitor*alert*new*hosts", "scriptmonitor*alert*new*malicious*hosts", "scriptmonitor*alert*new*malicious*scripts", "scriptmonitor*alert*new*malicious*url", "scriptmonitor*alert*new*max*length*resource*url", "scriptmonitor*alert*new*resources", "secondary*dns*all*primaries*failing", "secondary*dns*primaries*failing", "secondary*dns*warning", "secondary*dns*zone*successfully*updated", "secondary*dns*zone*validation*warning", "security*insights*alert", "sentinel*alert", "stream*live*notifications", "synthetic*test*latency*alert", "synthetic*test*low*availability*alert", "traffic*anomalies*alert", "tunnel*health*event", "tunnel*update*event", "universal*ssl*event*type", "web*analytics*metrics*update", "zone*aop*custom*certificate*expiration*type".
+        Refers to which event will trigger a Notification dispatch. You can use the endpoint to get available alert types which then will give you a list of possible values. This enum lists every alert type, not the ones a given account can create, since some types depend on entitlements or account type. To get the alert types an account can create, call `GET /accounts/{account_id}/alerting/v3/available_alerts`.
+        Available values: "abuse*report*alert", "access*custom*certificate*expiration*type", "advanced*ddos*attack*l4*alert", "advanced*ddos*attack*l7*alert", "advanced*http*alert*error", "attack*lifecycle", "bgp*advertisement*change", "bgp*hijack*notification", "billing*budget*alert", "billing*usage*alert", "block*notification*block*removed", "block*notification*new*block", "block*notification*review*rejected", "bot*traffic*basic*alert", "brand*protection*alert", "brand*protection*digest", "casb*weekly*digest", "clickhouse*alert*fw*anomaly", "clickhouse*alert*fw*ent*anomaly", "closed*port*scan*alert", "cloudforce*one*request*notification", "cmd*managed*defense*notification", "cni*maintenance*notification", "containers*security*alert", "custom*analytics", "custom*bot*detection*alert", "custom*ssl*certificate*event*type", "dedicated*ssl*certificate*event*type", "device*connectivity*anomaly*alert", "dex*device*connectivity*alert", "dex*synthetic*test*availability*alert", "dex*synthetic*test*latency*alert", "dos*attack*l4", "dos*attack*l7", "executive*communications", "expiring*service*token*alert", "failing*logpush*job*disabled*alert", "fbm*auto*advertisement", "fbm*dosd*attack", "fbm*volumetric*attack", "health*check*status*notification", "hostname*aop*custom*certificate*expiration*type", "http*alert*edge*error", "http*alert*origin*error", "image*notification", "image*resizing*notification", "incident*alert", "leaked*service*token*alert", "load*balancing*health*alert", "load*balancing*pool*enablement*alert", "log*explorer*ingest*rate*limit", "log*explorer*scheduled*query*results*alert", "logo*match*alert", "magic*endpoint*healthcheck*alert", "magic*tunnel*health*check*event", "magic*wan*tunnel*health", "maintenance*event*notification", "mtls*certificate*store*certificate*expiration*type", "open*port*scan*alert", "pages*event*alert", "radar*notification", "real*origin*monitoring", "scriptmonitor*alert*new*code*change*detections", "scriptmonitor*alert*new*hosts", "scriptmonitor*alert*new*malicious*hosts", "scriptmonitor*alert*new*malicious*scripts", "scriptmonitor*alert*new*malicious*url", "scriptmonitor*alert*new*max*length*resource*url", "scriptmonitor*alert*new*resources", "secondary*dns*all*primaries*failing", "secondary*dns*primaries*failing", "secondary*dns*warning", "secondary*dns*zone*successfully*updated", "secondary*dns*zone*validation*warning", "security*insights*alert", "sentinel*alert", "stakeout*credential*leak*alert", "stakeout*saved*query*daily*digest*alert", "stakeout*saved*query*immediate*alert", "stream*live*notifications", "synthetic*test*latency*alert", "synthetic*test*low*availability*alert", "traffic*anomalies*alert", "tunnel*health*event", "tunnel*update*event", "universal*ssl*event*type", "web*analytics*metrics*update", "workers*for*platforms*security*alert", "workers*observability*alert", "workers*observability*real*time*issue", "zone*aop*custom*certificate*expiration_type".
         """
         ...
     
@@ -83861,7 +84852,7 @@ class GetNotificationPoliciesResultResult(dict):
 
 @pulumi.output_type
 class GetNotificationPoliciesResultFiltersResult(dict):
-    def __init__(__self__, *, actions: Sequence[_builtins.str], affected_asns: Sequence[_builtins.str], affected_components: Sequence[_builtins.str], affected_locations: Sequence[_builtins.str], airport_codes: Sequence[_builtins.str], alert_trigger_preferences: Sequence[_builtins.str], alert_trigger_preferences_values: Sequence[_builtins.str], enableds: Sequence[_builtins.str], environments: Sequence[_builtins.str], event_sources: Sequence[_builtins.str], event_types: Sequence[_builtins.str], events: Sequence[_builtins.str], group_bies: Sequence[_builtins.str], health_check_ids: Sequence[_builtins.str], incident_impacts: Sequence[_builtins.str], input_ids: Sequence[_builtins.str], insight_classes: Sequence[_builtins.str], limits: Sequence[_builtins.str], logo_tags: Sequence[_builtins.str], megabits_per_seconds: Sequence[_builtins.str], new_healths: Sequence[_builtins.str], new_statuses: Sequence[_builtins.str], packets_per_seconds: Sequence[_builtins.str], pool_ids: Sequence[_builtins.str], pop_names: Sequence[_builtins.str], products: Sequence[_builtins.str], project_ids: Sequence[_builtins.str], protocols: Sequence[_builtins.str], query_tags: Sequence[_builtins.str], requests_per_seconds: Sequence[_builtins.str], selectors: Sequence[_builtins.str], services: Sequence[_builtins.str], slos: Sequence[_builtins.str], statuses: Sequence[_builtins.str], target_hostnames: Sequence[_builtins.str], target_ips: Sequence[_builtins.str], target_zone_names: Sequence[_builtins.str], token_ids: Sequence[_builtins.str], traffic_exclusions: Sequence[_builtins.str], tunnel_ids: Sequence[_builtins.str], tunnel_names: Sequence[_builtins.str], types: Sequence[_builtins.str], wheres: Sequence[_builtins.str], zones: Sequence[_builtins.str]) -> None:
+    def __init__(__self__, *, actions: Sequence[_builtins.str], affected_asns: Sequence[_builtins.str], affected_components: Sequence[_builtins.str], affected_locations: Sequence[_builtins.str], airport_codes: Sequence[_builtins.str], alert_trigger_preferences: Sequence[_builtins.str], alert_trigger_preferences_long_windows: Sequence[_builtins.str], alert_trigger_preferences_minimum_thresholds: Sequence[_builtins.str], alert_trigger_preferences_operators: Sequence[_builtins.str], alert_trigger_preferences_short_windows: Sequence[_builtins.str], alert_trigger_preferences_values: Sequence[_builtins.str], check_ids: Sequence[_builtins.str], enableds: Sequence[_builtins.str], environments: Sequence[_builtins.str], event_sources: Sequence[_builtins.str], event_types: Sequence[_builtins.str], events: Sequence[_builtins.str], execution_intervals: Sequence[_builtins.str], group_bies: Sequence[_builtins.str], health_check_ids: Sequence[_builtins.str], incident_impacts: Sequence[_builtins.str], input_ids: Sequence[_builtins.str], insight_classes: Sequence[_builtins.str], limits: Sequence[_builtins.str], logo_tags: Sequence[_builtins.str], megabits_per_seconds: Sequence[_builtins.str], new_healths: Sequence[_builtins.str], new_statuses: Sequence[_builtins.str], packets_per_seconds: Sequence[_builtins.str], pool_ids: Sequence[_builtins.str], pop_names: Sequence[_builtins.str], products: Sequence[_builtins.str], project_ids: Sequence[_builtins.str], protocols: Sequence[_builtins.str], query_ids: Sequence[_builtins.str], query_tags: Sequence[_builtins.str], requests_per_seconds: Sequence[_builtins.str], selectors: Sequence[_builtins.str], services: Sequence[_builtins.str], slos: Sequence[_builtins.str], sources: Sequence[_builtins.str], statuses: Sequence[_builtins.str], target_hostnames: Sequence[_builtins.str], target_ips: Sequence[_builtins.str], target_zone_names: Sequence[_builtins.str], token_ids: Sequence[_builtins.str], total_spend_dollars: Sequence[_builtins.str], traffic_exclusions: Sequence[_builtins.str], tunnel_ids: Sequence[_builtins.str], tunnel_names: Sequence[_builtins.str], types: Sequence[_builtins.str], wheres: Sequence[_builtins.str], zones: Sequence[_builtins.str]) -> None:
         """
         :param Sequence[_builtins.str] actions: Usage depends on specific alert type
         :param Sequence[_builtins.str] affected_asns: Used for configuring radar_notification
@@ -83869,12 +84860,18 @@ class GetNotificationPoliciesResultFiltersResult(dict):
         :param Sequence[_builtins.str] affected_locations: Used for configuring radar_notification
         :param Sequence[_builtins.str] airport_codes: Used for configuring maintenance*event*notification
         :param Sequence[_builtins.str] alert_trigger_preferences: Usage depends on specific alert type
+        :param Sequence[_builtins.str] alert_trigger_preferences_long_windows: Usage depends on specific alert type. Takes at most one value, a duration such as `4h`. custom*analytics requires it when alert*trigger*preferences is slo, zscore*spike, zscore*drop or zscore*spike*and*drop. There it must be at most 24h, and for the z-score types at least six times alert*trigger*preferences*short*window.
+        :param Sequence[_builtins.str] alert_trigger_preferences_minimum_thresholds: Usage depends on specific alert type. Takes at most one value, a number as a string.
+        :param Sequence[_builtins.str] alert_trigger_preferences_operators: Used for configuring custom*analytics, which requires it. Takes exactly one value, the operator that compares the result with alert*trigger*preferences*value. It must be `<` unless alert*trigger*preferences is threshold.
+        :param Sequence[_builtins.str] alert_trigger_preferences_short_windows: Usage depends on specific alert type. Takes at most one value, a duration such as `5m`. custom*analytics requires it, and it must be at least 1m there. queues*lag_alert requires it, at least 5m.
         :param Sequence[_builtins.str] alert_trigger_preferences_values: Usage depends on specific alert type
+        :param Sequence[_builtins.str] check_ids: Used for configuring magic*endpoint*healthcheck*alert. Takes one or more health check IDs, each a UUID. That alert type requires check*id together with alert*trigger*preferences set to slo, a numeric alert*trigger*preferences_value, and selectors set to failures.
         :param Sequence[_builtins.str] enableds: Used for configuring load*balancing*pool*enablement*alert
         :param Sequence[_builtins.str] environments: Used for configuring pages*event*alert
         :param Sequence[_builtins.str] event_sources: Used for configuring load*balancing*health_alert
         :param Sequence[_builtins.str] event_types: Usage depends on specific alert type
         :param Sequence[_builtins.str] events: Used for configuring pages*event*alert
+        :param Sequence[_builtins.str] execution_intervals: Used for configuring custom*analytics when source is sql*api. Other sources reject it. Takes at most one value, how often the query runs, as a duration in whole seconds such as `5m`. It can't be shorter than the minimum for the query, which is 1m, or 10m for Log Explorer datasets. If it's omitted, the API sets it to that minimum.
         :param Sequence[_builtins.str] group_bies: Usage depends on specific alert type
         :param Sequence[_builtins.str] health_check_ids: Used for configuring health*check*status_notification
         :param Sequence[_builtins.str] incident_impacts: Used for configuring incident_alert
@@ -83891,16 +84888,19 @@ class GetNotificationPoliciesResultFiltersResult(dict):
         :param Sequence[_builtins.str] products: Used for configuring billing*usage*alert
         :param Sequence[_builtins.str] project_ids: Used for configuring pages*event*alert
         :param Sequence[_builtins.str] protocols: Used for configuring advanced*ddos*attack*l4*alert
+        :param Sequence[_builtins.str] query_ids: Used for configuring stakeout*saved*query*daily*digest*alert and stakeout*saved*query*immediate_alert, which require it. Takes exactly one value, the saved query ID.
         :param Sequence[_builtins.str] query_tags: Usage depends on specific alert type
         :param Sequence[_builtins.str] requests_per_seconds: Used for configuring advanced*ddos*attack*l7*alert
         :param Sequence[_builtins.str] selectors: Usage depends on specific alert type
         :param Sequence[_builtins.str] services: Used for configuring clickhouse*alert*fw*ent*anomaly
         :param Sequence[_builtins.str] slos: Usage depends on specific alert type
+        :param Sequence[_builtins.str] sources: Used for configuring custom_analytics, which requires it. Takes exactly one value, the dataset the alert queries.
         :param Sequence[_builtins.str] statuses: Used for configuring health*check*status_notification
         :param Sequence[_builtins.str] target_hostnames: Used for configuring advanced*ddos*attack*l7*alert
         :param Sequence[_builtins.str] target_ips: Used for configuring advanced*ddos*attack*l4*alert
         :param Sequence[_builtins.str] target_zone_names: Used for configuring advanced*ddos*attack*l7*alert
         :param Sequence[_builtins.str] token_ids: Access service token IDs to include for expiring*service*token_alert. Omit this property to include all current and future service tokens.
+        :param Sequence[_builtins.str] total_spend_dollars: Used for configuring billing*budget*alert. Takes exactly one value, the budget threshold in US dollars, as a string greater than zero.
         :param Sequence[_builtins.str] traffic_exclusions: Used for configuring traffic*anomalies*alert
         :param Sequence[_builtins.str] tunnel_ids: Used for configuring tunnel*health*event
         :param Sequence[_builtins.str] tunnel_names: Usage depends on specific alert type
@@ -83959,10 +84959,50 @@ class GetNotificationPoliciesResultFiltersResult(dict):
         ...
     
     @_builtins.property
+    @pulumi.getter(name="alertTriggerPreferencesLongWindows")
+    def alert_trigger_preferences_long_windows(self) -> Sequence[_builtins.str]:
+        """
+        Usage depends on specific alert type. Takes at most one value, a duration such as `4h`. custom*analytics requires it when alert*trigger*preferences is slo, zscore*spike, zscore*drop or zscore*spike*and*drop. There it must be at most 24h, and for the z-score types at least six times alert*trigger*preferences*short*window.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="alertTriggerPreferencesMinimumThresholds")
+    def alert_trigger_preferences_minimum_thresholds(self) -> Sequence[_builtins.str]:
+        """
+        Usage depends on specific alert type. Takes at most one value, a number as a string.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="alertTriggerPreferencesOperators")
+    def alert_trigger_preferences_operators(self) -> Sequence[_builtins.str]:
+        """
+        Used for configuring custom*analytics, which requires it. Takes exactly one value, the operator that compares the result with alert*trigger*preferences*value. It must be `<` unless alert*trigger*preferences is threshold.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="alertTriggerPreferencesShortWindows")
+    def alert_trigger_preferences_short_windows(self) -> Sequence[_builtins.str]:
+        """
+        Usage depends on specific alert type. Takes at most one value, a duration such as `5m`. custom*analytics requires it, and it must be at least 1m there. queues*lag_alert requires it, at least 5m.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="alertTriggerPreferencesValues")
     def alert_trigger_preferences_values(self) -> Sequence[_builtins.str]:
         """
         Usage depends on specific alert type
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="checkIds")
+    def check_ids(self) -> Sequence[_builtins.str]:
+        """
+        Used for configuring magic*endpoint*healthcheck*alert. Takes one or more health check IDs, each a UUID. That alert type requires check*id together with alert*trigger*preferences set to slo, a numeric alert*trigger*preferences_value, and selectors set to failures.
         """
         ...
     
@@ -84003,6 +85043,14 @@ class GetNotificationPoliciesResultFiltersResult(dict):
     def events(self) -> Sequence[_builtins.str]:
         """
         Used for configuring pages*event*alert
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="executionIntervals")
+    def execution_intervals(self) -> Sequence[_builtins.str]:
+        """
+        Used for configuring custom*analytics when source is sql*api. Other sources reject it. Takes at most one value, how often the query runs, as a duration in whole seconds such as `5m`. It can't be shorter than the minimum for the query, which is 1m, or 10m for Log Explorer datasets. If it's omitted, the API sets it to that minimum.
         """
         ...
     
@@ -84135,6 +85183,14 @@ class GetNotificationPoliciesResultFiltersResult(dict):
         ...
     
     @_builtins.property
+    @pulumi.getter(name="queryIds")
+    def query_ids(self) -> Sequence[_builtins.str]:
+        """
+        Used for configuring stakeout*saved*query*daily*digest*alert and stakeout*saved*query*immediate_alert, which require it. Takes exactly one value, the saved query ID.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="queryTags")
     def query_tags(self) -> Sequence[_builtins.str]:
         """
@@ -84176,6 +85232,14 @@ class GetNotificationPoliciesResultFiltersResult(dict):
     
     @_builtins.property
     @pulumi.getter
+    def sources(self) -> Sequence[_builtins.str]:
+        """
+        Used for configuring custom_analytics, which requires it. Takes exactly one value, the dataset the alert queries.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
     def statuses(self) -> Sequence[_builtins.str]:
         """
         Used for configuring health*check*status_notification
@@ -84211,6 +85275,14 @@ class GetNotificationPoliciesResultFiltersResult(dict):
     def token_ids(self) -> Sequence[_builtins.str]:
         """
         Access service token IDs to include for expiring*service*token_alert. Omit this property to include all current and future service tokens.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="totalSpendDollars")
+    def total_spend_dollars(self) -> Sequence[_builtins.str]:
+        """
+        Used for configuring billing*budget*alert. Takes exactly one value, the budget threshold in US dollars, as a string greater than zero.
         """
         ...
     
@@ -84342,7 +85414,7 @@ class GetNotificationPoliciesResultMechanismsWebhookResult(dict):
 
 @pulumi.output_type
 class GetNotificationPolicyFiltersResult(dict):
-    def __init__(__self__, *, actions: Sequence[_builtins.str], affected_asns: Sequence[_builtins.str], affected_components: Sequence[_builtins.str], affected_locations: Sequence[_builtins.str], airport_codes: Sequence[_builtins.str], alert_trigger_preferences: Sequence[_builtins.str], alert_trigger_preferences_values: Sequence[_builtins.str], enableds: Sequence[_builtins.str], environments: Sequence[_builtins.str], event_sources: Sequence[_builtins.str], event_types: Sequence[_builtins.str], events: Sequence[_builtins.str], group_bies: Sequence[_builtins.str], health_check_ids: Sequence[_builtins.str], incident_impacts: Sequence[_builtins.str], input_ids: Sequence[_builtins.str], insight_classes: Sequence[_builtins.str], limits: Sequence[_builtins.str], logo_tags: Sequence[_builtins.str], megabits_per_seconds: Sequence[_builtins.str], new_healths: Sequence[_builtins.str], new_statuses: Sequence[_builtins.str], packets_per_seconds: Sequence[_builtins.str], pool_ids: Sequence[_builtins.str], pop_names: Sequence[_builtins.str], products: Sequence[_builtins.str], project_ids: Sequence[_builtins.str], protocols: Sequence[_builtins.str], query_tags: Sequence[_builtins.str], requests_per_seconds: Sequence[_builtins.str], selectors: Sequence[_builtins.str], services: Sequence[_builtins.str], slos: Sequence[_builtins.str], statuses: Sequence[_builtins.str], target_hostnames: Sequence[_builtins.str], target_ips: Sequence[_builtins.str], target_zone_names: Sequence[_builtins.str], token_ids: Sequence[_builtins.str], traffic_exclusions: Sequence[_builtins.str], tunnel_ids: Sequence[_builtins.str], tunnel_names: Sequence[_builtins.str], types: Sequence[_builtins.str], wheres: Sequence[_builtins.str], zones: Sequence[_builtins.str]) -> None:
+    def __init__(__self__, *, actions: Sequence[_builtins.str], affected_asns: Sequence[_builtins.str], affected_components: Sequence[_builtins.str], affected_locations: Sequence[_builtins.str], airport_codes: Sequence[_builtins.str], alert_trigger_preferences: Sequence[_builtins.str], alert_trigger_preferences_long_windows: Sequence[_builtins.str], alert_trigger_preferences_minimum_thresholds: Sequence[_builtins.str], alert_trigger_preferences_operators: Sequence[_builtins.str], alert_trigger_preferences_short_windows: Sequence[_builtins.str], alert_trigger_preferences_values: Sequence[_builtins.str], check_ids: Sequence[_builtins.str], enableds: Sequence[_builtins.str], environments: Sequence[_builtins.str], event_sources: Sequence[_builtins.str], event_types: Sequence[_builtins.str], events: Sequence[_builtins.str], execution_intervals: Sequence[_builtins.str], group_bies: Sequence[_builtins.str], health_check_ids: Sequence[_builtins.str], incident_impacts: Sequence[_builtins.str], input_ids: Sequence[_builtins.str], insight_classes: Sequence[_builtins.str], limits: Sequence[_builtins.str], logo_tags: Sequence[_builtins.str], megabits_per_seconds: Sequence[_builtins.str], new_healths: Sequence[_builtins.str], new_statuses: Sequence[_builtins.str], packets_per_seconds: Sequence[_builtins.str], pool_ids: Sequence[_builtins.str], pop_names: Sequence[_builtins.str], products: Sequence[_builtins.str], project_ids: Sequence[_builtins.str], protocols: Sequence[_builtins.str], query_ids: Sequence[_builtins.str], query_tags: Sequence[_builtins.str], requests_per_seconds: Sequence[_builtins.str], selectors: Sequence[_builtins.str], services: Sequence[_builtins.str], slos: Sequence[_builtins.str], sources: Sequence[_builtins.str], statuses: Sequence[_builtins.str], target_hostnames: Sequence[_builtins.str], target_ips: Sequence[_builtins.str], target_zone_names: Sequence[_builtins.str], token_ids: Sequence[_builtins.str], total_spend_dollars: Sequence[_builtins.str], traffic_exclusions: Sequence[_builtins.str], tunnel_ids: Sequence[_builtins.str], tunnel_names: Sequence[_builtins.str], types: Sequence[_builtins.str], wheres: Sequence[_builtins.str], zones: Sequence[_builtins.str]) -> None:
         """
         :param Sequence[_builtins.str] actions: Usage depends on specific alert type
         :param Sequence[_builtins.str] affected_asns: Used for configuring radar_notification
@@ -84350,12 +85422,18 @@ class GetNotificationPolicyFiltersResult(dict):
         :param Sequence[_builtins.str] affected_locations: Used for configuring radar_notification
         :param Sequence[_builtins.str] airport_codes: Used for configuring maintenance*event*notification
         :param Sequence[_builtins.str] alert_trigger_preferences: Usage depends on specific alert type
+        :param Sequence[_builtins.str] alert_trigger_preferences_long_windows: Usage depends on specific alert type. Takes at most one value, a duration such as `4h`. custom*analytics requires it when alert*trigger*preferences is slo, zscore*spike, zscore*drop or zscore*spike*and*drop. There it must be at most 24h, and for the z-score types at least six times alert*trigger*preferences*short*window.
+        :param Sequence[_builtins.str] alert_trigger_preferences_minimum_thresholds: Usage depends on specific alert type. Takes at most one value, a number as a string.
+        :param Sequence[_builtins.str] alert_trigger_preferences_operators: Used for configuring custom*analytics, which requires it. Takes exactly one value, the operator that compares the result with alert*trigger*preferences*value. It must be `<` unless alert*trigger*preferences is threshold.
+        :param Sequence[_builtins.str] alert_trigger_preferences_short_windows: Usage depends on specific alert type. Takes at most one value, a duration such as `5m`. custom*analytics requires it, and it must be at least 1m there. queues*lag_alert requires it, at least 5m.
         :param Sequence[_builtins.str] alert_trigger_preferences_values: Usage depends on specific alert type
+        :param Sequence[_builtins.str] check_ids: Used for configuring magic*endpoint*healthcheck*alert. Takes one or more health check IDs, each a UUID. That alert type requires check*id together with alert*trigger*preferences set to slo, a numeric alert*trigger*preferences_value, and selectors set to failures.
         :param Sequence[_builtins.str] enableds: Used for configuring load*balancing*pool*enablement*alert
         :param Sequence[_builtins.str] environments: Used for configuring pages*event*alert
         :param Sequence[_builtins.str] event_sources: Used for configuring load*balancing*health_alert
         :param Sequence[_builtins.str] event_types: Usage depends on specific alert type
         :param Sequence[_builtins.str] events: Used for configuring pages*event*alert
+        :param Sequence[_builtins.str] execution_intervals: Used for configuring custom*analytics when source is sql*api. Other sources reject it. Takes at most one value, how often the query runs, as a duration in whole seconds such as `5m`. It can't be shorter than the minimum for the query, which is 1m, or 10m for Log Explorer datasets. If it's omitted, the API sets it to that minimum.
         :param Sequence[_builtins.str] group_bies: Usage depends on specific alert type
         :param Sequence[_builtins.str] health_check_ids: Used for configuring health*check*status_notification
         :param Sequence[_builtins.str] incident_impacts: Used for configuring incident_alert
@@ -84372,16 +85450,19 @@ class GetNotificationPolicyFiltersResult(dict):
         :param Sequence[_builtins.str] products: Used for configuring billing*usage*alert
         :param Sequence[_builtins.str] project_ids: Used for configuring pages*event*alert
         :param Sequence[_builtins.str] protocols: Used for configuring advanced*ddos*attack*l4*alert
+        :param Sequence[_builtins.str] query_ids: Used for configuring stakeout*saved*query*daily*digest*alert and stakeout*saved*query*immediate_alert, which require it. Takes exactly one value, the saved query ID.
         :param Sequence[_builtins.str] query_tags: Usage depends on specific alert type
         :param Sequence[_builtins.str] requests_per_seconds: Used for configuring advanced*ddos*attack*l7*alert
         :param Sequence[_builtins.str] selectors: Usage depends on specific alert type
         :param Sequence[_builtins.str] services: Used for configuring clickhouse*alert*fw*ent*anomaly
         :param Sequence[_builtins.str] slos: Usage depends on specific alert type
+        :param Sequence[_builtins.str] sources: Used for configuring custom_analytics, which requires it. Takes exactly one value, the dataset the alert queries.
         :param Sequence[_builtins.str] statuses: Used for configuring health*check*status_notification
         :param Sequence[_builtins.str] target_hostnames: Used for configuring advanced*ddos*attack*l7*alert
         :param Sequence[_builtins.str] target_ips: Used for configuring advanced*ddos*attack*l4*alert
         :param Sequence[_builtins.str] target_zone_names: Used for configuring advanced*ddos*attack*l7*alert
         :param Sequence[_builtins.str] token_ids: Access service token IDs to include for expiring*service*token_alert. Omit this property to include all current and future service tokens.
+        :param Sequence[_builtins.str] total_spend_dollars: Used for configuring billing*budget*alert. Takes exactly one value, the budget threshold in US dollars, as a string greater than zero.
         :param Sequence[_builtins.str] traffic_exclusions: Used for configuring traffic*anomalies*alert
         :param Sequence[_builtins.str] tunnel_ids: Used for configuring tunnel*health*event
         :param Sequence[_builtins.str] tunnel_names: Usage depends on specific alert type
@@ -84440,10 +85521,50 @@ class GetNotificationPolicyFiltersResult(dict):
         ...
     
     @_builtins.property
+    @pulumi.getter(name="alertTriggerPreferencesLongWindows")
+    def alert_trigger_preferences_long_windows(self) -> Sequence[_builtins.str]:
+        """
+        Usage depends on specific alert type. Takes at most one value, a duration such as `4h`. custom*analytics requires it when alert*trigger*preferences is slo, zscore*spike, zscore*drop or zscore*spike*and*drop. There it must be at most 24h, and for the z-score types at least six times alert*trigger*preferences*short*window.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="alertTriggerPreferencesMinimumThresholds")
+    def alert_trigger_preferences_minimum_thresholds(self) -> Sequence[_builtins.str]:
+        """
+        Usage depends on specific alert type. Takes at most one value, a number as a string.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="alertTriggerPreferencesOperators")
+    def alert_trigger_preferences_operators(self) -> Sequence[_builtins.str]:
+        """
+        Used for configuring custom*analytics, which requires it. Takes exactly one value, the operator that compares the result with alert*trigger*preferences*value. It must be `<` unless alert*trigger*preferences is threshold.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="alertTriggerPreferencesShortWindows")
+    def alert_trigger_preferences_short_windows(self) -> Sequence[_builtins.str]:
+        """
+        Usage depends on specific alert type. Takes at most one value, a duration such as `5m`. custom*analytics requires it, and it must be at least 1m there. queues*lag_alert requires it, at least 5m.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="alertTriggerPreferencesValues")
     def alert_trigger_preferences_values(self) -> Sequence[_builtins.str]:
         """
         Usage depends on specific alert type
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="checkIds")
+    def check_ids(self) -> Sequence[_builtins.str]:
+        """
+        Used for configuring magic*endpoint*healthcheck*alert. Takes one or more health check IDs, each a UUID. That alert type requires check*id together with alert*trigger*preferences set to slo, a numeric alert*trigger*preferences_value, and selectors set to failures.
         """
         ...
     
@@ -84484,6 +85605,14 @@ class GetNotificationPolicyFiltersResult(dict):
     def events(self) -> Sequence[_builtins.str]:
         """
         Used for configuring pages*event*alert
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="executionIntervals")
+    def execution_intervals(self) -> Sequence[_builtins.str]:
+        """
+        Used for configuring custom*analytics when source is sql*api. Other sources reject it. Takes at most one value, how often the query runs, as a duration in whole seconds such as `5m`. It can't be shorter than the minimum for the query, which is 1m, or 10m for Log Explorer datasets. If it's omitted, the API sets it to that minimum.
         """
         ...
     
@@ -84616,6 +85745,14 @@ class GetNotificationPolicyFiltersResult(dict):
         ...
     
     @_builtins.property
+    @pulumi.getter(name="queryIds")
+    def query_ids(self) -> Sequence[_builtins.str]:
+        """
+        Used for configuring stakeout*saved*query*daily*digest*alert and stakeout*saved*query*immediate_alert, which require it. Takes exactly one value, the saved query ID.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="queryTags")
     def query_tags(self) -> Sequence[_builtins.str]:
         """
@@ -84657,6 +85794,14 @@ class GetNotificationPolicyFiltersResult(dict):
     
     @_builtins.property
     @pulumi.getter
+    def sources(self) -> Sequence[_builtins.str]:
+        """
+        Used for configuring custom_analytics, which requires it. Takes exactly one value, the dataset the alert queries.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
     def statuses(self) -> Sequence[_builtins.str]:
         """
         Used for configuring health*check*status_notification
@@ -84692,6 +85837,14 @@ class GetNotificationPolicyFiltersResult(dict):
     def token_ids(self) -> Sequence[_builtins.str]:
         """
         Access service token IDs to include for expiring*service*token_alert. Omit this property to include all current and future service tokens.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="totalSpendDollars")
+    def total_spend_dollars(self) -> Sequence[_builtins.str]:
+        """
+        Used for configuring billing*budget*alert. Takes exactly one value, the budget threshold in US dollars, as a string greater than zero.
         """
         ...
     
@@ -85664,7 +86817,7 @@ class GetOrganizationsNameResult(dict):
 
 @pulumi.output_type
 class GetOrganizationsParentResult(dict):
-    def __init__(__self__, *, id: _builtins.str) -> None:
+    def __init__(__self__, *, id: Optional[_builtins.str] = ...) -> None:
         """
         :param _builtins.str id: Filter the list of organizations to the ones that are a sub-organization
                of the specified organization.
@@ -85673,7 +86826,7 @@ class GetOrganizationsParentResult(dict):
     
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> Optional[_builtins.str]:
         """
         Filter the list of organizations to the ones that are a sub-organization
         of the specified organization.
@@ -92044,6 +93197,44 @@ class GetPipelineSinkSchemaFieldResult(dict):
     def unit(self) -> _builtins.str:
         """
         Available values: "second", "millisecond", "microsecond", "nanosecond".
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class GetPipelineSinkUsedByResult(dict):
+    def __init__(__self__, *, href: _builtins.str, id: _builtins.str, type: _builtins.str) -> None:
+        """
+        :param _builtins.str href: Indicates the API URL of the pipeline.
+        :param _builtins.str id: Indicates the unique identifier of the pipeline.
+        :param _builtins.str type: Indicates the type of resource using this sink.
+               Available values: "pipeline".
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def href(self) -> _builtins.str:
+        """
+        Indicates the API URL of the pipeline.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def id(self) -> _builtins.str:
+        """
+        Indicates the unique identifier of the pipeline.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def type(self) -> _builtins.str:
+        """
+        Indicates the type of resource using this sink.
+        Available values: "pipeline".
         """
         ...
     
@@ -99935,19 +101126,24 @@ class GetStreamWatermarksResultResult(dict):
 
 @pulumi.output_type
 class GetStreamsResultResult(dict):
-    def __init__(__self__, *, allowed_origins: Sequence[_builtins.str], clipped_from: _builtins.str, created: _builtins.str, creator: _builtins.str, duration: _builtins.float, input: outputs.GetStreamsResultInputResult, live_input: _builtins.str, max_duration_seconds: _builtins.int, max_size_bytes: _builtins.int, meta: _builtins.str, modified: _builtins.str, playback: outputs.GetStreamsResultPlaybackResult, preview: _builtins.str, public_details: outputs.GetStreamsResultPublicDetailsResult, ready_to_stream: _builtins.bool, ready_to_stream_at: _builtins.str, require_signed_urls: _builtins.bool, scheduled_deletion: _builtins.str, size: _builtins.float, status: outputs.GetStreamsResultStatusResult, thumbnail: _builtins.str, thumbnail_timestamp_pct: _builtins.float, uid: _builtins.str, upload_expiry: _builtins.str, uploaded: _builtins.str, watermark: outputs.GetStreamsResultWatermarkResult) -> None:
+    def __init__(__self__, *, allowed_origins: Sequence[_builtins.str], clipped_from: _builtins.str, created: _builtins.str, creator: _builtins.str, customer_code: _builtins.str, duration: _builtins.float, encoding_mode: _builtins.str, input: outputs.GetStreamsResultInputResult, live_input: _builtins.str, max_duration_seconds: _builtins.int, max_size_bytes: _builtins.int, meta: _builtins.str, modified: _builtins.str, playback: outputs.GetStreamsResultPlaybackResult, preview: _builtins.str, preview_status: _builtins.str, public_details: outputs.GetStreamsResultPublicDetailsResult, ready_to_stream: _builtins.bool, ready_to_stream_at: _builtins.str, require_signed_urls: _builtins.bool, scheduled_deletion: _builtins.str, size: _builtins.float, status: outputs.GetStreamsResultStatusResult, thumbnail: _builtins.str, thumbnail_timestamp_pct: _builtins.float, uid: _builtins.str, upload_expiry: _builtins.str, uploaded: _builtins.str, watermark: outputs.GetStreamsResultWatermarkResult) -> None:
         """
         :param Sequence[_builtins.str] allowed_origins: Lists the origins allowed to display the video. Enter allowed origin domains in an array and use `*` for wildcard subdomains. Empty arrays allow the video to be viewed on any origin.
         :param _builtins.str clipped_from: The unique identifier of the source video this video was clipped from.
         :param _builtins.str created: The date and time the media item was created.
         :param _builtins.str creator: A user-defined identifier for the media creator.
+        :param _builtins.str customer_code: The account's unique customer code.
         :param _builtins.float duration: The duration of the video in seconds. A value of `-1` means the duration is unknown. The duration becomes available after the upload and before the video is ready.
+        :param _builtins.str encoding_mode: Specifies whether to generate a preview rendition before the standard encoding ladder. `default` generates only the standard encoding ladder. `previewFirst` generates a preview rendition first.
+               Available values: "default", "previewFirst".
         :param _builtins.str live_input: The live input ID used to upload a video with Stream Live.
         :param _builtins.int max_duration_seconds: The maximum duration in seconds for a video upload. Can be set for a video that is not yet uploaded to limit its duration. Uploads that exceed the specified duration will fail during processing. A value of `-1` means the value is unknown.
         :param _builtins.int max_size_bytes: The maximum size in bytes for the video upload.
         :param _builtins.str meta: A user modifiable key-value store used to reference other systems of record for managing videos.
         :param _builtins.str modified: The date and time the media item was last modified.
         :param _builtins.str preview: The video's preview page URI. This field is omitted until encoding is complete.
+        :param _builtins.str preview_status: Reports the current status of preview generation. This value is `null` when `encodingMode` is `default`.
+               Available values: "pending", "ready", "error", "not-eligible-container", "not-eligible-video-codec", "not-eligible-audio-codec", "not-eligible-resolution", "not-eligible-bitrate", "not-eligible-gop", "not-eligible-pixel-format", "not-eligible-edit-list".
         :param 'GetStreamsResultPublicDetailsArgs' public_details: Public details for the video including title, share link, channel link, and logo.
         :param _builtins.bool ready_to_stream: Indicates whether the video is playable. The field is empty if the video is not ready for viewing or the live stream is still in progress.
         :param _builtins.str ready_to_stream_at: Indicates the time at which the video became playable. The field is empty if the video is not ready for viewing or the live stream is still in progress.
@@ -99996,10 +101192,27 @@ class GetStreamsResultResult(dict):
         ...
     
     @_builtins.property
+    @pulumi.getter(name="customerCode")
+    def customer_code(self) -> _builtins.str:
+        """
+        The account's unique customer code.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter
     def duration(self) -> _builtins.float:
         """
         The duration of the video in seconds. A value of `-1` means the duration is unknown. The duration becomes available after the upload and before the video is ready.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="encodingMode")
+    def encoding_mode(self) -> _builtins.str:
+        """
+        Specifies whether to generate a preview rendition before the standard encoding ladder. `default` generates only the standard encoding ladder. `previewFirst` generates a preview rendition first.
+        Available values: "default", "previewFirst".
         """
         ...
     
@@ -100058,6 +101271,15 @@ class GetStreamsResultResult(dict):
     def preview(self) -> _builtins.str:
         """
         The video's preview page URI. This field is omitted until encoding is complete.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="previewStatus")
+    def preview_status(self) -> _builtins.str:
+        """
+        Reports the current status of preview generation. This value is `null` when `encodingMode` is `default`.
+        Available values: "pending", "ready", "error", "not-eligible-container", "not-eligible-video-codec", "not-eligible-audio-codec", "not-eligible-resolution", "not-eligible-bitrate", "not-eligible-gop", "not-eligible-pixel-format", "not-eligible-edit-list".
         """
         ...
     
@@ -103346,14 +104568,23 @@ class GetWorkerFilterResult(dict):
 
 @pulumi.output_type
 class GetWorkerObservabilityResult(dict):
-    def __init__(__self__, *, enabled: _builtins.bool, head_sampling_rate: _builtins.float, issues: outputs.GetWorkerObservabilityIssuesResult, logs: outputs.GetWorkerObservabilityLogsResult, redact_query_string: _builtins.bool, traces: outputs.GetWorkerObservabilityTracesResult) -> None:
+    def __init__(__self__, *, agents: outputs.GetWorkerObservabilityAgentsResult, enabled: _builtins.bool, head_sampling_rate: _builtins.float, issues: outputs.GetWorkerObservabilityIssuesResult, logs: outputs.GetWorkerObservabilityLogsResult, redact_query_string: _builtins.bool, traces: outputs.GetWorkerObservabilityTracesResult) -> None:
         """
+        :param 'GetWorkerObservabilityAgentsArgs' agents: Agents observability settings for the Worker.
         :param _builtins.bool enabled: Whether observability is enabled for the Worker.
         :param _builtins.float head_sampling_rate: The sampling rate for observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
         :param 'GetWorkerObservabilityIssuesArgs' issues: Real-time Issues settings for the Worker.
         :param 'GetWorkerObservabilityLogsArgs' logs: Log settings for the Worker.
         :param _builtins.bool redact_query_string: Whether query strings are removed from request URLs in logs and traces.
         :param 'GetWorkerObservabilityTracesArgs' traces: Trace settings for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def agents(self) -> outputs.GetWorkerObservabilityAgentsResult:
+        """
+        Agents observability settings for the Worker.
         """
         ...
     
@@ -103402,6 +104633,42 @@ class GetWorkerObservabilityResult(dict):
     def traces(self) -> outputs.GetWorkerObservabilityTracesResult:
         """
         Trace settings for the Worker.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class GetWorkerObservabilityAgentsResult(dict):
+    def __init__(__self__, *, enabled: _builtins.bool, head_sampling_rate: _builtins.float, persist: _builtins.bool) -> None:
+        """
+        :param _builtins.bool enabled: Whether Agents observability is enabled for the Worker.
+        :param _builtins.float head_sampling_rate: The sampling rate for Agents observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
+        :param _builtins.bool persist: Whether Agents observability data is persisted for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def enabled(self) -> _builtins.bool:
+        """
+        Whether Agents observability is enabled for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="headSamplingRate")
+    def head_sampling_rate(self) -> _builtins.float:
+        """
+        The sampling rate for Agents observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def persist(self) -> _builtins.bool:
+        """
+        Whether Agents observability data is persisted for the Worker.
         """
         ...
     
@@ -103687,14 +104954,23 @@ class GetWorkerPreviewsBaseConfigLimitsResult(dict):
 
 @pulumi.output_type
 class GetWorkerPreviewsBaseConfigObservabilityResult(dict):
-    def __init__(__self__, *, enabled: _builtins.bool, head_sampling_rate: _builtins.float, issues: outputs.GetWorkerPreviewsBaseConfigObservabilityIssuesResult, logs: outputs.GetWorkerPreviewsBaseConfigObservabilityLogsResult, redact_query_string: _builtins.bool, traces: outputs.GetWorkerPreviewsBaseConfigObservabilityTracesResult) -> None:
+    def __init__(__self__, *, agents: outputs.GetWorkerPreviewsBaseConfigObservabilityAgentsResult, enabled: _builtins.bool, head_sampling_rate: _builtins.float, issues: outputs.GetWorkerPreviewsBaseConfigObservabilityIssuesResult, logs: outputs.GetWorkerPreviewsBaseConfigObservabilityLogsResult, redact_query_string: _builtins.bool, traces: outputs.GetWorkerPreviewsBaseConfigObservabilityTracesResult) -> None:
         """
+        :param 'GetWorkerPreviewsBaseConfigObservabilityAgentsArgs' agents: Agents observability settings for the Worker.
         :param _builtins.bool enabled: Whether observability is enabled for the Worker.
         :param _builtins.float head_sampling_rate: The sampling rate for observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
         :param 'GetWorkerPreviewsBaseConfigObservabilityIssuesArgs' issues: Real-time Issues settings for the Worker.
         :param 'GetWorkerPreviewsBaseConfigObservabilityLogsArgs' logs: Log settings for the Worker.
         :param _builtins.bool redact_query_string: Whether query strings are removed from request URLs in logs and traces.
         :param 'GetWorkerPreviewsBaseConfigObservabilityTracesArgs' traces: Trace settings for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def agents(self) -> outputs.GetWorkerPreviewsBaseConfigObservabilityAgentsResult:
+        """
+        Agents observability settings for the Worker.
         """
         ...
     
@@ -103743,6 +105019,42 @@ class GetWorkerPreviewsBaseConfigObservabilityResult(dict):
     def traces(self) -> outputs.GetWorkerPreviewsBaseConfigObservabilityTracesResult:
         """
         Trace settings for the Worker.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class GetWorkerPreviewsBaseConfigObservabilityAgentsResult(dict):
+    def __init__(__self__, *, enabled: _builtins.bool, head_sampling_rate: _builtins.float, persist: _builtins.bool) -> None:
+        """
+        :param _builtins.bool enabled: Whether Agents observability is enabled for the Worker.
+        :param _builtins.float head_sampling_rate: The sampling rate for Agents observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
+        :param _builtins.bool persist: Whether Agents observability data is persisted for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def enabled(self) -> _builtins.bool:
+        """
+        Whether Agents observability is enabled for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="headSamplingRate")
+    def head_sampling_rate(self) -> _builtins.float:
+        """
+        The sampling rate for Agents observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def persist(self) -> _builtins.bool:
+        """
+        Whether Agents observability data is persisted for the Worker.
         """
         ...
     
@@ -104468,7 +105780,7 @@ class GetWorkerVersionBindingResult(dict):
         :param _builtins.str text: The text value to use.
         :param _builtins.str tunnel_id: UUID of the Cloudflare Tunnel to bind to. Mutually exclusive with network_id.
         :param _builtins.str type: The kind of resource that the binding provides.
-               Available values: "ai", "ai*search", "ai*search*namespace", "messaging", "analytics*engine", "artifacts", "assets", "browser", "d1", "data*blob", "dispatch*namespace", "durable*object*namespace", "hyperdrive", "inherit", "images", "json", "kv*namespace", "media", "mtls*certificate", "plain*text", "pipelines", "k2", "queue", "ratelimit", "r2*bucket", "secret*text", "send*email", "service", "text*blob", "vectorize", "version*metadata", "secrets*store*secret", "flagship", "secret*key", "workflow", "wasm*module", "vpc*service", "vpc*network".
+               Available values: "ai", "ai*search", "ai*search*namespace", "messaging", "analytics*engine", "artifacts", "assets", "browser", "d1", "data*blob", "dispatch*namespace", "durable*object*namespace", "hyperdrive", "inherit", "images", "json", "kv*namespace", "media", "mtls*certificate", "plain*text", "pipelines", "k2", "queue", "ratelimit", "r2*bucket", "secret*text", "send*email", "service", "text*blob", "vectorize", "version*metadata", "secrets*store*secret", "flagship", "secret*key", "workflow", "wasm*module", "vpc*service", "vpc*network", "worker_loader".
         :param Sequence[_builtins.str] usages: Allowed operations with the key. [Learn more](https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/importKey#keyUsages).
         :param _builtins.str version_id: Identifier for the version to inherit the binding from. This can be a version ID, or the literal "latest" to inherit from the most recently uploaded version, which may not be the deployed version. Defaults to "latest". Only the Workers API version endpoints under `/accounts/{account_id}/workers/workers/{worker_id}/versions` accept a version ID. Other endpoints, including script upload and script version upload, accept only "latest" and reject a version ID with error 10057.
         :param _builtins.str workflow_name: Name of the Workflow to bind to.
@@ -104803,7 +106115,7 @@ class GetWorkerVersionBindingResult(dict):
     def type(self) -> _builtins.str:
         """
         The kind of resource that the binding provides.
-        Available values: "ai", "ai*search", "ai*search*namespace", "messaging", "analytics*engine", "artifacts", "assets", "browser", "d1", "data*blob", "dispatch*namespace", "durable*object*namespace", "hyperdrive", "inherit", "images", "json", "kv*namespace", "media", "mtls*certificate", "plain*text", "pipelines", "k2", "queue", "ratelimit", "r2*bucket", "secret*text", "send*email", "service", "text*blob", "vectorize", "version*metadata", "secrets*store*secret", "flagship", "secret*key", "workflow", "wasm*module", "vpc*service", "vpc*network".
+        Available values: "ai", "ai*search", "ai*search*namespace", "messaging", "analytics*engine", "artifacts", "assets", "browser", "d1", "data*blob", "dispatch*namespace", "durable*object*namespace", "hyperdrive", "inherit", "images", "json", "kv*namespace", "media", "mtls*certificate", "plain*text", "pipelines", "k2", "queue", "ratelimit", "r2*bucket", "secret*text", "send*email", "service", "text*blob", "vectorize", "version*metadata", "secrets*store*secret", "flagship", "secret*key", "workflow", "wasm*module", "vpc*service", "vpc*network", "worker_loader".
         """
         ...
     
@@ -105535,7 +106847,10 @@ class GetWorkerVersionsResultResult(dict):
         :param 'GetWorkerVersionsResultAssetsArgs' assets: Configuration for assets within a Worker.
         :param _builtins.str author_email: Email of the user who created the version.
         :param _builtins.str author_id: Identifier of the user who created the version.
-        :param Sequence['GetWorkerVersionsResultBindingArgs'] bindings: List of bindings attached to a Worker. You can find more about bindings on our docs: https://developers.cloudflare.com/workers/configuration/multipart-upload-metadata/#bindings.
+        :param Sequence['GetWorkerVersionsResultBindingArgs'] bindings: Bindings attached to the version, as an array of objects that
+               each name themselves. A create or patch request can send
+               `bindings` or `env`, and a read returns both. A request that
+               sends both fails with error 10021.
         :param 'GetWorkerVersionsResultCacheOptionsArgs' cache_options: Global CacheW configuration for the Worker. When caching is on,
                the platform provisions a `cloudflare.app` zone for the Worker.
                A `type: worker` entry in the `exports` map can override this
@@ -105610,7 +106925,10 @@ class GetWorkerVersionsResultResult(dict):
     @pulumi.getter
     def bindings(self) -> Sequence[outputs.GetWorkerVersionsResultBindingResult]:
         """
-        List of bindings attached to a Worker. You can find more about bindings on our docs: https://developers.cloudflare.com/workers/configuration/multipart-upload-metadata/#bindings.
+        Bindings attached to the version, as an array of objects that
+        each name themselves. A create or patch request can send
+        `bindings` or `env`, and a read returns both. A request that
+        sends both fails with error 10021.
         """
         ...
     
@@ -105952,7 +107270,7 @@ class GetWorkerVersionsResultBindingResult(dict):
         :param _builtins.str text: The text value to use.
         :param _builtins.str tunnel_id: UUID of the Cloudflare Tunnel to bind to. Mutually exclusive with network_id.
         :param _builtins.str type: The kind of resource that the binding provides.
-               Available values: "ai", "ai*search", "ai*search*namespace", "messaging", "analytics*engine", "artifacts", "assets", "browser", "d1", "data*blob", "dispatch*namespace", "durable*object*namespace", "hyperdrive", "inherit", "images", "json", "kv*namespace", "media", "mtls*certificate", "plain*text", "pipelines", "k2", "queue", "ratelimit", "r2*bucket", "secret*text", "send*email", "service", "text*blob", "vectorize", "version*metadata", "secrets*store*secret", "flagship", "secret*key", "workflow", "wasm*module", "vpc*service", "vpc*network".
+               Available values: "ai", "ai*search", "ai*search*namespace", "messaging", "analytics*engine", "artifacts", "assets", "browser", "d1", "data*blob", "dispatch*namespace", "durable*object*namespace", "hyperdrive", "inherit", "images", "json", "kv*namespace", "media", "mtls*certificate", "plain*text", "pipelines", "k2", "queue", "ratelimit", "r2*bucket", "secret*text", "send*email", "service", "text*blob", "vectorize", "version*metadata", "secrets*store*secret", "flagship", "secret*key", "workflow", "wasm*module", "vpc*service", "vpc*network", "worker_loader".
         :param Sequence[_builtins.str] usages: Allowed operations with the key. [Learn more](https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/importKey#keyUsages).
         :param _builtins.str version_id: Identifier for the version to inherit the binding from. This can be a version ID, or the literal "latest" to inherit from the most recently uploaded version, which may not be the deployed version. Defaults to "latest". Only the Workers API version endpoints under `/accounts/{account_id}/workers/workers/{worker_id}/versions` accept a version ID. Other endpoints, including script upload and script version upload, accept only "latest" and reject a version ID with error 10057.
         :param _builtins.str workflow_name: Name of the Workflow to bind to.
@@ -106287,7 +107605,7 @@ class GetWorkerVersionsResultBindingResult(dict):
     def type(self) -> _builtins.str:
         """
         The kind of resource that the binding provides.
-        Available values: "ai", "ai*search", "ai*search*namespace", "messaging", "analytics*engine", "artifacts", "assets", "browser", "d1", "data*blob", "dispatch*namespace", "durable*object*namespace", "hyperdrive", "inherit", "images", "json", "kv*namespace", "media", "mtls*certificate", "plain*text", "pipelines", "k2", "queue", "ratelimit", "r2*bucket", "secret*text", "send*email", "service", "text*blob", "vectorize", "version*metadata", "secrets*store*secret", "flagship", "secret*key", "workflow", "wasm*module", "vpc*service", "vpc*network".
+        Available values: "ai", "ai*search", "ai*search*namespace", "messaging", "analytics*engine", "artifacts", "assets", "browser", "d1", "data*blob", "dispatch*namespace", "durable*object*namespace", "hyperdrive", "inherit", "images", "json", "kv*namespace", "media", "mtls*certificate", "plain*text", "pipelines", "k2", "queue", "ratelimit", "r2*bucket", "secret*text", "send*email", "service", "text*blob", "vectorize", "version*metadata", "secrets*store*secret", "flagship", "secret*key", "workflow", "wasm*module", "vpc*service", "vpc*network", "worker_loader".
         """
         ...
     
@@ -107726,14 +109044,23 @@ class GetWorkersResultResult(dict):
 
 @pulumi.output_type
 class GetWorkersResultObservabilityResult(dict):
-    def __init__(__self__, *, enabled: _builtins.bool, head_sampling_rate: _builtins.float, issues: outputs.GetWorkersResultObservabilityIssuesResult, logs: outputs.GetWorkersResultObservabilityLogsResult, redact_query_string: _builtins.bool, traces: outputs.GetWorkersResultObservabilityTracesResult) -> None:
+    def __init__(__self__, *, agents: outputs.GetWorkersResultObservabilityAgentsResult, enabled: _builtins.bool, head_sampling_rate: _builtins.float, issues: outputs.GetWorkersResultObservabilityIssuesResult, logs: outputs.GetWorkersResultObservabilityLogsResult, redact_query_string: _builtins.bool, traces: outputs.GetWorkersResultObservabilityTracesResult) -> None:
         """
+        :param 'GetWorkersResultObservabilityAgentsArgs' agents: Agents observability settings for the Worker.
         :param _builtins.bool enabled: Whether observability is enabled for the Worker.
         :param _builtins.float head_sampling_rate: The sampling rate for observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
         :param 'GetWorkersResultObservabilityIssuesArgs' issues: Real-time Issues settings for the Worker.
         :param 'GetWorkersResultObservabilityLogsArgs' logs: Log settings for the Worker.
         :param _builtins.bool redact_query_string: Whether query strings are removed from request URLs in logs and traces.
         :param 'GetWorkersResultObservabilityTracesArgs' traces: Trace settings for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def agents(self) -> outputs.GetWorkersResultObservabilityAgentsResult:
+        """
+        Agents observability settings for the Worker.
         """
         ...
     
@@ -107782,6 +109109,42 @@ class GetWorkersResultObservabilityResult(dict):
     def traces(self) -> outputs.GetWorkersResultObservabilityTracesResult:
         """
         Trace settings for the Worker.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class GetWorkersResultObservabilityAgentsResult(dict):
+    def __init__(__self__, *, enabled: _builtins.bool, head_sampling_rate: _builtins.float, persist: _builtins.bool) -> None:
+        """
+        :param _builtins.bool enabled: Whether Agents observability is enabled for the Worker.
+        :param _builtins.float head_sampling_rate: The sampling rate for Agents observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
+        :param _builtins.bool persist: Whether Agents observability data is persisted for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def enabled(self) -> _builtins.bool:
+        """
+        Whether Agents observability is enabled for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="headSamplingRate")
+    def head_sampling_rate(self) -> _builtins.float:
+        """
+        The sampling rate for Agents observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def persist(self) -> _builtins.bool:
+        """
+        Whether Agents observability data is persisted for the Worker.
         """
         ...
     
@@ -108067,14 +109430,23 @@ class GetWorkersResultPreviewsBaseConfigLimitsResult(dict):
 
 @pulumi.output_type
 class GetWorkersResultPreviewsBaseConfigObservabilityResult(dict):
-    def __init__(__self__, *, enabled: _builtins.bool, head_sampling_rate: _builtins.float, issues: outputs.GetWorkersResultPreviewsBaseConfigObservabilityIssuesResult, logs: outputs.GetWorkersResultPreviewsBaseConfigObservabilityLogsResult, redact_query_string: _builtins.bool, traces: outputs.GetWorkersResultPreviewsBaseConfigObservabilityTracesResult) -> None:
+    def __init__(__self__, *, agents: outputs.GetWorkersResultPreviewsBaseConfigObservabilityAgentsResult, enabled: _builtins.bool, head_sampling_rate: _builtins.float, issues: outputs.GetWorkersResultPreviewsBaseConfigObservabilityIssuesResult, logs: outputs.GetWorkersResultPreviewsBaseConfigObservabilityLogsResult, redact_query_string: _builtins.bool, traces: outputs.GetWorkersResultPreviewsBaseConfigObservabilityTracesResult) -> None:
         """
+        :param 'GetWorkersResultPreviewsBaseConfigObservabilityAgentsArgs' agents: Agents observability settings for the Worker.
         :param _builtins.bool enabled: Whether observability is enabled for the Worker.
         :param _builtins.float head_sampling_rate: The sampling rate for observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
         :param 'GetWorkersResultPreviewsBaseConfigObservabilityIssuesArgs' issues: Real-time Issues settings for the Worker.
         :param 'GetWorkersResultPreviewsBaseConfigObservabilityLogsArgs' logs: Log settings for the Worker.
         :param _builtins.bool redact_query_string: Whether query strings are removed from request URLs in logs and traces.
         :param 'GetWorkersResultPreviewsBaseConfigObservabilityTracesArgs' traces: Trace settings for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def agents(self) -> outputs.GetWorkersResultPreviewsBaseConfigObservabilityAgentsResult:
+        """
+        Agents observability settings for the Worker.
         """
         ...
     
@@ -108123,6 +109495,42 @@ class GetWorkersResultPreviewsBaseConfigObservabilityResult(dict):
     def traces(self) -> outputs.GetWorkersResultPreviewsBaseConfigObservabilityTracesResult:
         """
         Trace settings for the Worker.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class GetWorkersResultPreviewsBaseConfigObservabilityAgentsResult(dict):
+    def __init__(__self__, *, enabled: _builtins.bool, head_sampling_rate: _builtins.float, persist: _builtins.bool) -> None:
+        """
+        :param _builtins.bool enabled: Whether Agents observability is enabled for the Worker.
+        :param _builtins.float head_sampling_rate: The sampling rate for Agents observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
+        :param _builtins.bool persist: Whether Agents observability data is persisted for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def enabled(self) -> _builtins.bool:
+        """
+        Whether Agents observability is enabled for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="headSamplingRate")
+    def head_sampling_rate(self) -> _builtins.float:
+        """
+        The sampling rate for Agents observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def persist(self) -> _builtins.bool:
+        """
+        Whether Agents observability data is persisted for the Worker.
         """
         ...
     
@@ -109177,14 +110585,23 @@ class GetWorkersScriptsResultNamedHandlerResult(dict):
 
 @pulumi.output_type
 class GetWorkersScriptsResultObservabilityResult(dict):
-    def __init__(__self__, *, enabled: _builtins.bool, head_sampling_rate: _builtins.float, issues: outputs.GetWorkersScriptsResultObservabilityIssuesResult, logs: outputs.GetWorkersScriptsResultObservabilityLogsResult, redact_query_string: _builtins.bool, traces: outputs.GetWorkersScriptsResultObservabilityTracesResult) -> None:
+    def __init__(__self__, *, agents: outputs.GetWorkersScriptsResultObservabilityAgentsResult, enabled: _builtins.bool, head_sampling_rate: _builtins.float, issues: outputs.GetWorkersScriptsResultObservabilityIssuesResult, logs: outputs.GetWorkersScriptsResultObservabilityLogsResult, redact_query_string: _builtins.bool, traces: outputs.GetWorkersScriptsResultObservabilityTracesResult) -> None:
         """
+        :param 'GetWorkersScriptsResultObservabilityAgentsArgs' agents: Agents observability settings for the Worker.
         :param _builtins.bool enabled: Whether observability is enabled for the Worker.
         :param _builtins.float head_sampling_rate: The sampling rate for incoming requests. From 0 to 1 (1 = 100%, 0.1 = 10%). Default is 1.
         :param 'GetWorkersScriptsResultObservabilityIssuesArgs' issues: Real-time Issues settings for the Worker.
         :param 'GetWorkersScriptsResultObservabilityLogsArgs' logs: Log settings for the Worker.
         :param _builtins.bool redact_query_string: Whether query strings are removed from request URLs in logs and traces.
         :param 'GetWorkersScriptsResultObservabilityTracesArgs' traces: Trace settings for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def agents(self) -> outputs.GetWorkersScriptsResultObservabilityAgentsResult:
+        """
+        Agents observability settings for the Worker.
         """
         ...
     
@@ -109233,6 +110650,42 @@ class GetWorkersScriptsResultObservabilityResult(dict):
     def traces(self) -> outputs.GetWorkersScriptsResultObservabilityTracesResult:
         """
         Trace settings for the Worker.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class GetWorkersScriptsResultObservabilityAgentsResult(dict):
+    def __init__(__self__, *, enabled: _builtins.bool, head_sampling_rate: _builtins.float, persist: _builtins.bool) -> None:
+        """
+        :param _builtins.bool enabled: Whether Agents observability is enabled for the Worker.
+        :param _builtins.float head_sampling_rate: The sampling rate for Agents observability. From 0 to 1 (1 = 100%, 0.1 = 10%). Defaults to the root head*sampling*rate.
+        :param _builtins.bool persist: Whether Agents observability data is persisted for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def enabled(self) -> _builtins.bool:
+        """
+        Whether Agents observability is enabled for the Worker.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="headSamplingRate")
+    def head_sampling_rate(self) -> _builtins.float:
+        """
+        The sampling rate for Agents observability. From 0 to 1 (1 = 100%, 0.1 = 10%). Defaults to the root head*sampling*rate.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def persist(self) -> _builtins.bool:
+        """
+        Whether Agents observability data is persisted for the Worker.
         """
         ...
     
@@ -110042,12 +111495,20 @@ class GetZeroTrustAccessAiControlsMcpPortalServerErrorDetailsResult(dict):
 
 @pulumi.output_type
 class GetZeroTrustAccessAiControlsMcpPortalServerUpdatedPromptResult(dict):
-    def __init__(__self__, *, enabled: _builtins.bool, name: _builtins.str, portal_alias: _builtins.str, portal_description: _builtins.str, server_alias: _builtins.str, server_description: _builtins.str) -> None:
+    def __init__(__self__, *, enabled: _builtins.bool, name: _builtins.str, portal_alias: _builtins.str, portal_description: _builtins.str, portal_enabled: _builtins.bool, server_alias: _builtins.str, server_description: _builtins.str, server_enabled: _builtins.bool) -> None:
+        """
+        :param _builtins.bool enabled: Effective availability of the capability: the portal-level value when set, otherwise the server-level value.
+        :param _builtins.bool portal_enabled: Availability set on this portal. Absent when the portal does not set it.
+        :param _builtins.bool server_enabled: Availability set on the MCP server. Absent when the server does not set it.
+        """
         ...
     
     @_builtins.property
     @pulumi.getter
     def enabled(self) -> _builtins.bool:
+        """
+        Effective availability of the capability: the portal-level value when set, otherwise the server-level value.
+        """
         ...
     
     @_builtins.property
@@ -110066,6 +111527,14 @@ class GetZeroTrustAccessAiControlsMcpPortalServerUpdatedPromptResult(dict):
         ...
     
     @_builtins.property
+    @pulumi.getter(name="portalEnabled")
+    def portal_enabled(self) -> _builtins.bool:
+        """
+        Availability set on this portal. Absent when the portal does not set it.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="serverAlias")
     def server_alias(self) -> _builtins.str:
         ...
@@ -110073,18 +111542,34 @@ class GetZeroTrustAccessAiControlsMcpPortalServerUpdatedPromptResult(dict):
     @_builtins.property
     @pulumi.getter(name="serverDescription")
     def server_description(self) -> _builtins.str:
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="serverEnabled")
+    def server_enabled(self) -> _builtins.bool:
+        """
+        Availability set on the MCP server. Absent when the server does not set it.
+        """
         ...
     
 
 
 @pulumi.output_type
 class GetZeroTrustAccessAiControlsMcpPortalServerUpdatedToolResult(dict):
-    def __init__(__self__, *, enabled: _builtins.bool, name: _builtins.str, portal_alias: _builtins.str, portal_description: _builtins.str, server_alias: _builtins.str, server_description: _builtins.str) -> None:
+    def __init__(__self__, *, enabled: _builtins.bool, name: _builtins.str, portal_alias: _builtins.str, portal_description: _builtins.str, portal_enabled: _builtins.bool, server_alias: _builtins.str, server_description: _builtins.str, server_enabled: _builtins.bool) -> None:
+        """
+        :param _builtins.bool enabled: Effective availability of the capability: the portal-level value when set, otherwise the server-level value.
+        :param _builtins.bool portal_enabled: Availability set on this portal. Absent when the portal does not set it.
+        :param _builtins.bool server_enabled: Availability set on the MCP server. Absent when the server does not set it.
+        """
         ...
     
     @_builtins.property
     @pulumi.getter
     def enabled(self) -> _builtins.bool:
+        """
+        Effective availability of the capability: the portal-level value when set, otherwise the server-level value.
+        """
         ...
     
     @_builtins.property
@@ -110103,6 +111588,14 @@ class GetZeroTrustAccessAiControlsMcpPortalServerUpdatedToolResult(dict):
         ...
     
     @_builtins.property
+    @pulumi.getter(name="portalEnabled")
+    def portal_enabled(self) -> _builtins.bool:
+        """
+        Availability set on this portal. Absent when the portal does not set it.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="serverAlias")
     def server_alias(self) -> _builtins.str:
         ...
@@ -110110,6 +111603,14 @@ class GetZeroTrustAccessAiControlsMcpPortalServerUpdatedToolResult(dict):
     @_builtins.property
     @pulumi.getter(name="serverDescription")
     def server_description(self) -> _builtins.str:
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="serverEnabled")
+    def server_enabled(self) -> _builtins.bool:
+        """
+        Availability set on the MCP server. Absent when the server does not set it.
+        """
         ...
     
 
@@ -110564,12 +112065,20 @@ class GetZeroTrustAccessAiControlsMcpPortalsResultServerErrorDetailsResult(dict)
 
 @pulumi.output_type
 class GetZeroTrustAccessAiControlsMcpPortalsResultServerUpdatedPromptResult(dict):
-    def __init__(__self__, *, enabled: _builtins.bool, name: _builtins.str, portal_alias: _builtins.str, portal_description: _builtins.str, server_alias: _builtins.str, server_description: _builtins.str) -> None:
+    def __init__(__self__, *, enabled: _builtins.bool, name: _builtins.str, portal_alias: _builtins.str, portal_description: _builtins.str, portal_enabled: _builtins.bool, server_alias: _builtins.str, server_description: _builtins.str, server_enabled: _builtins.bool) -> None:
+        """
+        :param _builtins.bool enabled: Effective availability of the capability: the portal-level value when set, otherwise the server-level value.
+        :param _builtins.bool portal_enabled: Availability set on this portal. Absent when the portal does not set it.
+        :param _builtins.bool server_enabled: Availability set on the MCP server. Absent when the server does not set it.
+        """
         ...
     
     @_builtins.property
     @pulumi.getter
     def enabled(self) -> _builtins.bool:
+        """
+        Effective availability of the capability: the portal-level value when set, otherwise the server-level value.
+        """
         ...
     
     @_builtins.property
@@ -110588,6 +112097,14 @@ class GetZeroTrustAccessAiControlsMcpPortalsResultServerUpdatedPromptResult(dict
         ...
     
     @_builtins.property
+    @pulumi.getter(name="portalEnabled")
+    def portal_enabled(self) -> _builtins.bool:
+        """
+        Availability set on this portal. Absent when the portal does not set it.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="serverAlias")
     def server_alias(self) -> _builtins.str:
         ...
@@ -110595,18 +112112,34 @@ class GetZeroTrustAccessAiControlsMcpPortalsResultServerUpdatedPromptResult(dict
     @_builtins.property
     @pulumi.getter(name="serverDescription")
     def server_description(self) -> _builtins.str:
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="serverEnabled")
+    def server_enabled(self) -> _builtins.bool:
+        """
+        Availability set on the MCP server. Absent when the server does not set it.
+        """
         ...
     
 
 
 @pulumi.output_type
 class GetZeroTrustAccessAiControlsMcpPortalsResultServerUpdatedToolResult(dict):
-    def __init__(__self__, *, enabled: _builtins.bool, name: _builtins.str, portal_alias: _builtins.str, portal_description: _builtins.str, server_alias: _builtins.str, server_description: _builtins.str) -> None:
+    def __init__(__self__, *, enabled: _builtins.bool, name: _builtins.str, portal_alias: _builtins.str, portal_description: _builtins.str, portal_enabled: _builtins.bool, server_alias: _builtins.str, server_description: _builtins.str, server_enabled: _builtins.bool) -> None:
+        """
+        :param _builtins.bool enabled: Effective availability of the capability: the portal-level value when set, otherwise the server-level value.
+        :param _builtins.bool portal_enabled: Availability set on this portal. Absent when the portal does not set it.
+        :param _builtins.bool server_enabled: Availability set on the MCP server. Absent when the server does not set it.
+        """
         ...
     
     @_builtins.property
     @pulumi.getter
     def enabled(self) -> _builtins.bool:
+        """
+        Effective availability of the capability: the portal-level value when set, otherwise the server-level value.
+        """
         ...
     
     @_builtins.property
@@ -110625,6 +112158,14 @@ class GetZeroTrustAccessAiControlsMcpPortalsResultServerUpdatedToolResult(dict):
         ...
     
     @_builtins.property
+    @pulumi.getter(name="portalEnabled")
+    def portal_enabled(self) -> _builtins.bool:
+        """
+        Availability set on this portal. Absent when the portal does not set it.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="serverAlias")
     def server_alias(self) -> _builtins.str:
         ...
@@ -110632,6 +112173,14 @@ class GetZeroTrustAccessAiControlsMcpPortalsResultServerUpdatedToolResult(dict):
     @_builtins.property
     @pulumi.getter(name="serverDescription")
     def server_description(self) -> _builtins.str:
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="serverEnabled")
+    def server_enabled(self) -> _builtins.bool:
+        """
+        Availability set on the MCP server. Absent when the server does not set it.
+        """
         ...
     
 
@@ -111401,12 +112950,13 @@ class GetZeroTrustAccessApplicationCorsHeadersResult(dict):
 
 @pulumi.output_type
 class GetZeroTrustAccessApplicationDestinationResult(dict):
-    def __init__(__self__, *, cidr: _builtins.str, hostname: _builtins.str, l4_protocol: _builtins.str, port_range: _builtins.str, type: _builtins.str, uri: _builtins.str, vnet_id: _builtins.str, worker_id: _builtins.str, mcp_server_id: Optional[_builtins.str] = ...) -> None:
+    def __init__(__self__, *, cidr: _builtins.str, hostname: _builtins.str, l4_protocol: _builtins.str, overrides: Sequence[outputs.GetZeroTrustAccessApplicationDestinationOverrideResult], port_range: _builtins.str, type: _builtins.str, uri: _builtins.str, vnet_id: _builtins.str, worker_id: _builtins.str, mcp_server_id: Optional[_builtins.str] = ...) -> None:
         """
         :param _builtins.str cidr: The CIDR range of the destination. Single IPs will be computed as /32.
         :param _builtins.str hostname: The hostname of the destination. Matches a valid SNI served by an HTTPS origin.
         :param _builtins.str l4_protocol: The L4 protocol of the destination. When omitted, both UDP and TCP traffic will match.
                Available values: "tcp", "udp".
+        :param Sequence['GetZeroTrustAccessApplicationDestinationOverrideArgs'] overrides: Rules that override how Access handles requests to this destination. Each rule can make a matching path public, bypassing Access authentication. Overrides are supported for public destinations and Worker destinations.
         :param _builtins.str port_range: The port range of the destination. Can be a single port or a range of ports. When omitted, all ports will match.
         :param _builtins.str type: Available values: "public", "private", "via*mcp*server*portal", "worker", "preview*worker", "all*workers", "all*preview_workers".
         :param _builtins.str uri: The URI of the destination. Public destinations' URIs can include a domain and path with [wildcards](https://developers.cloudflare.com/cloudflare-one/policies/access/app-paths/).
@@ -111438,6 +112988,14 @@ class GetZeroTrustAccessApplicationDestinationResult(dict):
         """
         The L4 protocol of the destination. When omitted, both UDP and TCP traffic will match.
         Available values: "tcp", "udp".
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def overrides(self) -> Sequence[outputs.GetZeroTrustAccessApplicationDestinationOverrideResult]:
+        """
+        Rules that override how Access handles requests to this destination. Each rule can make a matching path public, bypassing Access authentication. Overrides are supported for public destinations and Worker destinations.
         """
         ...
     
@@ -111486,6 +113044,35 @@ class GetZeroTrustAccessApplicationDestinationResult(dict):
     def mcp_server_id(self) -> Optional[_builtins.str]:
         """
         A MCP server id configured in ai-controls. Access will secure the MCP server if accessed through a MCP portal.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class GetZeroTrustAccessApplicationDestinationOverrideResult(dict):
+    def __init__(__self__, *, behavior: _builtins.str, path_pattern: _builtins.str) -> None:
+        """
+        :param _builtins.str behavior: The behavior to apply to matching requests.
+               Available value: "public".
+        :param _builtins.str path_pattern: The request path pattern to match. Wildcards (`*`) are supported, but each path segment may have at most one wildcard. Unlike the `uri` in public destinations, override path patterns do not implicitly cover subpaths; to do that, use a wildcard.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def behavior(self) -> _builtins.str:
+        """
+        The behavior to apply to matching requests.
+        Available value: "public".
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="pathPattern")
+    def path_pattern(self) -> _builtins.str:
+        """
+        The request path pattern to match. Wildcards (`*`) are supported, but each path segment may have at most one wildcard. Unlike the `uri` in public destinations, override path patterns do not implicitly cover subpaths; to do that, use a wildcard.
         """
         ...
     
@@ -115176,12 +116763,13 @@ class GetZeroTrustAccessApplicationsResultCorsHeadersResult(dict):
 
 @pulumi.output_type
 class GetZeroTrustAccessApplicationsResultDestinationResult(dict):
-    def __init__(__self__, *, cidr: _builtins.str, hostname: _builtins.str, l4_protocol: _builtins.str, port_range: _builtins.str, type: _builtins.str, uri: _builtins.str, vnet_id: _builtins.str, worker_id: _builtins.str, mcp_server_id: Optional[_builtins.str] = ...) -> None:
+    def __init__(__self__, *, cidr: _builtins.str, hostname: _builtins.str, l4_protocol: _builtins.str, overrides: Sequence[outputs.GetZeroTrustAccessApplicationsResultDestinationOverrideResult], port_range: _builtins.str, type: _builtins.str, uri: _builtins.str, vnet_id: _builtins.str, worker_id: _builtins.str, mcp_server_id: Optional[_builtins.str] = ...) -> None:
         """
         :param _builtins.str cidr: The CIDR range of the destination. Single IPs will be computed as /32.
         :param _builtins.str hostname: The hostname of the destination. Matches a valid SNI served by an HTTPS origin.
         :param _builtins.str l4_protocol: The L4 protocol of the destination. When omitted, both UDP and TCP traffic will match.
                Available values: "tcp", "udp".
+        :param Sequence['GetZeroTrustAccessApplicationsResultDestinationOverrideArgs'] overrides: Rules that override how Access handles requests to this destination. Each rule can make a matching path public, bypassing Access authentication. Overrides are supported for public destinations and Worker destinations.
         :param _builtins.str port_range: The port range of the destination. Can be a single port or a range of ports. When omitted, all ports will match.
         :param _builtins.str type: Available values: "public", "private", "via*mcp*server*portal", "worker", "preview*worker", "all*workers", "all*preview_workers".
         :param _builtins.str uri: The URI of the destination. Public destinations' URIs can include a domain and path with [wildcards](https://developers.cloudflare.com/cloudflare-one/policies/access/app-paths/).
@@ -115213,6 +116801,14 @@ class GetZeroTrustAccessApplicationsResultDestinationResult(dict):
         """
         The L4 protocol of the destination. When omitted, both UDP and TCP traffic will match.
         Available values: "tcp", "udp".
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def overrides(self) -> Sequence[outputs.GetZeroTrustAccessApplicationsResultDestinationOverrideResult]:
+        """
+        Rules that override how Access handles requests to this destination. Each rule can make a matching path public, bypassing Access authentication. Overrides are supported for public destinations and Worker destinations.
         """
         ...
     
@@ -115261,6 +116857,35 @@ class GetZeroTrustAccessApplicationsResultDestinationResult(dict):
     def mcp_server_id(self) -> Optional[_builtins.str]:
         """
         A MCP server id configured in ai-controls. Access will secure the MCP server if accessed through a MCP portal.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class GetZeroTrustAccessApplicationsResultDestinationOverrideResult(dict):
+    def __init__(__self__, *, behavior: _builtins.str, path_pattern: _builtins.str) -> None:
+        """
+        :param _builtins.str behavior: The behavior to apply to matching requests.
+               Available value: "public".
+        :param _builtins.str path_pattern: The request path pattern to match. Wildcards (`*`) are supported, but each path segment may have at most one wildcard. Unlike the `uri` in public destinations, override path patterns do not implicitly cover subpaths; to do that, use a wildcard.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def behavior(self) -> _builtins.str:
+        """
+        The behavior to apply to matching requests.
+        Available value: "public".
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="pathPattern")
+    def path_pattern(self) -> _builtins.str:
+        """
+        The request path pattern to match. Wildcards (`*`) are supported, but each path segment may have at most one wildcard. Unlike the `uri` in public destinations, override path patterns do not implicitly cover subpaths; to do that, use a wildcard.
         """
         ...
     
@@ -124496,7 +126121,7 @@ class GetZeroTrustAccessGroupsResultRequireUserRiskScoreResult(dict):
 
 @pulumi.output_type
 class GetZeroTrustAccessIdentityProviderConfigResult(dict):
-    def __init__(__self__, *, apps_domain: _builtins.str, attributes: Sequence[_builtins.str], auth_url: _builtins.str, authorization_server_id: _builtins.str, centrify_account: _builtins.str, centrify_app_id: _builtins.str, certs_url: _builtins.str, claims: Sequence[_builtins.str], client_id: _builtins.str, client_secret: _builtins.str, conditional_access_enabled: _builtins.bool, directory_id: _builtins.str, email_attribute_name: _builtins.str, email_claim_name: _builtins.str, enable_encryption: _builtins.bool, force_authn: _builtins.bool, header_attributes: Sequence[outputs.GetZeroTrustAccessIdentityProviderConfigHeaderAttributeResult], idp_public_certs: Sequence[_builtins.str], issuer_url: _builtins.str, login_page_auto_prompt: _builtins.bool, max_sso_url_length: _builtins.int, okta_account: _builtins.str, onelogin_account: _builtins.str, ping_env_id: _builtins.str, pkce_enabled: _builtins.bool, prompt: _builtins.str, redirect_url: _builtins.str, restrict_to_account_members: _builtins.bool, scopes: Sequence[_builtins.str], sign_request: _builtins.bool, sso_target_url: _builtins.str, support_groups: _builtins.bool, token_url: _builtins.str, use_login_hint: _builtins.bool) -> None:
+    def __init__(__self__, *, apps_domain: _builtins.str, attributes: Sequence[_builtins.str], auth_url: _builtins.str, authorization_server_id: _builtins.str, centrify_account: _builtins.str, centrify_app_id: _builtins.str, certs_url: _builtins.str, claims: Sequence[_builtins.str], client_id: _builtins.str, client_secret: _builtins.str, conditional_access_enabled: _builtins.bool, directory_id: _builtins.str, email_attribute_name: _builtins.str, email_claim_name: _builtins.str, enable_encryption: _builtins.bool, force_authn: _builtins.bool, header_attributes: Sequence[outputs.GetZeroTrustAccessIdentityProviderConfigHeaderAttributeResult], idp_public_certs: Sequence[_builtins.str], issuer_url: _builtins.str, login_page_auto_prompt: _builtins.bool, max_sso_url_length: _builtins.int, metadata_url: _builtins.str, okta_account: _builtins.str, onelogin_account: _builtins.str, ping_env_id: _builtins.str, pkce_enabled: _builtins.bool, prompt: _builtins.str, redirect_url: _builtins.str, restrict_to_account_members: _builtins.bool, scopes: Sequence[_builtins.str], sign_request: _builtins.bool, sso_target_url: _builtins.str, support_groups: _builtins.bool, token_url: _builtins.str, use_login_hint: _builtins.bool) -> None:
         """
         :param _builtins.str apps_domain: Your companies TLD
         :param Sequence[_builtins.str] attributes: A list of SAML attribute names that will be added to your signed JWT token and can be used in SAML policy rules.
@@ -124525,7 +126150,7 @@ class GetZeroTrustAccessIdentityProviderConfigResult(dict):
                Note: Requires `saml_certificate_set_id` to be set when `true`.
         :param _builtins.bool force_authn: Asks the IdP to reauthenticate the user for each SAML authentication request.
         :param Sequence['GetZeroTrustAccessIdentityProviderConfigHeaderAttributeArgs'] header_attributes: Add a list of attribute names that will be returned in the response header from the Access callback.
-        :param Sequence[_builtins.str] idp_public_certs: X509 certificate to verify the signature in the SAML authentication response
+        :param Sequence[_builtins.str] idp_public_certs: X509 certificate to verify the signature in the SAML authentication response. Mutually exclusive with `metadata_url`.
         :param _builtins.str issuer_url: The issuer URL from the Duo Generic OIDC Relying Party metadata.
                
                IdP Entity ID or Issuer URL
@@ -124534,6 +126159,7 @@ class GetZeroTrustAccessIdentityProviderConfigResult(dict):
                When the constructed SSO URL would exceed this length, the RelayState
                is stored server-side and a short nonce is passed to the IdP instead.
                Set this if your IdP enforces a URL length limit.
+        :param _builtins.str metadata_url: HTTPS URL of the IdP's SAML metadata document from which Access reads the signing certificates used to verify SAML authentication responses. Mutually exclusive with `idp_public_certs`.
         :param _builtins.str okta_account: Your okta account url
         :param _builtins.str onelogin_account: Your OneLogin account url
         :param _builtins.str ping_env_id: Your PingOne environment identifier
@@ -124702,7 +126328,7 @@ class GetZeroTrustAccessIdentityProviderConfigResult(dict):
     @pulumi.getter(name="idpPublicCerts")
     def idp_public_certs(self) -> Sequence[_builtins.str]:
         """
-        X509 certificate to verify the signature in the SAML authentication response
+        X509 certificate to verify the signature in the SAML authentication response. Mutually exclusive with `metadata_url`.
         """
         ...
     
@@ -124732,6 +126358,14 @@ class GetZeroTrustAccessIdentityProviderConfigResult(dict):
         When the constructed SSO URL would exceed this length, the RelayState
         is stored server-side and a short nonce is passed to the IdP instead.
         Set this if your IdP enforces a URL length limit.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="metadataUrl")
+    def metadata_url(self) -> _builtins.str:
+        """
+        HTTPS URL of the IdP's SAML metadata document from which Access reads the signing certificates used to verify SAML authentication responses. Mutually exclusive with `idp_public_certs`.
         """
         ...
     
@@ -125143,7 +126777,7 @@ class GetZeroTrustAccessIdentityProvidersResultResult(dict):
 
 @pulumi.output_type
 class GetZeroTrustAccessIdentityProvidersResultConfigResult(dict):
-    def __init__(__self__, *, apps_domain: _builtins.str, attributes: Sequence[_builtins.str], auth_url: _builtins.str, authorization_server_id: _builtins.str, centrify_account: _builtins.str, centrify_app_id: _builtins.str, certs_url: _builtins.str, claims: Sequence[_builtins.str], client_id: _builtins.str, client_secret: _builtins.str, conditional_access_enabled: _builtins.bool, directory_id: _builtins.str, email_attribute_name: _builtins.str, email_claim_name: _builtins.str, enable_encryption: _builtins.bool, force_authn: _builtins.bool, header_attributes: Sequence[outputs.GetZeroTrustAccessIdentityProvidersResultConfigHeaderAttributeResult], idp_public_certs: Sequence[_builtins.str], issuer_url: _builtins.str, login_page_auto_prompt: _builtins.bool, max_sso_url_length: _builtins.int, okta_account: _builtins.str, onelogin_account: _builtins.str, ping_env_id: _builtins.str, pkce_enabled: _builtins.bool, prompt: _builtins.str, redirect_url: _builtins.str, restrict_to_account_members: _builtins.bool, scopes: Sequence[_builtins.str], sign_request: _builtins.bool, sso_target_url: _builtins.str, support_groups: _builtins.bool, token_url: _builtins.str, use_login_hint: _builtins.bool) -> None:
+    def __init__(__self__, *, apps_domain: _builtins.str, attributes: Sequence[_builtins.str], auth_url: _builtins.str, authorization_server_id: _builtins.str, centrify_account: _builtins.str, centrify_app_id: _builtins.str, certs_url: _builtins.str, claims: Sequence[_builtins.str], client_id: _builtins.str, client_secret: _builtins.str, conditional_access_enabled: _builtins.bool, directory_id: _builtins.str, email_attribute_name: _builtins.str, email_claim_name: _builtins.str, enable_encryption: _builtins.bool, force_authn: _builtins.bool, header_attributes: Sequence[outputs.GetZeroTrustAccessIdentityProvidersResultConfigHeaderAttributeResult], idp_public_certs: Sequence[_builtins.str], issuer_url: _builtins.str, login_page_auto_prompt: _builtins.bool, max_sso_url_length: _builtins.int, metadata_url: _builtins.str, okta_account: _builtins.str, onelogin_account: _builtins.str, ping_env_id: _builtins.str, pkce_enabled: _builtins.bool, prompt: _builtins.str, redirect_url: _builtins.str, restrict_to_account_members: _builtins.bool, scopes: Sequence[_builtins.str], sign_request: _builtins.bool, sso_target_url: _builtins.str, support_groups: _builtins.bool, token_url: _builtins.str, use_login_hint: _builtins.bool) -> None:
         """
         :param _builtins.str apps_domain: Your companies TLD
         :param Sequence[_builtins.str] attributes: A list of SAML attribute names that will be added to your signed JWT token and can be used in SAML policy rules.
@@ -125172,7 +126806,7 @@ class GetZeroTrustAccessIdentityProvidersResultConfigResult(dict):
                Note: Requires `saml_certificate_set_id` to be set when `true`.
         :param _builtins.bool force_authn: Asks the IdP to reauthenticate the user for each SAML authentication request.
         :param Sequence['GetZeroTrustAccessIdentityProvidersResultConfigHeaderAttributeArgs'] header_attributes: Add a list of attribute names that will be returned in the response header from the Access callback.
-        :param Sequence[_builtins.str] idp_public_certs: X509 certificate to verify the signature in the SAML authentication response
+        :param Sequence[_builtins.str] idp_public_certs: X509 certificate to verify the signature in the SAML authentication response. Mutually exclusive with `metadata_url`.
         :param _builtins.str issuer_url: The issuer URL from the Duo Generic OIDC Relying Party metadata.
                
                IdP Entity ID or Issuer URL
@@ -125181,6 +126815,7 @@ class GetZeroTrustAccessIdentityProvidersResultConfigResult(dict):
                When the constructed SSO URL would exceed this length, the RelayState
                is stored server-side and a short nonce is passed to the IdP instead.
                Set this if your IdP enforces a URL length limit.
+        :param _builtins.str metadata_url: HTTPS URL of the IdP's SAML metadata document from which Access reads the signing certificates used to verify SAML authentication responses. Mutually exclusive with `idp_public_certs`.
         :param _builtins.str okta_account: Your okta account url
         :param _builtins.str onelogin_account: Your OneLogin account url
         :param _builtins.str ping_env_id: Your PingOne environment identifier
@@ -125349,7 +126984,7 @@ class GetZeroTrustAccessIdentityProvidersResultConfigResult(dict):
     @pulumi.getter(name="idpPublicCerts")
     def idp_public_certs(self) -> Sequence[_builtins.str]:
         """
-        X509 certificate to verify the signature in the SAML authentication response
+        X509 certificate to verify the signature in the SAML authentication response. Mutually exclusive with `metadata_url`.
         """
         ...
     
@@ -125379,6 +127014,14 @@ class GetZeroTrustAccessIdentityProvidersResultConfigResult(dict):
         When the constructed SSO URL would exceed this length, the RelayState
         is stored server-side and a short nonce is passed to the IdP instead.
         Set this if your IdP enforces a URL length limit.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="metadataUrl")
+    def metadata_url(self) -> _builtins.str:
+        """
+        HTTPS URL of the IdP's SAML metadata document from which Access reads the signing certificates used to verify SAML authentication responses. Mutually exclusive with `idp_public_certs`.
         """
         ...
     
@@ -133762,7 +135405,7 @@ class GetZeroTrustDeviceCustomProfileVirtualNetworksResult(dict):
 
 @pulumi.output_type
 class GetZeroTrustDeviceCustomProfilesResultResult(dict):
-    def __init__(__self__, *, allow_mode_switch: _builtins.bool, allow_updates: _builtins.bool, allowed_to_leave: _builtins.bool, auto_connect: _builtins.float, browser_extension_config: outputs.GetZeroTrustDeviceCustomProfilesResultBrowserExtensionConfigResult, captive_portal: _builtins.float, default: _builtins.bool, description: _builtins.str, disable_auto_fallback: _builtins.bool, dns_search_suffixes: Sequence[outputs.GetZeroTrustDeviceCustomProfilesResultDnsSearchSuffixResult], enable_device_credential_authentication: _builtins.bool, enabled: _builtins.bool, exclude_office_ips: _builtins.bool, excludes: Sequence[outputs.GetZeroTrustDeviceCustomProfilesResultExcludeResult], fallback_domains: Sequence[outputs.GetZeroTrustDeviceCustomProfilesResultFallbackDomainResult], gateway_unique_id: _builtins.str, id: _builtins.str, includes: Sequence[outputs.GetZeroTrustDeviceCustomProfilesResultIncludeResult], lan_allow_minutes: _builtins.float, lan_allow_subnet_size: _builtins.float, match: _builtins.str, name: _builtins.str, policy_id: _builtins.str, precedence: _builtins.float, profile_type: _builtins.str, register_interface_ip_with_dns: _builtins.bool, sccm_vpn_boundary_support: _builtins.bool, service_mode_v2: outputs.GetZeroTrustDeviceCustomProfilesResultServiceModeV2Result, support_url: _builtins.str, switch_locked: _builtins.bool, target_tests: Sequence[outputs.GetZeroTrustDeviceCustomProfilesResultTargetTestResult], tunnel_protocol: _builtins.str, uninstall_protection: _builtins.bool, virtual_networks: outputs.GetZeroTrustDeviceCustomProfilesResultVirtualNetworksResult) -> None:
+    def __init__(__self__, *, allow_mode_switch: _builtins.bool, allow_updates: _builtins.bool, allowed_to_leave: _builtins.bool, auto_connect: _builtins.float, browser_extension_config: outputs.GetZeroTrustDeviceCustomProfilesResultBrowserExtensionConfigResult, captive_portal: _builtins.float, default: _builtins.bool, description: _builtins.str, disable_auto_fallback: _builtins.bool, dns_search_suffixes: Sequence[outputs.GetZeroTrustDeviceCustomProfilesResultDnsSearchSuffixResult], enable_device_credential_authentication: _builtins.bool, enable_netbt: _builtins.bool, enabled: _builtins.bool, exclude_office_ips: _builtins.bool, excludes: Sequence[outputs.GetZeroTrustDeviceCustomProfilesResultExcludeResult], fallback_domains: Sequence[outputs.GetZeroTrustDeviceCustomProfilesResultFallbackDomainResult], gateway_unique_id: _builtins.str, id: _builtins.str, includes: Sequence[outputs.GetZeroTrustDeviceCustomProfilesResultIncludeResult], lan_allow_minutes: _builtins.float, lan_allow_subnet_size: _builtins.float, match: _builtins.str, name: _builtins.str, policy_id: _builtins.str, precedence: _builtins.float, profile_type: _builtins.str, register_interface_ip_with_dns: _builtins.bool, sccm_vpn_boundary_support: _builtins.bool, service_mode_v2: outputs.GetZeroTrustDeviceCustomProfilesResultServiceModeV2Result, support_url: _builtins.str, switch_locked: _builtins.bool, target_tests: Sequence[outputs.GetZeroTrustDeviceCustomProfilesResultTargetTestResult], tunnel_protocol: _builtins.str, uninstall_protection: _builtins.bool, virtual_networks: outputs.GetZeroTrustDeviceCustomProfilesResultVirtualNetworksResult) -> None:
         """
         :param _builtins.bool allow_mode_switch: Whether to allow the user to switch WARP between modes.
         :param _builtins.bool allow_updates: Whether to receive update notifications when a new version of the client is available.
@@ -133771,10 +135414,11 @@ class GetZeroTrustDeviceCustomProfilesResultResult(dict):
         :param 'GetZeroTrustDeviceCustomProfilesResultBrowserExtensionConfigArgs' browser_extension_config: Browser extension proxy settings. Required when profile*type is browser*extension and invalid for WARP profiles.
         :param _builtins.float captive_portal: Turn on the captive portal after the specified amount of time.
         :param _builtins.bool default: Whether the policy is the account default. WARP group profiles cannot set this field.
-        :param _builtins.str description: A description of the policy.
+        :param _builtins.str description: A description of the profile.
         :param _builtins.bool disable_auto_fallback: If the `dns_server` field of a fallback domain is not present, the client will fall back to a best guess of the default/system DNS resolvers unless this policy option is set to `true`.
         :param Sequence['GetZeroTrustDeviceCustomProfilesResultDnsSearchSuffixArgs'] dns_search_suffixes: List of DNS search suffixes to apply to clients. Suffixes are evaluated in order. Use an empty array to clear.
         :param _builtins.bool enable_device_credential_authentication: Determines whether the WARP client can silently reauthenticate the user with device credentials (Microsoft Entra) instead of prompting for browser-based reauthentication.
+        :param _builtins.bool enable_netbt: Determines whether NetBIOS over TCP/IP (NetBT) is enabled on the WARP tunnel interface. (Windows only). NetBT is disabled by default for security reasons.
         :param _builtins.bool enabled: Whether the policy will be applied to matching devices.
         :param _builtins.bool exclude_office_ips: Whether to add Microsoft IPs to Split Tunnel exclusions.
         :param Sequence['GetZeroTrustDeviceCustomProfilesResultExcludeArgs'] excludes: List of routes excluded in the WARP client's tunnel.
@@ -133784,7 +135428,7 @@ class GetZeroTrustDeviceCustomProfilesResultResult(dict):
         :param _builtins.str match: The wirefilter expression to match devices. Available values: "identity.email", "identity.groups.id", "identity.groups.name", "identity.groups.email", "identity.service*token*uuid", "identity.saml_attributes", "network", "os.name", "os.version", "device.tags".
         :param _builtins.str name: The name of the device settings profile.
         :param _builtins.float precedence: The precedence of the policy. Lower values indicate higher precedence. Policies will be evaluated in ascending order of this field.
-        :param _builtins.str profile_type: The client type to which the device settings profile applies. This field is set when the profile is created and cannot be changed.
+        :param _builtins.str profile_type: The client type to which the device settings profile applies. This field is set when the profile is created, cannot be changed, and is ignored on updates.
                Available values: "warp", "browser_extension".
         :param _builtins.bool register_interface_ip_with_dns: Determines if the operating system will register WARP's local interface IP with your on-premises DNS server.
         :param _builtins.bool sccm_vpn_boundary_support: Determines whether the WARP client indicates to SCCM that it is inside a VPN boundary. (Windows only).
@@ -133856,7 +135500,7 @@ class GetZeroTrustDeviceCustomProfilesResultResult(dict):
     @pulumi.getter
     def description(self) -> _builtins.str:
         """
-        A description of the policy.
+        A description of the profile.
         """
         ...
     
@@ -133881,6 +135525,14 @@ class GetZeroTrustDeviceCustomProfilesResultResult(dict):
     def enable_device_credential_authentication(self) -> _builtins.bool:
         """
         Determines whether the WARP client can silently reauthenticate the user with device credentials (Microsoft Entra) instead of prompting for browser-based reauthentication.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="enableNetbt")
+    def enable_netbt(self) -> _builtins.bool:
+        """
+        Determines whether NetBIOS over TCP/IP (NetBT) is enabled on the WARP tunnel interface. (Windows only). NetBT is disabled by default for security reasons.
         """
         ...
     
@@ -133980,7 +135632,7 @@ class GetZeroTrustDeviceCustomProfilesResultResult(dict):
     @pulumi.getter(name="profileType")
     def profile_type(self) -> _builtins.str:
         """
-        The client type to which the device settings profile applies. This field is set when the profile is created and cannot be changed.
+        The client type to which the device settings profile applies. This field is set when the profile is created, cannot be changed, and is ignored on updates.
         Available values: "warp", "browser_extension".
         """
         ...
@@ -134962,7 +136614,7 @@ class GetZeroTrustDevicePostureRuleInputResult(dict):
         :param _builtins.bool check_private_key: Confirm the certificate was not imported from another device. We recommend keeping this enabled unless the certificate was deployed without a private key.
         :param _builtins.str cn: Common Name that is protected by the certificate.
         :param _builtins.str compliance_status: Compliance Status.
-               Available values: "compliant", "noncompliant", "unknown", "notapplicable", "ingraceperiod", "error".
+               Available values: "compliant", "noncompliant", "unknown", "notapplicable", "ingraceperiod", "error", "conflict", "configmanager".
         :param _builtins.str connection_id: Posture Integration ID.
         :param _builtins.str count_operator: Count Operator.
                Available values: "<", "<=", ">", ">=", "==".
@@ -135071,7 +136723,7 @@ class GetZeroTrustDevicePostureRuleInputResult(dict):
     def compliance_status(self) -> _builtins.str:
         """
         Compliance Status.
-        Available values: "compliant", "noncompliant", "unknown", "notapplicable", "ingraceperiod", "error".
+        Available values: "compliant", "noncompliant", "unknown", "notapplicable", "ingraceperiod", "error", "conflict", "configmanager".
         """
         ...
     
@@ -135527,7 +137179,7 @@ class GetZeroTrustDevicePostureRulesResultInputResult(dict):
         :param _builtins.bool check_private_key: Confirm the certificate was not imported from another device. We recommend keeping this enabled unless the certificate was deployed without a private key.
         :param _builtins.str cn: Common Name that is protected by the certificate.
         :param _builtins.str compliance_status: Compliance Status.
-               Available values: "compliant", "noncompliant", "unknown", "notapplicable", "ingraceperiod", "error".
+               Available values: "compliant", "noncompliant", "unknown", "notapplicable", "ingraceperiod", "error", "conflict", "configmanager".
         :param _builtins.str connection_id: Posture Integration ID.
         :param _builtins.str count_operator: Count Operator.
                Available values: "<", "<=", ">", ">=", "==".
@@ -135638,7 +137290,7 @@ class GetZeroTrustDevicePostureRulesResultInputResult(dict):
     def compliance_status(self) -> _builtins.str:
         """
         Compliance Status.
-        Available values: "compliant", "noncompliant", "unknown", "notapplicable", "ingraceperiod", "error".
+        Available values: "compliant", "noncompliant", "unknown", "notapplicable", "ingraceperiod", "error", "conflict", "configmanager".
         """
         ...
     
@@ -140310,7 +141962,7 @@ class GetZeroTrustGatewayCertificatesResultResult(dict):
         :param _builtins.bool in_use: Indicate whether Gateway TLS interception uses this certificate (read-only). You cannot set this value directly. To configure interception, use the Gateway configuration setting named `certificate` (read-only).
         :param _builtins.str issuer_org: Indicate the organization that issued the certificate (read-only).
         :param _builtins.str issuer_raw: Provide the entire issuer field of the certificate (read-only).
-        :param _builtins.str region: Indicate the read-only region the certificate authority's key material is pinned to. Omitted for certificates that were created without a region.
+        :param _builtins.str region: Indicate the read-only Data Localization Suite region the certificate authority's key material is pinned to. This corresponds to one of the regions selected for the account via the account region setting (`GET`/`PUT /accounts/{account_id}/zerotrust/region`). Omitted for certificates that were created without a region.
         :param _builtins.str type: Indicate the read-only certificate type, BYO-PKI (custom) or Gateway-managed.
                Available values: "custom", "gateway_managed".
         """
@@ -140387,7 +142039,7 @@ class GetZeroTrustGatewayCertificatesResultResult(dict):
     @pulumi.getter
     def region(self) -> _builtins.str:
         """
-        Indicate the read-only region the certificate authority's key material is pinned to. Omitted for certificates that were created without a region.
+        Indicate the read-only Data Localization Suite region the certificate authority's key material is pinned to. This corresponds to one of the regions selected for the account via the account region setting (`GET`/`PUT /accounts/{account_id}/zerotrust/region`). Omitted for certificates that were created without a region.
         """
         ...
     
@@ -140634,7 +142286,7 @@ class GetZeroTrustGatewayPoliciesResultResult(dict):
         :param _builtins.str description: Specify the rule description.
         :param _builtins.str device_posture: Specify the wirefilter expression used for device posture check. The API automatically formats and sanitizes expressions before storing them. To prevent Terraform state drift, use the formatted expression returned in the API response.
         :param _builtins.bool enabled: Specify whether the rule is enabled.
-        :param 'GetZeroTrustGatewayPoliciesResultExpirationArgs' expiration: Defines the expiration time stamp and default duration of a DNS policy. Takes precedence over the policy's `schedule` configuration, if any. This  does not apply to HTTP or network policies. Settable only for `dns` rules.
+        :param 'GetZeroTrustGatewayPoliciesResultExpirationArgs' expiration: Defines the expiration time stamp and default duration of a DNS policy. Takes precedence over the policy's `schedule` configuration, if any. This does not apply to HTTP or network policies. Settable only for `dns` rules.
         :param Sequence[_builtins.str] filters: Specify the protocol or layer to evaluate the traffic, identity, and device posture expressions. Can only contain a single value.
         :param _builtins.str id: Identify the API resource with a UUID.
         :param _builtins.str identity: Specify the wirefilter expression used for identity matching. The API automatically formats and sanitizes expressions before storing them. To prevent Terraform state drift, use the formatted expression returned in the API response.
@@ -140701,7 +142353,7 @@ class GetZeroTrustGatewayPoliciesResultResult(dict):
     @pulumi.getter
     def expiration(self) -> outputs.GetZeroTrustGatewayPoliciesResultExpirationResult:
         """
-        Defines the expiration time stamp and default duration of a DNS policy. Takes precedence over the policy's `schedule` configuration, if any. This  does not apply to HTTP or network policies. Settable only for `dns` rules.
+        Defines the expiration time stamp and default duration of a DNS policy. Takes precedence over the policy's `schedule` configuration, if any. This does not apply to HTTP or network policies. Settable only for `dns` rules.
         """
         ...
     
@@ -140822,7 +142474,7 @@ class GetZeroTrustGatewayPoliciesResultExpirationResult(dict):
         """
         :param _builtins.int duration: Defines the default duration a policy active in minutes. Must set in order to use the `reset_expiration` endpoint on this rule.
         :param _builtins.bool expired: Indicates whether the policy is expired.
-        :param _builtins.str expires_at: Show the timestamp when the policy expires and stops applying.  The value must follow RFC 3339 and include a UTC offset.  The system accepts non-zero offsets but converts them to the equivalent UTC+00:00  value and returns timestamps with a trailing Z. Expiration policies ignore client  timezones and expire globally at the specified expires_at time.
+        :param _builtins.str expires_at: Show the timestamp when the policy expires and stops applying. The value must follow RFC 3339 and include a UTC offset. The system accepts non-zero offsets but converts them to the equivalent UTC+00:00 value and returns timestamps with a trailing Z. Expiration policies ignore client timezones and expire globally at the specified expires_at time.
         """
         ...
     
@@ -140846,7 +142498,7 @@ class GetZeroTrustGatewayPoliciesResultExpirationResult(dict):
     @pulumi.getter(name="expiresAt")
     def expires_at(self) -> _builtins.str:
         """
-        Show the timestamp when the policy expires and stops applying.  The value must follow RFC 3339 and include a UTC offset.  The system accepts non-zero offsets but converts them to the equivalent UTC+00:00  value and returns timestamps with a trailing Z. Expiration policies ignore client  timezones and expire globally at the specified expires_at time.
+        Show the timestamp when the policy expires and stops applying. The value must follow RFC 3339 and include a UTC offset. The system accepts non-zero offsets but converts them to the equivalent UTC+00:00 value and returns timestamps with a trailing Z. Expiration policies ignore client timezones and expire globally at the specified expires_at time.
         """
         ...
     
@@ -141766,7 +143418,7 @@ class GetZeroTrustGatewayPolicyExpirationResult(dict):
         """
         :param _builtins.int duration: Defines the default duration a policy active in minutes. Must set in order to use the `reset_expiration` endpoint on this rule.
         :param _builtins.bool expired: Indicates whether the policy is expired.
-        :param _builtins.str expires_at: Show the timestamp when the policy expires and stops applying.  The value must follow RFC 3339 and include a UTC offset.  The system accepts non-zero offsets but converts them to the equivalent UTC+00:00  value and returns timestamps with a trailing Z. Expiration policies ignore client  timezones and expire globally at the specified expires_at time.
+        :param _builtins.str expires_at: Show the timestamp when the policy expires and stops applying. The value must follow RFC 3339 and include a UTC offset. The system accepts non-zero offsets but converts them to the equivalent UTC+00:00 value and returns timestamps with a trailing Z. Expiration policies ignore client timezones and expire globally at the specified expires_at time.
         """
         ...
     
@@ -141790,7 +143442,7 @@ class GetZeroTrustGatewayPolicyExpirationResult(dict):
     @pulumi.getter(name="expiresAt")
     def expires_at(self) -> _builtins.str:
         """
-        Show the timestamp when the policy expires and stops applying.  The value must follow RFC 3339 and include a UTC offset.  The system accepts non-zero offsets but converts them to the equivalent UTC+00:00  value and returns timestamps with a trailing Z. Expiration policies ignore client  timezones and expire globally at the specified expires_at time.
+        Show the timestamp when the policy expires and stops applying. The value must follow RFC 3339 and include a UTC offset. The system accepts non-zero offsets but converts them to the equivalent UTC+00:00 value and returns timestamps with a trailing Z. Expiration policies ignore client timezones and expire globally at the specified expires_at time.
         """
         ...
     
@@ -142916,7 +144568,7 @@ class GetZeroTrustGatewayProxyEndpointsResultResult(dict):
 
 @pulumi.output_type
 class GetZeroTrustGatewaySettingsSettingsResult(dict):
-    def __init__(__self__, *, activity_log: outputs.GetZeroTrustGatewaySettingsSettingsActivityLogResult, antivirus: outputs.GetZeroTrustGatewaySettingsSettingsAntivirusResult, block_page: outputs.GetZeroTrustGatewaySettingsSettingsBlockPageResult, body_scanning: outputs.GetZeroTrustGatewaySettingsSettingsBodyScanningResult, browser_isolation: outputs.GetZeroTrustGatewaySettingsSettingsBrowserIsolationResult, certificate: outputs.GetZeroTrustGatewaySettingsSettingsCertificateResult, custom_certificate: outputs.GetZeroTrustGatewaySettingsSettingsCustomCertificateResult, extended_email_matching: outputs.GetZeroTrustGatewaySettingsSettingsExtendedEmailMatchingResult, fips: outputs.GetZeroTrustGatewaySettingsSettingsFipsResult, host_selector: outputs.GetZeroTrustGatewaySettingsSettingsHostSelectorResult, inspection: outputs.GetZeroTrustGatewaySettingsSettingsInspectionResult, max_ttl_secs: _builtins.int, protocol_detection: outputs.GetZeroTrustGatewaySettingsSettingsProtocolDetectionResult, sandbox: outputs.GetZeroTrustGatewaySettingsSettingsSandboxResult, tls_decrypt: outputs.GetZeroTrustGatewaySettingsSettingsTlsDecryptResult) -> None:
+    def __init__(__self__, *, activity_log: outputs.GetZeroTrustGatewaySettingsSettingsActivityLogResult, antivirus: outputs.GetZeroTrustGatewaySettingsSettingsAntivirusResult, block_page: outputs.GetZeroTrustGatewaySettingsSettingsBlockPageResult, body_scanning: outputs.GetZeroTrustGatewaySettingsSettingsBodyScanningResult, browser_isolation: outputs.GetZeroTrustGatewaySettingsSettingsBrowserIsolationResult, certificate: outputs.GetZeroTrustGatewaySettingsSettingsCertificateResult, custom_certificate: outputs.GetZeroTrustGatewaySettingsSettingsCustomCertificateResult, extended_email_matching: outputs.GetZeroTrustGatewaySettingsSettingsExtendedEmailMatchingResult, fips: outputs.GetZeroTrustGatewaySettingsSettingsFipsResult, host_selector: outputs.GetZeroTrustGatewaySettingsSettingsHostSelectorResult, inspection: outputs.GetZeroTrustGatewaySettingsSettingsInspectionResult, max_ttl_secs: _builtins.int, protocol_detection: outputs.GetZeroTrustGatewaySettingsSettingsProtocolDetectionResult, regions: Mapping[str, outputs.GetZeroTrustGatewaySettingsSettingsRegionsResult], sandbox: outputs.GetZeroTrustGatewaySettingsSettingsSandboxResult, tls_decrypt: outputs.GetZeroTrustGatewaySettingsSettingsTlsDecryptResult) -> None:
         """
         :param 'GetZeroTrustGatewaySettingsSettingsActivityLogArgs' activity_log: Specify activity log settings.
         :param 'GetZeroTrustGatewaySettingsSettingsAntivirusArgs' antivirus: Specify anti-virus settings.
@@ -142931,6 +144583,7 @@ class GetZeroTrustGatewaySettingsSettingsResult(dict):
         :param 'GetZeroTrustGatewaySettingsSettingsInspectionArgs' inspection: Define the proxy inspection mode.
         :param _builtins.int max_ttl_secs: Account-level cap on DNS response TTLs, in seconds. Gateway rewrites DNS responses so returned record TTLs do not exceed this value. Null means no cap. Each DNS location can inherit, override, or disable it through the location `max_ttl` setting.
         :param 'GetZeroTrustGatewaySettingsSettingsProtocolDetectionArgs' protocol_detection: Specify whether to detect protocols from the initial bytes of client traffic.
+        :param Mapping[str, 'GetZeroTrustGatewaySettingsSettingsRegionsArgs'] regions: Specify per-region TLS interception and certificate settings for Gateway, keyed by Data Localization Suite region key. Relies on the Zero Trust account region setting  (`GET`/`PUT /accounts/{account_id}/zerotrust/region`) - the account must select a region before Gateway applies these settings for it.
         :param 'GetZeroTrustGatewaySettingsSettingsSandboxArgs' sandbox: Specify whether to enable the sandbox.
         :param 'GetZeroTrustGatewaySettingsSettingsTlsDecryptArgs' tls_decrypt: Specify whether to inspect encrypted HTTP traffic.
         """
@@ -143038,6 +144691,14 @@ class GetZeroTrustGatewaySettingsSettingsResult(dict):
     def protocol_detection(self) -> outputs.GetZeroTrustGatewaySettingsSettingsProtocolDetectionResult:
         """
         Specify whether to detect protocols from the initial bytes of client traffic.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def regions(self) -> Mapping[str, outputs.GetZeroTrustGatewaySettingsSettingsRegionsResult]:
+        """
+        Specify per-region TLS interception and certificate settings for Gateway, keyed by Data Localization Suite region key. Relies on the Zero Trust account region setting  (`GET`/`PUT /accounts/{account_id}/zerotrust/region`) - the account must select a region before Gateway applies these settings for it.
         """
         ...
     
@@ -143504,7 +145165,7 @@ class GetZeroTrustGatewaySettingsSettingsHostSelectorResult(dict):
 class GetZeroTrustGatewaySettingsSettingsInspectionResult(dict):
     def __init__(__self__, *, mode: _builtins.str) -> None:
         """
-        :param _builtins.str mode: Define the proxy inspection mode.   1. static: Gateway applies static inspection to HTTP on TCP(80). With TLS decryption on, Gateway inspects HTTPS traffic on TCP(443) and UDP(443).   2. dynamic: Gateway applies protocol detection to inspect HTTP and HTTPS traffic on any port. TLS decryption must remain on to inspect HTTPS traffic.
+        :param _builtins.str mode: Define the proxy inspection mode. 1. static: Gateway applies static inspection to HTTP on TCP(80). With TLS decryption on, Gateway inspects HTTPS traffic on TCP(443) and UDP(443). 2. dynamic: Gateway applies protocol detection to inspect HTTP and HTTPS traffic on any port. TLS decryption must remain on to inspect HTTPS traffic.
                Available values: "static", "dynamic".
         """
         ...
@@ -143513,7 +145174,7 @@ class GetZeroTrustGatewaySettingsSettingsInspectionResult(dict):
     @pulumi.getter
     def mode(self) -> _builtins.str:
         """
-        Define the proxy inspection mode.   1. static: Gateway applies static inspection to HTTP on TCP(80). With TLS decryption on, Gateway inspects HTTPS traffic on TCP(443) and UDP(443).   2. dynamic: Gateway applies protocol detection to inspect HTTP and HTTPS traffic on any port. TLS decryption must remain on to inspect HTTPS traffic.
+        Define the proxy inspection mode. 1. static: Gateway applies static inspection to HTTP on TCP(80). With TLS decryption on, Gateway inspects HTTPS traffic on TCP(443) and UDP(443). 2. dynamic: Gateway applies protocol detection to inspect HTTP and HTTPS traffic on any port. TLS decryption must remain on to inspect HTTPS traffic.
         Available values: "static", "dynamic".
         """
         ...
@@ -143533,6 +145194,69 @@ class GetZeroTrustGatewaySettingsSettingsProtocolDetectionResult(dict):
     def enabled(self) -> _builtins.bool:
         """
         Specify whether to detect protocols from the initial bytes of client traffic.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class GetZeroTrustGatewaySettingsSettingsRegionsResult(dict):
+    def __init__(__self__, *, certificate: outputs.GetZeroTrustGatewaySettingsSettingsRegionsCertificateResult, tls_decrypt: outputs.GetZeroTrustGatewaySettingsSettingsRegionsTlsDecryptResult) -> None:
+        """
+        :param 'GetZeroTrustGatewaySettingsSettingsRegionsCertificateArgs' certificate: Specify certificate settings for Gateway TLS interception. If unset, the Cloudflare Root CA handles interception.
+        :param 'GetZeroTrustGatewaySettingsSettingsRegionsTlsDecryptArgs' tls_decrypt: Specify whether to inspect encrypted HTTP traffic.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def certificate(self) -> outputs.GetZeroTrustGatewaySettingsSettingsRegionsCertificateResult:
+        """
+        Specify certificate settings for Gateway TLS interception. If unset, the Cloudflare Root CA handles interception.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="tlsDecrypt")
+    def tls_decrypt(self) -> outputs.GetZeroTrustGatewaySettingsSettingsRegionsTlsDecryptResult:
+        """
+        Specify whether to inspect encrypted HTTP traffic.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class GetZeroTrustGatewaySettingsSettingsRegionsCertificateResult(dict):
+    def __init__(__self__, *, id: _builtins.str) -> None:
+        """
+        :param _builtins.str id: Specify the UUID of the certificate used for interception. Ensure the certificate is available at the edge(previously called 'active'). A nil UUID directs Cloudflare to use the Root CA.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def id(self) -> _builtins.str:
+        """
+        Specify the UUID of the certificate used for interception. Ensure the certificate is available at the edge(previously called 'active'). A nil UUID directs Cloudflare to use the Root CA.
+        """
+        ...
+    
+
+
+@pulumi.output_type
+class GetZeroTrustGatewaySettingsSettingsRegionsTlsDecryptResult(dict):
+    def __init__(__self__, *, enabled: _builtins.bool) -> None:
+        """
+        :param _builtins.bool enabled: Specify whether to inspect encrypted HTTP traffic.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def enabled(self) -> _builtins.bool:
+        """
+        Specify whether to inspect encrypted HTTP traffic.
         """
         ...
     
@@ -144557,31 +146281,54 @@ class GetZeroTrustResourceLibraryCategoriesResultResult(dict):
 
 @pulumi.output_type
 class GetZeroTrustRiskBehaviorBehaviorsResult(dict):
-    def __init__(__self__, *, description: _builtins.str, enabled: _builtins.bool, name: _builtins.str, risk_level: _builtins.str) -> None:
+    def __init__(__self__, *, description: _builtins.str, enabled: _builtins.bool, name: _builtins.str, points: _builtins.int, risk_level: _builtins.str) -> None:
         """
-        :param _builtins.str risk_level: Available values: "info", "low", "medium", "high".
+        :param _builtins.str description: Explains what the behavior detects.
+        :param _builtins.bool enabled: Whether the behavior counts toward the risk score.
+        :param _builtins.str name: Display name of the behavior.
+        :param _builtins.int points: Risk score points of a behavior.
+        :param _builtins.str risk_level: Risk level of a behavior or an event.
+               Available values: "info", "low", "medium", "high".
         """
         ...
     
     @_builtins.property
     @pulumi.getter
     def description(self) -> _builtins.str:
+        """
+        Explains what the behavior detects.
+        """
         ...
     
     @_builtins.property
     @pulumi.getter
     def enabled(self) -> _builtins.bool:
+        """
+        Whether the behavior counts toward the risk score.
+        """
         ...
     
     @_builtins.property
     @pulumi.getter
     def name(self) -> _builtins.str:
+        """
+        Display name of the behavior.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def points(self) -> _builtins.int:
+        """
+        Risk score points of a behavior.
+        """
         ...
     
     @_builtins.property
     @pulumi.getter(name="riskLevel")
     def risk_level(self) -> _builtins.str:
         """
+        Risk level of a behavior or an event.
         Available values: "info", "low", "medium", "high".
         """
         ...

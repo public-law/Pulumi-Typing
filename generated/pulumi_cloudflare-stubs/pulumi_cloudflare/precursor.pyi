@@ -161,6 +161,11 @@ class Precursor(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., mode: pulumi.Input[Optional[_builtins.str]] = ..., rules: pulumi.Input[Optional[Sequence[pulumi.Input[Union[PrecursorRuleArgs, PrecursorRuleArgsDict, outputs.PrecursorRule]]]]] = ..., show_interstitial: pulumi.Input[Optional[_builtins.bool]] = ..., zone_id: pulumi.Input[Optional[_builtins.str]] = ..., __props__=...) -> None:
         """
+        Accepted Permissions
+
+        - `Precursor Read`
+        - `Precursor Write`
+
         ## Example Usage
 
         ```python
@@ -202,6 +207,11 @@ class Precursor(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, args: PrecursorArgs, opts: Optional[pulumi.ResourceOptions] = ...) -> None:
         """
+        Accepted Permissions
+
+        - `Precursor Read`
+        - `Precursor Write`
+
         ## Example Usage
 
         ```python

@@ -18,7 +18,7 @@ class GetStreamResult:
     """
     A collection of values returned by getStream.
     """
-    def __init__(__self__, account_id=..., allowed_origins=..., clipped_from=..., created=..., creator=..., duration=..., identifier=..., input=..., live_input=..., max_duration_seconds=..., max_size_bytes=..., meta=..., modified=..., playback=..., preview=..., public_details=..., ready_to_stream=..., ready_to_stream_at=..., require_signed_urls=..., scheduled_deletion=..., size=..., status=..., thumbnail=..., thumbnail_timestamp_pct=..., uid=..., upload_expiry=..., uploaded=..., watermark=...) -> None:
+    def __init__(__self__, account_id=..., allowed_origins=..., clipped_from=..., created=..., creator=..., customer_code=..., duration=..., encoding_mode=..., identifier=..., input=..., live_input=..., max_duration_seconds=..., max_size_bytes=..., meta=..., modified=..., playback=..., preview=..., preview_status=..., public_details=..., ready_to_stream=..., ready_to_stream_at=..., require_signed_urls=..., scheduled_deletion=..., size=..., status=..., thumbnail=..., thumbnail_timestamp_pct=..., uid=..., upload_expiry=..., uploaded=..., watermark=...) -> None:
         ...
     
     @_builtins.property
@@ -62,10 +62,27 @@ class GetStreamResult:
         ...
     
     @_builtins.property
+    @pulumi.getter(name="customerCode")
+    def customer_code(self) -> _builtins.str:
+        """
+        The account's unique customer code.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter
     def duration(self) -> _builtins.float:
         """
         The duration of the video in seconds. A value of `-1` means the duration is unknown. The duration becomes available after the upload and before the video is ready.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="encodingMode")
+    def encoding_mode(self) -> _builtins.str:
+        """
+        Specifies whether to generate a preview rendition before the standard encoding ladder. `default` generates only the standard encoding ladder. `previewFirst` generates a preview rendition first.
+        Available values: "default", "previewFirst".
         """
         ...
     
@@ -132,6 +149,15 @@ class GetStreamResult:
     def preview(self) -> _builtins.str:
         """
         The video's preview page URI. This field is omitted until encoding is complete.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="previewStatus")
+    def preview_status(self) -> _builtins.str:
+        """
+        Reports the current status of preview generation. This value is `null` when `encodingMode` is `default`.
+        Available values: "pending", "ready", "error", "not-eligible-container", "not-eligible-video-codec", "not-eligible-audio-codec", "not-eligible-resolution", "not-eligible-bitrate", "not-eligible-gop", "not-eligible-pixel-format", "not-eligible-edit-list".
         """
         ...
     
@@ -248,6 +274,8 @@ def get_stream(account_id: Optional[_builtins.str] = ..., identifier: Optional[_
     """
     Accepted Permissions
 
+    - `AI Search Index Engine`
+    - `Stream Metadata Read`
     - `Stream Read`
     - `Stream Write`
 
@@ -271,6 +299,8 @@ def get_stream_output(account_id: pulumi.Input[Optional[_builtins.str]] = ..., i
     """
     Accepted Permissions
 
+    - `AI Search Index Engine`
+    - `Stream Metadata Read`
     - `Stream Read`
     - `Stream Write`
 

@@ -14,7 +14,7 @@ else:
 __all__ = ['TurnstileWidgetArgs', 'TurnstileWidget']
 @pulumi.input_type
 class TurnstileWidgetArgs:
-    def __init__(__self__, *, account_id: pulumi.Input[_builtins.str], domains: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]], mode: pulumi.Input[_builtins.str], name: pulumi.Input[_builtins.str], bot_fight_mode: pulumi.Input[Optional[_builtins.bool]] = ..., clearance_level: pulumi.Input[Optional[_builtins.str]] = ..., direction: pulumi.Input[Optional[_builtins.str]] = ..., ephemeral_id: pulumi.Input[Optional[_builtins.bool]] = ..., filter: pulumi.Input[Optional[_builtins.str]] = ..., offlabel: pulumi.Input[Optional[_builtins.bool]] = ..., order: pulumi.Input[Optional[_builtins.str]] = ..., page: pulumi.Input[Optional[_builtins.float]] = ..., per_page: pulumi.Input[Optional[_builtins.float]] = ..., region: pulumi.Input[Optional[_builtins.str]] = ...) -> None:
+    def __init__(__self__, *, account_id: pulumi.Input[_builtins.str], domains: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]], mode: pulumi.Input[_builtins.str], name: pulumi.Input[_builtins.str], bot_fight_mode: pulumi.Input[Optional[_builtins.bool]] = ..., clearance_level: pulumi.Input[Optional[_builtins.str]] = ..., ephemeral_id: pulumi.Input[Optional[_builtins.bool]] = ..., offlabel: pulumi.Input[Optional[_builtins.bool]] = ..., region: pulumi.Input[Optional[_builtins.str]] = ...) -> None:
         """
         The set of arguments for constructing a TurnstileWidget resource.
 
@@ -29,17 +29,8 @@ class TurnstileWidgetArgs:
         :param pulumi.Input[_builtins.str] clearance_level: If Turnstile is embedded on a Cloudflare site and the widget should grant challenge clearance,
                this setting can determine the clearance level to be set
                Available values: "no_clearance", "jschallenge", "managed", "interactive".
-        :param pulumi.Input[_builtins.str] direction: Direction to order widgets.
-               Available values: "asc", "desc".
         :param pulumi.Input[_builtins.bool] ephemeral_id: Return the Ephemeral ID in /siteverify (ENT only).
-        :param pulumi.Input[_builtins.str] filter: Filter widgets by field. The `name` field uses case-insensitive
-               substring matching; `sitekey` uses exact matching.
-               Format: `field:value`
         :param pulumi.Input[_builtins.bool] offlabel: Do not show any Cloudflare branding on the widget (ENT only).
-        :param pulumi.Input[_builtins.str] order: Field to order widgets by.
-               Available values: "id", "sitekey", "name", "created_on", "modified_on".
-        :param pulumi.Input[_builtins.float] page: Page number of paginated results.
-        :param pulumi.Input[_builtins.float] per_page: Number of items per page.
         :param pulumi.Input[_builtins.str] region: Region where this widget can be used. This cannot be changed after creation.
                Available values: "world", "china".
         """
@@ -121,19 +112,6 @@ class TurnstileWidgetArgs:
         ...
     
     @_builtins.property
-    @pulumi.getter
-    def direction(self) -> pulumi.Input[Optional[_builtins.str]]:
-        """
-        Direction to order widgets.
-        Available values: "asc", "desc".
-        """
-        ...
-    
-    @direction.setter
-    def direction(self, value: pulumi.Input[Optional[_builtins.str]]): # -> None:
-        ...
-    
-    @_builtins.property
     @pulumi.getter(name="ephemeralId")
     def ephemeral_id(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
@@ -147,20 +125,6 @@ class TurnstileWidgetArgs:
     
     @_builtins.property
     @pulumi.getter
-    def filter(self) -> pulumi.Input[Optional[_builtins.str]]:
-        """
-        Filter widgets by field. The `name` field uses case-insensitive
-        substring matching; `sitekey` uses exact matching.
-        Format: `field:value`
-        """
-        ...
-    
-    @filter.setter
-    def filter(self, value: pulumi.Input[Optional[_builtins.str]]): # -> None:
-        ...
-    
-    @_builtins.property
-    @pulumi.getter
     def offlabel(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
         Do not show any Cloudflare branding on the widget (ENT only).
@@ -169,43 +133,6 @@ class TurnstileWidgetArgs:
     
     @offlabel.setter
     def offlabel(self, value: pulumi.Input[Optional[_builtins.bool]]): # -> None:
-        ...
-    
-    @_builtins.property
-    @pulumi.getter
-    def order(self) -> pulumi.Input[Optional[_builtins.str]]:
-        """
-        Field to order widgets by.
-        Available values: "id", "sitekey", "name", "created_on", "modified_on".
-        """
-        ...
-    
-    @order.setter
-    def order(self, value: pulumi.Input[Optional[_builtins.str]]): # -> None:
-        ...
-    
-    @_builtins.property
-    @pulumi.getter
-    def page(self) -> pulumi.Input[Optional[_builtins.float]]:
-        """
-        Page number of paginated results.
-        """
-        ...
-    
-    @page.setter
-    def page(self, value: pulumi.Input[Optional[_builtins.float]]): # -> None:
-        ...
-    
-    @_builtins.property
-    @pulumi.getter(name="perPage")
-    def per_page(self) -> pulumi.Input[Optional[_builtins.float]]:
-        """
-        Number of items per page.
-        """
-        ...
-    
-    @per_page.setter
-    def per_page(self, value: pulumi.Input[Optional[_builtins.float]]): # -> None:
         ...
     
     @_builtins.property
@@ -225,7 +152,7 @@ class TurnstileWidgetArgs:
 
 @pulumi.input_type
 class _TurnstileWidgetState:
-    def __init__(__self__, *, account_id: pulumi.Input[Optional[_builtins.str]] = ..., bot_fight_mode: pulumi.Input[Optional[_builtins.bool]] = ..., clearance_level: pulumi.Input[Optional[_builtins.str]] = ..., created_on: pulumi.Input[Optional[_builtins.str]] = ..., deployed_via: pulumi.Input[Optional[_builtins.str]] = ..., direction: pulumi.Input[Optional[_builtins.str]] = ..., domains: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = ..., ephemeral_id: pulumi.Input[Optional[_builtins.bool]] = ..., filter: pulumi.Input[Optional[_builtins.str]] = ..., last_modified_via: pulumi.Input[Optional[_builtins.str]] = ..., mode: pulumi.Input[Optional[_builtins.str]] = ..., modified_on: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., offlabel: pulumi.Input[Optional[_builtins.bool]] = ..., order: pulumi.Input[Optional[_builtins.str]] = ..., page: pulumi.Input[Optional[_builtins.float]] = ..., per_page: pulumi.Input[Optional[_builtins.float]] = ..., region: pulumi.Input[Optional[_builtins.str]] = ..., secret: pulumi.Input[Optional[_builtins.str]] = ..., sitekey: pulumi.Input[Optional[_builtins.str]] = ...) -> None:
+    def __init__(__self__, *, account_id: pulumi.Input[Optional[_builtins.str]] = ..., bot_fight_mode: pulumi.Input[Optional[_builtins.bool]] = ..., clearance_level: pulumi.Input[Optional[_builtins.str]] = ..., created_on: pulumi.Input[Optional[_builtins.str]] = ..., deployed_via: pulumi.Input[Optional[_builtins.str]] = ..., domains: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = ..., ephemeral_id: pulumi.Input[Optional[_builtins.bool]] = ..., last_modified_via: pulumi.Input[Optional[_builtins.str]] = ..., mode: pulumi.Input[Optional[_builtins.str]] = ..., modified_on: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., offlabel: pulumi.Input[Optional[_builtins.bool]] = ..., region: pulumi.Input[Optional[_builtins.str]] = ..., secret: pulumi.Input[Optional[_builtins.str]] = ..., sitekey: pulumi.Input[Optional[_builtins.str]] = ...) -> None:
         """
         Input properties used for looking up and filtering TurnstileWidget resources.
 
@@ -241,12 +168,7 @@ class _TurnstileWidgetState:
                client-settable. Omitted from the response for widgets created
                before this field existed.
                Available values: "wrangler", "dashboard", "spin", "api", "unknown".
-        :param pulumi.Input[_builtins.str] direction: Direction to order widgets.
-               Available values: "asc", "desc".
         :param pulumi.Input[_builtins.bool] ephemeral_id: Return the Ephemeral ID in /siteverify (ENT only).
-        :param pulumi.Input[_builtins.str] filter: Filter widgets by field. The `name` field uses case-insensitive
-               substring matching; `sitekey` uses exact matching.
-               Format: `field:value`
         :param pulumi.Input[_builtins.str] last_modified_via: Origin of the most recent mutation (create, update, delete, or
                secret rotation). Server-derived; not client-settable. Omitted for
                widgets last mutated before this field existed.
@@ -258,10 +180,6 @@ class _TurnstileWidgetState:
                set this to a meaningful string to make it easier to identify your
                widget, and where it is used.
         :param pulumi.Input[_builtins.bool] offlabel: Do not show any Cloudflare branding on the widget (ENT only).
-        :param pulumi.Input[_builtins.str] order: Field to order widgets by.
-               Available values: "id", "sitekey", "name", "created_on", "modified_on".
-        :param pulumi.Input[_builtins.float] page: Page number of paginated results.
-        :param pulumi.Input[_builtins.float] per_page: Number of items per page.
         :param pulumi.Input[_builtins.str] region: Region where this widget can be used. This cannot be changed after creation.
                Available values: "world", "china".
         :param pulumi.Input[_builtins.str] secret: Secret key for this widget.
@@ -338,19 +256,6 @@ class _TurnstileWidgetState:
     
     @_builtins.property
     @pulumi.getter
-    def direction(self) -> pulumi.Input[Optional[_builtins.str]]:
-        """
-        Direction to order widgets.
-        Available values: "asc", "desc".
-        """
-        ...
-    
-    @direction.setter
-    def direction(self, value: pulumi.Input[Optional[_builtins.str]]): # -> None:
-        ...
-    
-    @_builtins.property
-    @pulumi.getter
     def domains(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         ...
     
@@ -368,20 +273,6 @@ class _TurnstileWidgetState:
     
     @ephemeral_id.setter
     def ephemeral_id(self, value: pulumi.Input[Optional[_builtins.bool]]): # -> None:
-        ...
-    
-    @_builtins.property
-    @pulumi.getter
-    def filter(self) -> pulumi.Input[Optional[_builtins.str]]:
-        """
-        Filter widgets by field. The `name` field uses case-insensitive
-        substring matching; `sitekey` uses exact matching.
-        Format: `field:value`
-        """
-        ...
-    
-    @filter.setter
-    def filter(self, value: pulumi.Input[Optional[_builtins.str]]): # -> None:
         ...
     
     @_builtins.property
@@ -452,43 +343,6 @@ class _TurnstileWidgetState:
     
     @_builtins.property
     @pulumi.getter
-    def order(self) -> pulumi.Input[Optional[_builtins.str]]:
-        """
-        Field to order widgets by.
-        Available values: "id", "sitekey", "name", "created_on", "modified_on".
-        """
-        ...
-    
-    @order.setter
-    def order(self, value: pulumi.Input[Optional[_builtins.str]]): # -> None:
-        ...
-    
-    @_builtins.property
-    @pulumi.getter
-    def page(self) -> pulumi.Input[Optional[_builtins.float]]:
-        """
-        Page number of paginated results.
-        """
-        ...
-    
-    @page.setter
-    def page(self, value: pulumi.Input[Optional[_builtins.float]]): # -> None:
-        ...
-    
-    @_builtins.property
-    @pulumi.getter(name="perPage")
-    def per_page(self) -> pulumi.Input[Optional[_builtins.float]]:
-        """
-        Number of items per page.
-        """
-        ...
-    
-    @per_page.setter
-    def per_page(self, value: pulumi.Input[Optional[_builtins.float]]): # -> None:
-        ...
-    
-    @_builtins.property
-    @pulumi.getter
     def region(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Region where this widget can be used. This cannot be changed after creation.
@@ -529,7 +383,7 @@ class _TurnstileWidgetState:
 @pulumi.type_token("cloudflare:index/turnstileWidget:TurnstileWidget")
 class TurnstileWidget(pulumi.CustomResource):
     @overload
-    def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., bot_fight_mode: pulumi.Input[Optional[_builtins.bool]] = ..., clearance_level: pulumi.Input[Optional[_builtins.str]] = ..., direction: pulumi.Input[Optional[_builtins.str]] = ..., domains: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = ..., ephemeral_id: pulumi.Input[Optional[_builtins.bool]] = ..., filter: pulumi.Input[Optional[_builtins.str]] = ..., mode: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., offlabel: pulumi.Input[Optional[_builtins.bool]] = ..., order: pulumi.Input[Optional[_builtins.str]] = ..., page: pulumi.Input[Optional[_builtins.float]] = ..., per_page: pulumi.Input[Optional[_builtins.float]] = ..., region: pulumi.Input[Optional[_builtins.str]] = ..., __props__=...) -> None:
+    def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., bot_fight_mode: pulumi.Input[Optional[_builtins.bool]] = ..., clearance_level: pulumi.Input[Optional[_builtins.str]] = ..., domains: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = ..., ephemeral_id: pulumi.Input[Optional[_builtins.bool]] = ..., mode: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., offlabel: pulumi.Input[Optional[_builtins.bool]] = ..., region: pulumi.Input[Optional[_builtins.str]] = ..., __props__=...) -> None:
         """
         Accepted Permissions
 
@@ -575,22 +429,13 @@ class TurnstileWidget(pulumi.CustomResource):
         :param pulumi.Input[_builtins.str] clearance_level: If Turnstile is embedded on a Cloudflare site and the widget should grant challenge clearance,
                this setting can determine the clearance level to be set
                Available values: "no_clearance", "jschallenge", "managed", "interactive".
-        :param pulumi.Input[_builtins.str] direction: Direction to order widgets.
-               Available values: "asc", "desc".
         :param pulumi.Input[_builtins.bool] ephemeral_id: Return the Ephemeral ID in /siteverify (ENT only).
-        :param pulumi.Input[_builtins.str] filter: Filter widgets by field. The `name` field uses case-insensitive
-               substring matching; `sitekey` uses exact matching.
-               Format: `field:value`
         :param pulumi.Input[_builtins.str] mode: Widget Mode
                Available values: "non-interactive", "invisible", "managed".
         :param pulumi.Input[_builtins.str] name: Human readable widget name. Not unique. Cloudflare suggests that you
                set this to a meaningful string to make it easier to identify your
                widget, and where it is used.
         :param pulumi.Input[_builtins.bool] offlabel: Do not show any Cloudflare branding on the widget (ENT only).
-        :param pulumi.Input[_builtins.str] order: Field to order widgets by.
-               Available values: "id", "sitekey", "name", "created_on", "modified_on".
-        :param pulumi.Input[_builtins.float] page: Page number of paginated results.
-        :param pulumi.Input[_builtins.float] per_page: Number of items per page.
         :param pulumi.Input[_builtins.str] region: Region where this widget can be used. This cannot be changed after creation.
                Available values: "world", "china".
         """
@@ -645,7 +490,7 @@ class TurnstileWidget(pulumi.CustomResource):
         ...
     
     @staticmethod
-    def get(resource_name: str, id: pulumi.Input[str], opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., bot_fight_mode: pulumi.Input[Optional[_builtins.bool]] = ..., clearance_level: pulumi.Input[Optional[_builtins.str]] = ..., created_on: pulumi.Input[Optional[_builtins.str]] = ..., deployed_via: pulumi.Input[Optional[_builtins.str]] = ..., direction: pulumi.Input[Optional[_builtins.str]] = ..., domains: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = ..., ephemeral_id: pulumi.Input[Optional[_builtins.bool]] = ..., filter: pulumi.Input[Optional[_builtins.str]] = ..., last_modified_via: pulumi.Input[Optional[_builtins.str]] = ..., mode: pulumi.Input[Optional[_builtins.str]] = ..., modified_on: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., offlabel: pulumi.Input[Optional[_builtins.bool]] = ..., order: pulumi.Input[Optional[_builtins.str]] = ..., page: pulumi.Input[Optional[_builtins.float]] = ..., per_page: pulumi.Input[Optional[_builtins.float]] = ..., region: pulumi.Input[Optional[_builtins.str]] = ..., secret: pulumi.Input[Optional[_builtins.str]] = ..., sitekey: pulumi.Input[Optional[_builtins.str]] = ...) -> TurnstileWidget:
+    def get(resource_name: str, id: pulumi.Input[str], opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., bot_fight_mode: pulumi.Input[Optional[_builtins.bool]] = ..., clearance_level: pulumi.Input[Optional[_builtins.str]] = ..., created_on: pulumi.Input[Optional[_builtins.str]] = ..., deployed_via: pulumi.Input[Optional[_builtins.str]] = ..., domains: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = ..., ephemeral_id: pulumi.Input[Optional[_builtins.bool]] = ..., last_modified_via: pulumi.Input[Optional[_builtins.str]] = ..., mode: pulumi.Input[Optional[_builtins.str]] = ..., modified_on: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., offlabel: pulumi.Input[Optional[_builtins.bool]] = ..., region: pulumi.Input[Optional[_builtins.str]] = ..., secret: pulumi.Input[Optional[_builtins.str]] = ..., sitekey: pulumi.Input[Optional[_builtins.str]] = ...) -> TurnstileWidget:
         """
         Get an existing TurnstileWidget resource's state with the given name, id, and optional extra
         properties used to qualify the lookup.
@@ -665,12 +510,7 @@ class TurnstileWidget(pulumi.CustomResource):
                client-settable. Omitted from the response for widgets created
                before this field existed.
                Available values: "wrangler", "dashboard", "spin", "api", "unknown".
-        :param pulumi.Input[_builtins.str] direction: Direction to order widgets.
-               Available values: "asc", "desc".
         :param pulumi.Input[_builtins.bool] ephemeral_id: Return the Ephemeral ID in /siteverify (ENT only).
-        :param pulumi.Input[_builtins.str] filter: Filter widgets by field. The `name` field uses case-insensitive
-               substring matching; `sitekey` uses exact matching.
-               Format: `field:value`
         :param pulumi.Input[_builtins.str] last_modified_via: Origin of the most recent mutation (create, update, delete, or
                secret rotation). Server-derived; not client-settable. Omitted for
                widgets last mutated before this field existed.
@@ -682,10 +522,6 @@ class TurnstileWidget(pulumi.CustomResource):
                set this to a meaningful string to make it easier to identify your
                widget, and where it is used.
         :param pulumi.Input[_builtins.bool] offlabel: Do not show any Cloudflare branding on the widget (ENT only).
-        :param pulumi.Input[_builtins.str] order: Field to order widgets by.
-               Available values: "id", "sitekey", "name", "created_on", "modified_on".
-        :param pulumi.Input[_builtins.float] page: Page number of paginated results.
-        :param pulumi.Input[_builtins.float] per_page: Number of items per page.
         :param pulumi.Input[_builtins.str] region: Region where this widget can be used. This cannot be changed after creation.
                Available values: "world", "china".
         :param pulumi.Input[_builtins.str] secret: Secret key for this widget.
@@ -694,7 +530,7 @@ class TurnstileWidget(pulumi.CustomResource):
         ...
     
     @staticmethod
-    def exists(id: pulumi.Input[str], opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., bot_fight_mode: pulumi.Input[Optional[_builtins.bool]] = ..., clearance_level: pulumi.Input[Optional[_builtins.str]] = ..., created_on: pulumi.Input[Optional[_builtins.str]] = ..., deployed_via: pulumi.Input[Optional[_builtins.str]] = ..., direction: pulumi.Input[Optional[_builtins.str]] = ..., domains: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = ..., ephemeral_id: pulumi.Input[Optional[_builtins.bool]] = ..., filter: pulumi.Input[Optional[_builtins.str]] = ..., last_modified_via: pulumi.Input[Optional[_builtins.str]] = ..., mode: pulumi.Input[Optional[_builtins.str]] = ..., modified_on: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., offlabel: pulumi.Input[Optional[_builtins.bool]] = ..., order: pulumi.Input[Optional[_builtins.str]] = ..., page: pulumi.Input[Optional[_builtins.float]] = ..., per_page: pulumi.Input[Optional[_builtins.float]] = ..., region: pulumi.Input[Optional[_builtins.str]] = ..., secret: pulumi.Input[Optional[_builtins.str]] = ..., sitekey: pulumi.Input[Optional[_builtins.str]] = ...) -> pulumi.Output[bool]:
+    def exists(id: pulumi.Input[str], opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., bot_fight_mode: pulumi.Input[Optional[_builtins.bool]] = ..., clearance_level: pulumi.Input[Optional[_builtins.str]] = ..., created_on: pulumi.Input[Optional[_builtins.str]] = ..., deployed_via: pulumi.Input[Optional[_builtins.str]] = ..., domains: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = ..., ephemeral_id: pulumi.Input[Optional[_builtins.bool]] = ..., last_modified_via: pulumi.Input[Optional[_builtins.str]] = ..., mode: pulumi.Input[Optional[_builtins.str]] = ..., modified_on: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., offlabel: pulumi.Input[Optional[_builtins.bool]] = ..., region: pulumi.Input[Optional[_builtins.str]] = ..., secret: pulumi.Input[Optional[_builtins.str]] = ..., sitekey: pulumi.Input[Optional[_builtins.str]] = ...) -> pulumi.Output[bool]:
         ...
     
     @_builtins.property
@@ -746,15 +582,6 @@ class TurnstileWidget(pulumi.CustomResource):
     
     @_builtins.property
     @pulumi.getter
-    def direction(self) -> pulumi.Output[Optional[_builtins.str]]:
-        """
-        Direction to order widgets.
-        Available values: "asc", "desc".
-        """
-        ...
-    
-    @_builtins.property
-    @pulumi.getter
     def domains(self) -> pulumi.Output[Sequence[_builtins.str]]:
         ...
     
@@ -763,16 +590,6 @@ class TurnstileWidget(pulumi.CustomResource):
     def ephemeral_id(self) -> pulumi.Output[_builtins.bool]:
         """
         Return the Ephemeral ID in /siteverify (ENT only).
-        """
-        ...
-    
-    @_builtins.property
-    @pulumi.getter
-    def filter(self) -> pulumi.Output[Optional[_builtins.str]]:
-        """
-        Filter widgets by field. The `name` field uses case-insensitive
-        substring matching; `sitekey` uses exact matching.
-        Format: `field:value`
         """
         ...
     
@@ -819,31 +636,6 @@ class TurnstileWidget(pulumi.CustomResource):
     def offlabel(self) -> pulumi.Output[_builtins.bool]:
         """
         Do not show any Cloudflare branding on the widget (ENT only).
-        """
-        ...
-    
-    @_builtins.property
-    @pulumi.getter
-    def order(self) -> pulumi.Output[Optional[_builtins.str]]:
-        """
-        Field to order widgets by.
-        Available values: "id", "sitekey", "name", "created_on", "modified_on".
-        """
-        ...
-    
-    @_builtins.property
-    @pulumi.getter
-    def page(self) -> pulumi.Output[_builtins.float]:
-        """
-        Page number of paginated results.
-        """
-        ...
-    
-    @_builtins.property
-    @pulumi.getter(name="perPage")
-    def per_page(self) -> pulumi.Output[_builtins.float]:
-        """
-        Number of items per page.
         """
         ...
     

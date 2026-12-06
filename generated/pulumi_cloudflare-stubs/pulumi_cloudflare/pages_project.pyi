@@ -342,6 +342,7 @@ class PagesProject(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `Pages Metadata Read`
         - `Pages Read`
         - `Pages Write`
 
@@ -579,6 +580,7 @@ class PagesProject(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `Pages Metadata Read`
         - `Pages Read`
         - `Pages Write`
 

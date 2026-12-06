@@ -229,6 +229,11 @@ class EmailSendingSubdomain(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., drop_suppressed_recipients: pulumi.Input[Optional[_builtins.bool]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., preview_enabled: pulumi.Input[Optional[_builtins.bool]] = ..., zone_id: pulumi.Input[Optional[_builtins.str]] = ..., __props__=...) -> None:
         """
+        Accepted Permissions
+
+        - `Email Sending Read`
+        - `Email Sending Write`
+
         ## Example Usage
 
         ```python
@@ -261,6 +266,11 @@ class EmailSendingSubdomain(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, args: EmailSendingSubdomainArgs, opts: Optional[pulumi.ResourceOptions] = ...) -> None:
         """
+        Accepted Permissions
+
+        - `Email Sending Read`
+        - `Email Sending Write`
+
         ## Example Usage
 
         ```python

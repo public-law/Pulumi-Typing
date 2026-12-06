@@ -57,6 +57,10 @@ def get_workers_for_platforms_dispatch_namespaces(account_id: Optional[_builtins
     """
     Accepted Permissions
 
+    - `Workers Admin`
+    - `Workers Content Read-Only`
+    - `Workers Editor`
+    - `Workers Metadata Read-Only`
     - `Workers Scripts Read`
     - `Workers Scripts Write`
     - `Workers Tail Read`
@@ -80,6 +84,10 @@ def get_workers_for_platforms_dispatch_namespaces_output(account_id: pulumi.Inpu
     """
     Accepted Permissions
 
+    - `Workers Admin`
+    - `Workers Content Read-Only`
+    - `Workers Editor`
+    - `Workers Metadata Read-Only`
     - `Workers Scripts Read`
     - `Workers Scripts Write`
     - `Workers Tail Read`

@@ -90,7 +90,14 @@ class AwaitableGetAiSearchTokenResult(GetAiSearchTokenResult):
 
 def get_ai_search_token(account_id: Optional[_builtins.str] = ..., filter: Optional[Union[GetAiSearchTokenFilterArgs, GetAiSearchTokenFilterArgsDict, outputs.GetAiSearchTokenFilterResult]] = ..., id: Optional[_builtins.str] = ..., opts: Optional[pulumi.InvokeOptions] = ...) -> AwaitableGetAiSearchTokenResult:
     """
-    Use this data source to access information about an existing resource.
+    Accepted Permissions
+
+    - `AI Search Metadata Read`
+    - `AI Search Read`
+    - `AI Search Write`
+    - `Auto Rag Read`
+    - `Auto Rag Write`
+
 
     :param _builtins.str id: The ID of this resource.
     """
@@ -98,7 +105,14 @@ def get_ai_search_token(account_id: Optional[_builtins.str] = ..., filter: Optio
 
 def get_ai_search_token_output(account_id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., filter: pulumi.Input[Optional[Optional[Union[GetAiSearchTokenFilterArgs, GetAiSearchTokenFilterArgsDict, outputs.GetAiSearchTokenFilterResult]]]] = ..., id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetAiSearchTokenResult]:
     """
-    Use this data source to access information about an existing resource.
+    Accepted Permissions
+
+    - `AI Search Metadata Read`
+    - `AI Search Read`
+    - `AI Search Write`
+    - `Auto Rag Read`
+    - `Auto Rag Write`
+
 
     :param _builtins.str id: The ID of this resource.
     """

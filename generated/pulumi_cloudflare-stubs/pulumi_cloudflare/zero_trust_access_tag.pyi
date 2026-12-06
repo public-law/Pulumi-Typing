@@ -91,6 +91,15 @@ class ZeroTrustAccessTag(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., __props__=...) -> None:
         """
+        Accepted Permissions
+
+        - `Access: Apps and Policies Read`
+        - `Access: Apps and Policies Write`
+        - `Access: Tags Read`
+        - `Access: Tags Write`
+        - `Zero Trust Read`
+        - `Zero Trust Write`
+
         ## Example Usage
 
         ```python
@@ -119,6 +128,15 @@ class ZeroTrustAccessTag(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, args: ZeroTrustAccessTagArgs, opts: Optional[pulumi.ResourceOptions] = ...) -> None:
         """
+        Accepted Permissions
+
+        - `Access: Apps and Policies Read`
+        - `Access: Apps and Policies Write`
+        - `Access: Tags Read`
+        - `Access: Tags Write`
+        - `Zero Trust Read`
+        - `Zero Trust Write`
+
         ## Example Usage
 
         ```python

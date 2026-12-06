@@ -135,6 +135,8 @@ def get_d1_database(account_id: Optional[_builtins.str] = ..., database_id: Opti
     """
     Accepted Permissions
 
+    - `AI Search Index Engine`
+    - `D1 Metadata Read`
     - `D1 Read`
     - `D1 Write`
 
@@ -161,6 +163,8 @@ def get_d1_database_output(account_id: pulumi.Input[Optional[Optional[_builtins.
     """
     Accepted Permissions
 
+    - `AI Search Index Engine`
+    - `D1 Metadata Read`
     - `D1 Read`
     - `D1 Write`
 

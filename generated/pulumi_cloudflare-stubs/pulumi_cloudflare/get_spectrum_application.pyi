@@ -19,7 +19,7 @@ class GetSpectrumApplicationResult:
     """
     A collection of values returned by getSpectrumApplication.
     """
-    def __init__(__self__, app_id=..., argo_smart_routing=..., created_on=..., dns=..., edge_ips=..., filter=..., id=..., ip_firewall=..., modified_on=..., origin_directs=..., origin_dns=..., origin_port=..., origin_worker_id=..., origin_worker_name=..., origin_worker_status=..., protocol=..., proxy_protocol=..., tls=..., traffic_type=..., virtual_network_id=..., zone_id=...) -> None:
+    def __init__(__self__, app_id=..., argo_smart_routing=..., created_on=..., dns=..., edge_alpn_protocols=..., edge_ips=..., filter=..., id=..., ip_firewall=..., modified_on=..., origin_directs=..., origin_dns=..., origin_port=..., origin_worker_id=..., origin_worker_name=..., origin_worker_status=..., protocol=..., proxy_protocol=..., tls=..., traffic_type=..., virtual_network_id=..., zone_id=...) -> None:
         ...
     
     @_builtins.property
@@ -52,6 +52,15 @@ class GetSpectrumApplicationResult:
     def dns(self) -> outputs.GetSpectrumApplicationDnsResult:
         """
         The name and type of DNS record for the Spectrum application.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="edgeAlpnProtocols")
+    def edge_alpn_protocols(self) -> Sequence[_builtins.str]:
+        """
+        ALPN protocol IDs the edge offers on client TLS connections, in preference order, for example `["h2"]` for gRPC or `["postgresql"]` for PostgreSQL direct TLS. When set, clients that offer none of these protocols, or no ALPN at all, are disconnected. Empty means no ALPN.
+        Notes: Requires tls "flexible", "full" or "strict", and is not available with traffic_type "ftp". IDs are case-sensitive and unique, each 1 to 255 bytes; the list encodes to at most 65535 bytes, counting each ID plus one length byte.
         """
         ...
     
@@ -122,7 +131,7 @@ class GetSpectrumApplicationResult:
     @pulumi.getter(name="originWorkerId")
     def origin_worker_id(self) -> _builtins.str:
         """
-        Optional Worker script tag (worker ID) to use as the application's origin. Only supported for TCP applications with traffic*type "worker"; mutually exclusive with origin*direct, origin*dns, origin*port, proxy*protocol, and argo*smart_routing. tls may only be "off" or "flexible".
+        Optional Worker script tag (worker ID) to use as the application's origin. Requires traffic*type "worker"; mutually exclusive with origin*direct, origin*dns, origin*port, proxy*protocol, and argo*smart_routing. For TCP applications, tls may be "off" or "flexible"; UDP applications require tls "off".
         """
         ...
     
@@ -174,16 +183,12 @@ class GetSpectrumApplicationResult:
     def traffic_type(self) -> _builtins.str:
         """
         Determines how data travels from the edge to your origin. When set to "direct", Spectrum will send traffic directly to your origin, and the application's type is derived from the `protocol`. When set to "http" or "https", Spectrum will apply Cloudflare's HTTP/HTTPS features as it sends traffic to your origin, and the application type matches this property exactly. When set to "worker", traffic is sent to the Worker specified by `origin_worker_id`.
-        Available values: "direct", "http", "https", "worker".
         """
         ...
     
     @_builtins.property
     @pulumi.getter(name="virtualNetworkId")
     def virtual_network_id(self) -> _builtins.str:
-        """
-        Optional UUID of a virtual network for routing origin traffic through tunnel virtual networks.
-        """
         ...
     
     @_builtins.property

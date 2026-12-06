@@ -89,6 +89,11 @@ class AwaitableGetZeroTrustDeviceDeploymentGroupsResult(GetZeroTrustDeviceDeploy
 
 def get_zero_trust_device_deployment_groups(account_id: Optional[_builtins.str] = ..., group_id: Optional[_builtins.str] = ..., opts: Optional[pulumi.InvokeOptions] = ...) -> AwaitableGetZeroTrustDeviceDeploymentGroupsResult:
     """
+    Accepted Permissions
+
+    - `Zero Trust Read`
+    - `Zero Trust Write`
+
     ## Example Usage
 
     ```python
@@ -103,6 +108,11 @@ def get_zero_trust_device_deployment_groups(account_id: Optional[_builtins.str] 
 
 def get_zero_trust_device_deployment_groups_output(account_id: pulumi.Input[Optional[_builtins.str]] = ..., group_id: pulumi.Input[Optional[_builtins.str]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetZeroTrustDeviceDeploymentGroupsResult]:
     """
+    Accepted Permissions
+
+    - `Zero Trust Read`
+    - `Zero Trust Write`
+
     ## Example Usage
 
     ```python

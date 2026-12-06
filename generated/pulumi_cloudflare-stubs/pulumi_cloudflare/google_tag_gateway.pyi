@@ -6,6 +6,7 @@ import builtins as _builtins
 import sys
 import pulumi
 from typing import Optional, overload
+from . import _utilities
 
 if sys.version_info >= (3, 11):
     ...
@@ -14,15 +15,15 @@ else:
 __all__ = ['GoogleTagGatewayArgs', 'GoogleTagGateway']
 @pulumi.input_type
 class GoogleTagGatewayArgs:
-    def __init__(__self__, *, enabled: pulumi.Input[_builtins.bool], endpoint: pulumi.Input[_builtins.str], hide_original_ip: pulumi.Input[_builtins.bool], measurement_id: pulumi.Input[_builtins.str], zone_id: pulumi.Input[_builtins.str], set_up_tag: pulumi.Input[Optional[_builtins.bool]] = ...) -> None:
+    def __init__(__self__, *, enabled: pulumi.Input[_builtins.bool], endpoint: pulumi.Input[_builtins.str], measurement_id: pulumi.Input[_builtins.str], zone_id: pulumi.Input[_builtins.str], hide_original_ip: pulumi.Input[Optional[_builtins.bool]] = ..., set_up_tag: pulumi.Input[Optional[_builtins.bool]] = ...) -> None:
         """
         The set of arguments for constructing a GoogleTagGateway resource.
 
         :param pulumi.Input[_builtins.bool] enabled: Enables or disables Google Tag Gateway for this zone.
         :param pulumi.Input[_builtins.str] endpoint: Specifies the endpoint path for proxying Google Tag Manager requests. Use an absolute path starting with '/', with no nested paths and alphanumeric characters only (e.g. /metrics).
-        :param pulumi.Input[_builtins.bool] hide_original_ip: Hides the original client IP address from Google when enabled.
         :param pulumi.Input[_builtins.str] measurement_id: Specify the Google Tag Manager container or measurement ID (e.g. GTM-XXXXXXX or G-XXXXXXXXXX).
         :param pulumi.Input[_builtins.str] zone_id: Identifier.
+        :param pulumi.Input[_builtins.bool] hide_original_ip: Deprecated. This value is stored but has no effect on traffic. Optional in requests: if omitted, the previously stored value is kept. Responses always include it.
         :param pulumi.Input[_builtins.bool] set_up_tag: Set up the associated Google Tag on the zone automatically when enabled.
         """
         ...
@@ -52,18 +53,6 @@ class GoogleTagGatewayArgs:
         ...
     
     @_builtins.property
-    @pulumi.getter(name="hideOriginalIp")
-    def hide_original_ip(self) -> pulumi.Input[_builtins.bool]:
-        """
-        Hides the original client IP address from Google when enabled.
-        """
-        ...
-    
-    @hide_original_ip.setter
-    def hide_original_ip(self, value: pulumi.Input[_builtins.bool]): # -> None:
-        ...
-    
-    @_builtins.property
     @pulumi.getter(name="measurementId")
     def measurement_id(self) -> pulumi.Input[_builtins.str]:
         """
@@ -88,6 +77,19 @@ class GoogleTagGatewayArgs:
         ...
     
     @_builtins.property
+    @pulumi.getter(name="hideOriginalIp")
+    @_utilities.deprecated("""This attribute is deprecated.""")
+    def hide_original_ip(self) -> pulumi.Input[Optional[_builtins.bool]]:
+        """
+        Deprecated. This value is stored but has no effect on traffic. Optional in requests: if omitted, the previously stored value is kept. Responses always include it.
+        """
+        ...
+    
+    @hide_original_ip.setter
+    def hide_original_ip(self, value: pulumi.Input[Optional[_builtins.bool]]): # -> None:
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="setUpTag")
     def set_up_tag(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
@@ -109,7 +111,7 @@ class _GoogleTagGatewayState:
 
         :param pulumi.Input[_builtins.bool] enabled: Enables or disables Google Tag Gateway for this zone.
         :param pulumi.Input[_builtins.str] endpoint: Specifies the endpoint path for proxying Google Tag Manager requests. Use an absolute path starting with '/', with no nested paths and alphanumeric characters only (e.g. /metrics).
-        :param pulumi.Input[_builtins.bool] hide_original_ip: Hides the original client IP address from Google when enabled.
+        :param pulumi.Input[_builtins.bool] hide_original_ip: Deprecated. This value is stored but has no effect on traffic. Optional in requests: if omitted, the previously stored value is kept. Responses always include it.
         :param pulumi.Input[_builtins.str] measurement_id: Specify the Google Tag Manager container or measurement ID (e.g. GTM-XXXXXXX or G-XXXXXXXXXX).
         :param pulumi.Input[_builtins.bool] set_up_tag: Set up the associated Google Tag on the zone automatically when enabled.
         :param pulumi.Input[_builtins.str] zone_id: Identifier.
@@ -142,9 +144,10 @@ class _GoogleTagGatewayState:
     
     @_builtins.property
     @pulumi.getter(name="hideOriginalIp")
+    @_utilities.deprecated("""This attribute is deprecated.""")
     def hide_original_ip(self) -> pulumi.Input[Optional[_builtins.bool]]:
         """
-        Hides the original client IP address from Google when enabled.
+        Deprecated. This value is stored but has no effect on traffic. Optional in requests: if omitted, the previously stored value is kept. Responses always include it.
         """
         ...
     
@@ -211,8 +214,8 @@ class GoogleTagGateway(pulumi.CustomResource):
             zone_id="023e105f4ecef8ad9ca31a8372d0c353",
             enabled=True,
             endpoint="/metrics",
-            hide_original_ip=True,
             measurement_id="GTM-P2F3N47Q",
+            hide_original_ip=True,
             set_up_tag=True)
         ```
 
@@ -227,7 +230,7 @@ class GoogleTagGateway(pulumi.CustomResource):
         :param pulumi.ResourceOptions opts: Options for the resource.
         :param pulumi.Input[_builtins.bool] enabled: Enables or disables Google Tag Gateway for this zone.
         :param pulumi.Input[_builtins.str] endpoint: Specifies the endpoint path for proxying Google Tag Manager requests. Use an absolute path starting with '/', with no nested paths and alphanumeric characters only (e.g. /metrics).
-        :param pulumi.Input[_builtins.bool] hide_original_ip: Hides the original client IP address from Google when enabled.
+        :param pulumi.Input[_builtins.bool] hide_original_ip: Deprecated. This value is stored but has no effect on traffic. Optional in requests: if omitted, the previously stored value is kept. Responses always include it.
         :param pulumi.Input[_builtins.str] measurement_id: Specify the Google Tag Manager container or measurement ID (e.g. GTM-XXXXXXX or G-XXXXXXXXXX).
         :param pulumi.Input[_builtins.bool] set_up_tag: Set up the associated Google Tag on the zone automatically when enabled.
         :param pulumi.Input[_builtins.str] zone_id: Identifier.
@@ -253,8 +256,8 @@ class GoogleTagGateway(pulumi.CustomResource):
             zone_id="023e105f4ecef8ad9ca31a8372d0c353",
             enabled=True,
             endpoint="/metrics",
-            hide_original_ip=True,
             measurement_id="GTM-P2F3N47Q",
+            hide_original_ip=True,
             set_up_tag=True)
         ```
 
@@ -285,7 +288,7 @@ class GoogleTagGateway(pulumi.CustomResource):
         :param pulumi.ResourceOptions opts: Options for the resource.
         :param pulumi.Input[_builtins.bool] enabled: Enables or disables Google Tag Gateway for this zone.
         :param pulumi.Input[_builtins.str] endpoint: Specifies the endpoint path for proxying Google Tag Manager requests. Use an absolute path starting with '/', with no nested paths and alphanumeric characters only (e.g. /metrics).
-        :param pulumi.Input[_builtins.bool] hide_original_ip: Hides the original client IP address from Google when enabled.
+        :param pulumi.Input[_builtins.bool] hide_original_ip: Deprecated. This value is stored but has no effect on traffic. Optional in requests: if omitted, the previously stored value is kept. Responses always include it.
         :param pulumi.Input[_builtins.str] measurement_id: Specify the Google Tag Manager container or measurement ID (e.g. GTM-XXXXXXX or G-XXXXXXXXXX).
         :param pulumi.Input[_builtins.bool] set_up_tag: Set up the associated Google Tag on the zone automatically when enabled.
         :param pulumi.Input[_builtins.str] zone_id: Identifier.
@@ -314,9 +317,10 @@ class GoogleTagGateway(pulumi.CustomResource):
     
     @_builtins.property
     @pulumi.getter(name="hideOriginalIp")
+    @_utilities.deprecated("""This attribute is deprecated.""")
     def hide_original_ip(self) -> pulumi.Output[_builtins.bool]:
         """
-        Hides the original client IP address from Google when enabled.
+        Deprecated. This value is stored but has no effect on traffic. Optional in requests: if omitted, the previously stored value is kept. Responses always include it.
         """
         ...
     

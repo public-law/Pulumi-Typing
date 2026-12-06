@@ -101,6 +101,11 @@ class AwaitableGetZeroTrustAccessInfrastructureTargetResult(GetZeroTrustAccessIn
 
 def get_zero_trust_access_infrastructure_target(account_id: Optional[_builtins.str] = ..., filter: Optional[Union[GetZeroTrustAccessInfrastructureTargetFilterArgs, GetZeroTrustAccessInfrastructureTargetFilterArgsDict, outputs.GetZeroTrustAccessInfrastructureTargetFilterResult]] = ..., target_id: Optional[_builtins.str] = ..., opts: Optional[pulumi.InvokeOptions] = ...) -> AwaitableGetZeroTrustAccessInfrastructureTargetResult:
     """
+    Accepted Permissions
+
+    - `Zero Trust Read`
+    - `Zero Trust Write`
+
     ## Example Usage
 
     ```python
@@ -119,6 +124,11 @@ def get_zero_trust_access_infrastructure_target(account_id: Optional[_builtins.s
 
 def get_zero_trust_access_infrastructure_target_output(account_id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., filter: pulumi.Input[Optional[Optional[Union[GetZeroTrustAccessInfrastructureTargetFilterArgs, GetZeroTrustAccessInfrastructureTargetFilterArgsDict, outputs.GetZeroTrustAccessInfrastructureTargetFilterResult]]]] = ..., target_id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetZeroTrustAccessInfrastructureTargetResult]:
     """
+    Accepted Permissions
+
+    - `Zero Trust Read`
+    - `Zero Trust Write`
+
     ## Example Usage
 
     ```python

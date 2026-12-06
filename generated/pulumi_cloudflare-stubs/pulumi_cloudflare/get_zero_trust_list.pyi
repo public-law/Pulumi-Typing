@@ -87,6 +87,11 @@ class AwaitableGetZeroTrustListResult(GetZeroTrustListResult):
 
 def get_zero_trust_list(account_id: Optional[_builtins.str] = ..., filter: Optional[Union[GetZeroTrustListFilterArgs, GetZeroTrustListFilterArgsDict, outputs.GetZeroTrustListFilterResult]] = ..., list_id: Optional[_builtins.str] = ..., opts: Optional[pulumi.InvokeOptions] = ...) -> AwaitableGetZeroTrustListResult:
     """
+    Accepted Permissions
+
+    - `Zero Trust Read`
+    - `Zero Trust Write`
+
     ## Example Usage
 
     ```python
@@ -101,6 +106,11 @@ def get_zero_trust_list(account_id: Optional[_builtins.str] = ..., filter: Optio
 
 def get_zero_trust_list_output(account_id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., filter: pulumi.Input[Optional[Optional[Union[GetZeroTrustListFilterArgs, GetZeroTrustListFilterArgsDict, outputs.GetZeroTrustListFilterResult]]]] = ..., list_id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetZeroTrustListResult]:
     """
+    Accepted Permissions
+
+    - `Zero Trust Read`
+    - `Zero Trust Write`
+
     ## Example Usage
 
     ```python

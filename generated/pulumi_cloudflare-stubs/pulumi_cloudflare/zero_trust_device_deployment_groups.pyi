@@ -163,6 +163,11 @@ class ZeroTrustDeviceDeploymentGroups(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., policy_ids: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = ..., version_configs: pulumi.Input[Optional[Sequence[pulumi.Input[Union[ZeroTrustDeviceDeploymentGroupsVersionConfigArgs, ZeroTrustDeviceDeploymentGroupsVersionConfigArgsDict, outputs.ZeroTrustDeviceDeploymentGroupsVersionConfig]]]]] = ..., __props__=...) -> None:
         """
+        Accepted Permissions
+
+        - `Zero Trust Read`
+        - `Zero Trust Write`
+
         ## Example Usage
 
         ```python
@@ -197,6 +202,11 @@ class ZeroTrustDeviceDeploymentGroups(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, args: ZeroTrustDeviceDeploymentGroupsArgs, opts: Optional[pulumi.ResourceOptions] = ...) -> None:
         """
+        Accepted Permissions
+
+        - `Zero Trust Read`
+        - `Zero Trust Write`
+
         ## Example Usage
 
         ```python

@@ -14,13 +14,14 @@ else:
 __all__ = ['ZeroTrustGatewayCertificateArgs', 'ZeroTrustGatewayCertificate']
 @pulumi.input_type
 class ZeroTrustGatewayCertificateArgs:
-    def __init__(__self__, *, account_id: pulumi.Input[_builtins.str], activate: pulumi.Input[Optional[_builtins.bool]] = ..., validity_period_days: pulumi.Input[Optional[_builtins.int]] = ...) -> None:
+    def __init__(__self__, *, account_id: pulumi.Input[_builtins.str], activate: pulumi.Input[Optional[_builtins.bool]] = ..., region: pulumi.Input[Optional[_builtins.str]] = ..., validity_period_days: pulumi.Input[Optional[_builtins.int]] = ...) -> None:
         """
         The set of arguments for constructing a ZeroTrustGatewayCertificate resource.
 
         :param pulumi.Input[_builtins.str] account_id: Specify the Cloudflare account identifier.
         :param pulumi.Input[_builtins.bool] activate: Whether to activate the certificate on Cloudflare's edge. When true, the certificate will be activated. When false, the certificate will be deactivated at the edge. This is a Terraform-only field and does not appear in the API response. Monitor `binding_status` for the activation status. Once a certificate is activated, you may use the certificate to intercept traffic
-        :param pulumi.Input[_builtins.int] validity_period_days: Sets the certificate validity period in days (range: 1-10,950 days / ~30 years). Defaults to 1,825 days (5 years). **Important**: This field is only settable during the certificate creation.  Certificates becomes immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
+        :param pulumi.Input[_builtins.str] region: Pin the generated certificate authority's key material to one of the account's selected Data Localization Suite regions. **Important**: This field is only settable during certificate creation. Certificates become immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
+        :param pulumi.Input[_builtins.int] validity_period_days: Sets the certificate validity period in days (range: 1-10,950 days / ~30 years). Defaults to 1,825 days (5 years). **Important**: This field is only settable during the certificate creation. Certificates becomes immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
         """
         ...
     
@@ -49,10 +50,22 @@ class ZeroTrustGatewayCertificateArgs:
         ...
     
     @_builtins.property
+    @pulumi.getter
+    def region(self) -> pulumi.Input[Optional[_builtins.str]]:
+        """
+        Pin the generated certificate authority's key material to one of the account's selected Data Localization Suite regions. **Important**: This field is only settable during certificate creation. Certificates become immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
+        """
+        ...
+    
+    @region.setter
+    def region(self, value: pulumi.Input[Optional[_builtins.str]]): # -> None:
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="validityPeriodDays")
     def validity_period_days(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
-        Sets the certificate validity period in days (range: 1-10,950 days / ~30 years). Defaults to 1,825 days (5 years). **Important**: This field is only settable during the certificate creation.  Certificates becomes immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
+        Sets the certificate validity period in days (range: 1-10,950 days / ~30 years). Defaults to 1,825 days (5 years). **Important**: This field is only settable during the certificate creation. Certificates becomes immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
         """
         ...
     
@@ -77,10 +90,10 @@ class _ZeroTrustGatewayCertificateState:
         :param pulumi.Input[_builtins.bool] in_use: Indicate whether Gateway TLS interception uses this certificate (read-only). You cannot set this value directly. To configure interception, use the Gateway configuration setting named `certificate` (read-only).
         :param pulumi.Input[_builtins.str] issuer_org: Indicate the organization that issued the certificate (read-only).
         :param pulumi.Input[_builtins.str] issuer_raw: Provide the entire issuer field of the certificate (read-only).
-        :param pulumi.Input[_builtins.str] region: Indicate the read-only region the certificate authority's key material is pinned to. Omitted for certificates that were created without a region.
+        :param pulumi.Input[_builtins.str] region: Pin the generated certificate authority's key material to one of the account's selected Data Localization Suite regions. **Important**: This field is only settable during certificate creation. Certificates become immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
         :param pulumi.Input[_builtins.str] type: Indicate the read-only certificate type, BYO-PKI (custom) or Gateway-managed.
                Available values: "custom", "gateway_managed".
-        :param pulumi.Input[_builtins.int] validity_period_days: Sets the certificate validity period in days (range: 1-10,950 days / ~30 years). Defaults to 1,825 days (5 years). **Important**: This field is only settable during the certificate creation.  Certificates becomes immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
+        :param pulumi.Input[_builtins.int] validity_period_days: Sets the certificate validity period in days (range: 1-10,950 days / ~30 years). Defaults to 1,825 days (5 years). **Important**: This field is only settable during the certificate creation. Certificates becomes immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
         """
         ...
     
@@ -203,7 +216,7 @@ class _ZeroTrustGatewayCertificateState:
     @pulumi.getter
     def region(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
-        Indicate the read-only region the certificate authority's key material is pinned to. Omitted for certificates that were created without a region.
+        Pin the generated certificate authority's key material to one of the account's selected Data Localization Suite regions. **Important**: This field is only settable during certificate creation. Certificates become immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
         """
         ...
     
@@ -246,7 +259,7 @@ class _ZeroTrustGatewayCertificateState:
     @pulumi.getter(name="validityPeriodDays")
     def validity_period_days(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
-        Sets the certificate validity period in days (range: 1-10,950 days / ~30 years). Defaults to 1,825 days (5 years). **Important**: This field is only settable during the certificate creation.  Certificates becomes immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
+        Sets the certificate validity period in days (range: 1-10,950 days / ~30 years). Defaults to 1,825 days (5 years). **Important**: This field is only settable during the certificate creation. Certificates becomes immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
         """
         ...
     
@@ -259,8 +272,13 @@ class _ZeroTrustGatewayCertificateState:
 @pulumi.type_token("cloudflare:index/zeroTrustGatewayCertificate:ZeroTrustGatewayCertificate")
 class ZeroTrustGatewayCertificate(pulumi.CustomResource):
     @overload
-    def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., activate: pulumi.Input[Optional[_builtins.bool]] = ..., validity_period_days: pulumi.Input[Optional[_builtins.int]] = ..., __props__=...) -> None:
+    def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., activate: pulumi.Input[Optional[_builtins.bool]] = ..., region: pulumi.Input[Optional[_builtins.str]] = ..., validity_period_days: pulumi.Input[Optional[_builtins.int]] = ..., __props__=...) -> None:
         """
+        Accepted Permissions
+
+        - `Zero Trust Read`
+        - `Zero Trust Write`
+
         ## Example Usage
 
         ```python
@@ -269,6 +287,7 @@ class ZeroTrustGatewayCertificate(pulumi.CustomResource):
 
         example_zero_trust_gateway_certificate = cloudflare.ZeroTrustGatewayCertificate("example_zero_trust_gateway_certificate",
             account_id="699d98642c564d2e855e9661899b7252",
+            region="wnam",
             validity_period_days=1826)
         ```
 
@@ -283,13 +302,19 @@ class ZeroTrustGatewayCertificate(pulumi.CustomResource):
         :param pulumi.ResourceOptions opts: Options for the resource.
         :param pulumi.Input[_builtins.str] account_id: Specify the Cloudflare account identifier.
         :param pulumi.Input[_builtins.bool] activate: Whether to activate the certificate on Cloudflare's edge. When true, the certificate will be activated. When false, the certificate will be deactivated at the edge. This is a Terraform-only field and does not appear in the API response. Monitor `binding_status` for the activation status. Once a certificate is activated, you may use the certificate to intercept traffic
-        :param pulumi.Input[_builtins.int] validity_period_days: Sets the certificate validity period in days (range: 1-10,950 days / ~30 years). Defaults to 1,825 days (5 years). **Important**: This field is only settable during the certificate creation.  Certificates becomes immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
+        :param pulumi.Input[_builtins.str] region: Pin the generated certificate authority's key material to one of the account's selected Data Localization Suite regions. **Important**: This field is only settable during certificate creation. Certificates become immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
+        :param pulumi.Input[_builtins.int] validity_period_days: Sets the certificate validity period in days (range: 1-10,950 days / ~30 years). Defaults to 1,825 days (5 years). **Important**: This field is only settable during the certificate creation. Certificates becomes immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
         """
         ...
     
     @overload
     def __init__(__self__, resource_name: str, args: ZeroTrustGatewayCertificateArgs, opts: Optional[pulumi.ResourceOptions] = ...) -> None:
         """
+        Accepted Permissions
+
+        - `Zero Trust Read`
+        - `Zero Trust Write`
+
         ## Example Usage
 
         ```python
@@ -298,6 +323,7 @@ class ZeroTrustGatewayCertificate(pulumi.CustomResource):
 
         example_zero_trust_gateway_certificate = cloudflare.ZeroTrustGatewayCertificate("example_zero_trust_gateway_certificate",
             account_id="699d98642c564d2e855e9661899b7252",
+            region="wnam",
             validity_period_days=1826)
         ```
 
@@ -335,10 +361,10 @@ class ZeroTrustGatewayCertificate(pulumi.CustomResource):
         :param pulumi.Input[_builtins.bool] in_use: Indicate whether Gateway TLS interception uses this certificate (read-only). You cannot set this value directly. To configure interception, use the Gateway configuration setting named `certificate` (read-only).
         :param pulumi.Input[_builtins.str] issuer_org: Indicate the organization that issued the certificate (read-only).
         :param pulumi.Input[_builtins.str] issuer_raw: Provide the entire issuer field of the certificate (read-only).
-        :param pulumi.Input[_builtins.str] region: Indicate the read-only region the certificate authority's key material is pinned to. Omitted for certificates that were created without a region.
+        :param pulumi.Input[_builtins.str] region: Pin the generated certificate authority's key material to one of the account's selected Data Localization Suite regions. **Important**: This field is only settable during certificate creation. Certificates become immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
         :param pulumi.Input[_builtins.str] type: Indicate the read-only certificate type, BYO-PKI (custom) or Gateway-managed.
                Available values: "custom", "gateway_managed".
-        :param pulumi.Input[_builtins.int] validity_period_days: Sets the certificate validity period in days (range: 1-10,950 days / ~30 years). Defaults to 1,825 days (5 years). **Important**: This field is only settable during the certificate creation.  Certificates becomes immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
+        :param pulumi.Input[_builtins.int] validity_period_days: Sets the certificate validity period in days (range: 1-10,950 days / ~30 years). Defaults to 1,825 days (5 years). **Important**: This field is only settable during the certificate creation. Certificates becomes immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
         """
         ...
     
@@ -425,7 +451,7 @@ class ZeroTrustGatewayCertificate(pulumi.CustomResource):
     @pulumi.getter
     def region(self) -> pulumi.Output[_builtins.str]:
         """
-        Indicate the read-only region the certificate authority's key material is pinned to. Omitted for certificates that were created without a region.
+        Pin the generated certificate authority's key material to one of the account's selected Data Localization Suite regions. **Important**: This field is only settable during certificate creation. Certificates become immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
         """
         ...
     
@@ -452,7 +478,7 @@ class ZeroTrustGatewayCertificate(pulumi.CustomResource):
     @pulumi.getter(name="validityPeriodDays")
     def validity_period_days(self) -> pulumi.Output[Optional[_builtins.int]]:
         """
-        Sets the certificate validity period in days (range: 1-10,950 days / ~30 years). Defaults to 1,825 days (5 years). **Important**: This field is only settable during the certificate creation.  Certificates becomes immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
+        Sets the certificate validity period in days (range: 1-10,950 days / ~30 years). Defaults to 1,825 days (5 years). **Important**: This field is only settable during the certificate creation. Certificates becomes immutable after creation - use the `/activate` and `/deactivate` endpoints to manage certificate lifecycle.
         """
         ...
     

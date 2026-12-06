@@ -66,6 +66,10 @@ def get_url_normalization_settings(zone_id: Optional[_builtins.str] = ..., opts:
     """
     Accepted Permissions
 
+    - `Account Custom Error Rules Read`
+    - `Account Custom Error Rules Write`
+    - `Account Custom Pages Read`
+    - `Account Custom Pages Write`
     - `Account Rulesets Read`
     - `Account Rulesets Write`
     - `Account WAF Read`
@@ -78,6 +82,8 @@ def get_url_normalization_settings(zone_id: Optional[_builtins.str] = ..., opts:
     - `Config Settings Write`
     - `Custom Errors Read`
     - `Custom Errors Write`
+    - `Custom Pages Read`
+    - `Custom Pages Write`
     - `Dynamic URL Redirects Read`
     - `Dynamic URL Redirects Write`
     - `HTTP DDoS Managed Ruleset Read`
@@ -125,6 +131,10 @@ def get_url_normalization_settings_output(zone_id: pulumi.Input[Optional[Optiona
     """
     Accepted Permissions
 
+    - `Account Custom Error Rules Read`
+    - `Account Custom Error Rules Write`
+    - `Account Custom Pages Read`
+    - `Account Custom Pages Write`
     - `Account Rulesets Read`
     - `Account Rulesets Write`
     - `Account WAF Read`
@@ -137,6 +147,8 @@ def get_url_normalization_settings_output(zone_id: pulumi.Input[Optional[Optiona
     - `Config Settings Write`
     - `Custom Errors Read`
     - `Custom Errors Write`
+    - `Custom Pages Read`
+    - `Custom Pages Write`
     - `Dynamic URL Redirects Read`
     - `Dynamic URL Redirects Write`
     - `HTTP DDoS Managed Ruleset Read`

@@ -82,6 +82,11 @@ class AwaitableGetZeroTrustGatewayProxyEndpointResult(GetZeroTrustGatewayProxyEn
 
 def get_zero_trust_gateway_proxy_endpoint(account_id: Optional[_builtins.str] = ..., filter: Optional[Union[GetZeroTrustGatewayProxyEndpointFilterArgs, GetZeroTrustGatewayProxyEndpointFilterArgsDict, outputs.GetZeroTrustGatewayProxyEndpointFilterResult]] = ..., proxy_endpoint_id: Optional[_builtins.str] = ..., opts: Optional[pulumi.InvokeOptions] = ...) -> AwaitableGetZeroTrustGatewayProxyEndpointResult:
     """
+    Accepted Permissions
+
+    - `Zero Trust Read`
+    - `Zero Trust Write`
+
     ## Example Usage
 
     ```python
@@ -96,6 +101,11 @@ def get_zero_trust_gateway_proxy_endpoint(account_id: Optional[_builtins.str] = 
 
 def get_zero_trust_gateway_proxy_endpoint_output(account_id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., filter: pulumi.Input[Optional[Optional[Union[GetZeroTrustGatewayProxyEndpointFilterArgs, GetZeroTrustGatewayProxyEndpointFilterArgsDict, outputs.GetZeroTrustGatewayProxyEndpointFilterResult]]]] = ..., proxy_endpoint_id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetZeroTrustGatewayProxyEndpointResult]:
     """
+    Accepted Permissions
+
+    - `Zero Trust Read`
+    - `Zero Trust Write`
+
     ## Example Usage
 
     ```python

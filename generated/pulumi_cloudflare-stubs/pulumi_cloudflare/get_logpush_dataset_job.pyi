@@ -18,7 +18,7 @@ class GetLogpushDatasetJobResult:
     """
     A collection of values returned by getLogpushDatasetJob.
     """
-    def __init__(__self__, account_id=..., dataset=..., dataset_id=..., destination_conf=..., enabled=..., error_message=..., filter_attack_traffic=..., frequency=..., id=..., kind=..., last_complete=..., last_error=..., logpull_options=..., max_upload_bytes=..., max_upload_interval_seconds=..., max_upload_records=..., name=..., output_options=..., zone_id=...) -> None:
+    def __init__(__self__, account_id=..., dataset=..., dataset_id=..., destination_conf=..., destination_name=..., enabled=..., error_message=..., filter_attack_traffic=..., frequency=..., id=..., kind=..., last_complete=..., last_error=..., logpull_options=..., max_upload_bytes=..., max_upload_interval_seconds=..., max_upload_records=..., name=..., output_options=..., zone_id=...) -> None:
         ...
     
     @_builtins.property
@@ -52,6 +52,14 @@ class GetLogpushDatasetJobResult:
     def destination_conf(self) -> _builtins.str:
         """
         Uniquely identifies a resource (such as an s3 bucket) where data. will be pushed. Additional configuration parameters supported by the destination may be included.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="destinationName")
+    def destination_name(self) -> _builtins.str:
+        """
+        Sanitized destination descriptor with credentials removed.
         """
         ...
     

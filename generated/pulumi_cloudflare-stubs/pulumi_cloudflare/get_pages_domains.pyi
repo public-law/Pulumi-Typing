@@ -65,6 +65,7 @@ def get_pages_domains(account_id: Optional[_builtins.str] = ..., max_items: Opti
     """
     Accepted Permissions
 
+    - `Pages Metadata Read`
     - `Pages Read`
     - `Pages Write`
 
@@ -89,6 +90,7 @@ def get_pages_domains_output(account_id: pulumi.Input[Optional[Optional[_builtin
     """
     Accepted Permissions
 
+    - `Pages Metadata Read`
     - `Pages Read`
     - `Pages Write`
 

@@ -18,7 +18,7 @@ class GetPipelineResult:
     """
     A collection of values returned by getPipeline.
     """
-    def __init__(__self__, account_id=..., created_at=..., failure_reason=..., id=..., modified_at=..., name=..., pipeline_id=..., sql=..., status=..., tables=...) -> None:
+    def __init__(__self__, account_id=..., created_at=..., failure_reason=..., id=..., modified_at=..., name=..., outdated=..., pipeline_id=..., sql=..., status=..., tables=...) -> None:
         ...
     
     @_builtins.property
@@ -60,6 +60,14 @@ class GetPipelineResult:
     def name(self) -> _builtins.str:
         """
         Indicates the name of the Pipeline.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def outdated(self) -> _builtins.bool:
+        """
+        Indicates that a stream or sink has a newer version than the one this pipeline uses. Update Pipeline Tables moves the pipeline to the latest versions.
         """
         ...
     

@@ -128,6 +128,10 @@ def get_workers_custom_domain(account_id: Optional[_builtins.str] = ..., domain_
     """
     Accepted Permissions
 
+    - `Workers Admin`
+    - `Workers Content Read-Only`
+    - `Workers Editor`
+    - `Workers Metadata Read-Only`
     - `Workers Scripts Read`
     - `Workers Scripts Write`
 
@@ -151,6 +155,10 @@ def get_workers_custom_domain_output(account_id: pulumi.Input[Optional[_builtins
     """
     Accepted Permissions
 
+    - `Workers Admin`
+    - `Workers Content Read-Only`
+    - `Workers Editor`
+    - `Workers Metadata Read-Only`
     - `Workers Scripts Read`
     - `Workers Scripts Write`
 

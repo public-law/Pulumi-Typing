@@ -18,7 +18,7 @@ class GetZeroTrustDeviceDefaultProfileResult:
     """
     A collection of values returned by getZeroTrustDeviceDefaultProfile.
     """
-    def __init__(__self__, account_id=..., allow_mode_switch=..., allow_updates=..., allowed_to_leave=..., auto_connect=..., captive_portal=..., default=..., disable_auto_fallback=..., dns_search_suffixes=..., enable_device_credential_authentication=..., enabled=..., exclude_office_ips=..., excludes=..., fallback_domains=..., gateway_unique_id=..., id=..., includes=..., policy_id=..., profile_type=..., register_interface_ip_with_dns=..., sccm_vpn_boundary_support=..., service_mode_v2=..., support_url=..., switch_locked=..., tunnel_protocol=..., uninstall_protection=..., virtual_networks=...) -> None:
+    def __init__(__self__, account_id=..., allow_mode_switch=..., allow_updates=..., allowed_to_leave=..., auto_connect=..., captive_portal=..., default=..., description=..., disable_auto_fallback=..., dns_search_suffixes=..., enable_device_credential_authentication=..., enable_netbt=..., enabled=..., exclude_office_ips=..., excludes=..., fallback_domains=..., gateway_unique_id=..., id=..., includes=..., lan_allow_minutes=..., lan_allow_subnet_size=..., policy_id=..., profile_type=..., register_interface_ip_with_dns=..., sccm_vpn_boundary_support=..., service_mode_v2=..., support_url=..., switch_locked=..., tunnel_protocol=..., uninstall_protection=..., virtual_networks=...) -> None:
         ...
     
     @_builtins.property
@@ -75,6 +75,14 @@ class GetZeroTrustDeviceDefaultProfileResult:
         ...
     
     @_builtins.property
+    @pulumi.getter
+    def description(self) -> _builtins.str:
+        """
+        A description of the profile.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="disableAutoFallback")
     def disable_auto_fallback(self) -> _builtins.bool:
         """
@@ -95,6 +103,14 @@ class GetZeroTrustDeviceDefaultProfileResult:
     def enable_device_credential_authentication(self) -> _builtins.bool:
         """
         Determines whether the WARP client can silently reauthenticate the user with device credentials (Microsoft Entra) instead of prompting for browser-based reauthentication.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="enableNetbt")
+    def enable_netbt(self) -> _builtins.bool:
+        """
+        Determines whether NetBIOS over TCP/IP (NetBT) is enabled on the WARP tunnel interface. (Windows only). NetBT is disabled by default for security reasons.
         """
         ...
     
@@ -149,6 +165,22 @@ class GetZeroTrustDeviceDefaultProfileResult:
         ...
     
     @_builtins.property
+    @pulumi.getter(name="lanAllowMinutes")
+    def lan_allow_minutes(self) -> _builtins.float:
+        """
+        The amount of time in minutes a user is allowed access to their LAN. A value of 0 will allow LAN access until the next WARP reconnection, such as a reboot or a laptop waking from sleep. Note that this field is omitted from the response if null or unset.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="lanAllowSubnetSize")
+    def lan_allow_subnet_size(self) -> _builtins.float:
+        """
+        The size of the subnet for the local access network. Note that this field is omitted from the response if null or unset.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="policyId")
     def policy_id(self) -> _builtins.str:
         ...
@@ -157,7 +189,7 @@ class GetZeroTrustDeviceDefaultProfileResult:
     @pulumi.getter(name="profileType")
     def profile_type(self) -> _builtins.str:
         """
-        The client type to which the device settings profile applies. This field is set when the profile is created and cannot be changed.
+        The client type to which the device settings profile applies. This field is set when the profile is created, cannot be changed, and is ignored on updates.
         Available values: "warp", "browser_extension".
         """
         ...

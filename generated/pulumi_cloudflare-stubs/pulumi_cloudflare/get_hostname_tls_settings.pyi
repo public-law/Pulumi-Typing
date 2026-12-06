@@ -18,7 +18,15 @@ class GetHostnameTlsSettingsResult:
     """
     A collection of values returned by getHostnameTlsSettings.
     """
-    def __init__(__self__, max_items=..., results=..., setting_id=..., zone_id=...) -> None:
+    def __init__(__self__, limit=..., max_items=..., offset=..., results=..., setting_id=..., zone_id=...) -> None:
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def limit(self) -> Optional[_builtins.int]:
+        """
+        Alias for per*page. Defaults to 50 when neither per*page nor limit is provided. Takes precedence over per_page. Values above 1000 are capped at 1000.
+        """
         ...
     
     @_builtins.property
@@ -26,6 +34,14 @@ class GetHostnameTlsSettingsResult:
     def max_items(self) -> Optional[_builtins.int]:
         """
         Max items to fetch, default: 1000
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def offset(self) -> Optional[_builtins.int]:
+        """
+        Number of results to skip. Defaults to 0. Takes precedence over page, including when offset is 0.
         """
         ...
     
@@ -62,7 +78,7 @@ class AwaitableGetHostnameTlsSettingsResult(GetHostnameTlsSettingsResult):
     
 
 
-def get_hostname_tls_settings(max_items: Optional[_builtins.int] = ..., setting_id: Optional[_builtins.str] = ..., zone_id: Optional[_builtins.str] = ..., opts: Optional[pulumi.InvokeOptions] = ...) -> AwaitableGetHostnameTlsSettingsResult:
+def get_hostname_tls_settings(limit: Optional[_builtins.int] = ..., max_items: Optional[_builtins.int] = ..., offset: Optional[_builtins.int] = ..., setting_id: Optional[_builtins.str] = ..., zone_id: Optional[_builtins.str] = ..., opts: Optional[pulumi.InvokeOptions] = ...) -> AwaitableGetHostnameTlsSettingsResult:
     """
     Accepted Permissions
 
@@ -76,18 +92,22 @@ def get_hostname_tls_settings(max_items: Optional[_builtins.int] = ..., setting_
     import pulumi_cloudflare as cloudflare
 
     example_hostname_tls_settings = cloudflare.get_hostname_tls_settings(zone_id="023e105f4ecef8ad9ca31a8372d0c353",
-        setting_id="ciphers")
+        setting_id="ciphers",
+        limit=0,
+        offset=0)
     ```
 
 
+    :param _builtins.int limit: Alias for per*page. Defaults to 50 when neither per*page nor limit is provided. Takes precedence over per_page. Values above 1000 are capped at 1000.
     :param _builtins.int max_items: Max items to fetch, default: 1000
+    :param _builtins.int offset: Number of results to skip. Defaults to 0. Takes precedence over page, including when offset is 0.
     :param _builtins.str setting_id: The TLS Setting name.
            The value type depends on the setting:
     :param _builtins.str zone_id: Identifier.
     """
     ...
 
-def get_hostname_tls_settings_output(max_items: pulumi.Input[Optional[Optional[_builtins.int]]] = ..., setting_id: pulumi.Input[Optional[_builtins.str]] = ..., zone_id: pulumi.Input[Optional[_builtins.str]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetHostnameTlsSettingsResult]:
+def get_hostname_tls_settings_output(limit: pulumi.Input[Optional[Optional[_builtins.int]]] = ..., max_items: pulumi.Input[Optional[Optional[_builtins.int]]] = ..., offset: pulumi.Input[Optional[Optional[_builtins.int]]] = ..., setting_id: pulumi.Input[Optional[_builtins.str]] = ..., zone_id: pulumi.Input[Optional[_builtins.str]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetHostnameTlsSettingsResult]:
     """
     Accepted Permissions
 
@@ -101,11 +121,15 @@ def get_hostname_tls_settings_output(max_items: pulumi.Input[Optional[Optional[_
     import pulumi_cloudflare as cloudflare
 
     example_hostname_tls_settings = cloudflare.get_hostname_tls_settings(zone_id="023e105f4ecef8ad9ca31a8372d0c353",
-        setting_id="ciphers")
+        setting_id="ciphers",
+        limit=0,
+        offset=0)
     ```
 
 
+    :param _builtins.int limit: Alias for per*page. Defaults to 50 when neither per*page nor limit is provided. Takes precedence over per_page. Values above 1000 are capped at 1000.
     :param _builtins.int max_items: Max items to fetch, default: 1000
+    :param _builtins.int offset: Number of results to skip. Defaults to 0. Takes precedence over page, including when offset is 0.
     :param _builtins.str setting_id: The TLS Setting name.
            The value type depends on the setting:
     :param _builtins.str zone_id: Identifier.

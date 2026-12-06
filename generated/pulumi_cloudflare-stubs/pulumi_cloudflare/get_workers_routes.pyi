@@ -57,6 +57,7 @@ def get_workers_routes(max_items: Optional[_builtins.int] = ..., zone_id: Option
     """
     Accepted Permissions
 
+    - `Workers Metadata Read-Only`
     - `Workers Routes Read`
     - `Workers Routes Write`
 
@@ -79,6 +80,7 @@ def get_workers_routes_output(max_items: pulumi.Input[Optional[Optional[_builtin
     """
     Accepted Permissions
 
+    - `Workers Metadata Read-Only`
     - `Workers Routes Read`
     - `Workers Routes Write`
 

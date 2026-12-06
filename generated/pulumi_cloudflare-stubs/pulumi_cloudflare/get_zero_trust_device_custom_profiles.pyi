@@ -61,6 +61,11 @@ class AwaitableGetZeroTrustDeviceCustomProfilesResult(GetZeroTrustDeviceCustomPr
 
 def get_zero_trust_device_custom_profiles(account_id: Optional[_builtins.str] = ..., max_items: Optional[_builtins.int] = ..., profile_type: Optional[_builtins.str] = ..., opts: Optional[pulumi.InvokeOptions] = ...) -> AwaitableGetZeroTrustDeviceCustomProfilesResult:
     """
+    Accepted Permissions
+
+    - `Zero Trust Read`
+    - `Zero Trust Write`
+
     ## Example Usage
 
     ```python
@@ -79,6 +84,11 @@ def get_zero_trust_device_custom_profiles(account_id: Optional[_builtins.str] = 
 
 def get_zero_trust_device_custom_profiles_output(account_id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., max_items: pulumi.Input[Optional[Optional[_builtins.int]]] = ..., profile_type: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetZeroTrustDeviceCustomProfilesResult]:
     """
+    Accepted Permissions
+
+    - `Zero Trust Read`
+    - `Zero Trust Write`
+
     ## Example Usage
 
     ```python

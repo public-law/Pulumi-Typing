@@ -73,8 +73,14 @@ def get_zero_trust_access_identity_providers(account_id: Optional[_builtins.str]
     """
     Accepted Permissions
 
+    - `Access: Identity Providers Read`
+    - `Access: Identity Providers Write`
     - `Access: Organizations, Identity Providers, and Groups Read`
     - `Access: Organizations, Identity Providers, and Groups Write`
+    - `Individual Access Identity Provider Admin`
+    - `Individual Access Identity Provider Read`
+    - `Zero Trust Read`
+    - `Zero Trust Write`
 
     ## Example Usage
 
@@ -99,8 +105,14 @@ def get_zero_trust_access_identity_providers_output(account_id: pulumi.Input[Opt
     """
     Accepted Permissions
 
+    - `Access: Identity Providers Read`
+    - `Access: Identity Providers Write`
     - `Access: Organizations, Identity Providers, and Groups Read`
     - `Access: Organizations, Identity Providers, and Groups Write`
+    - `Individual Access Identity Provider Admin`
+    - `Individual Access Identity Provider Read`
+    - `Zero Trust Read`
+    - `Zero Trust Write`
 
     ## Example Usage
 

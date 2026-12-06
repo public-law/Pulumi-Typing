@@ -139,6 +139,14 @@ class AiSearchNamespace(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., description: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., public_endpoint_params: pulumi.Input[Optional[Union[AiSearchNamespacePublicEndpointParamsArgs, AiSearchNamespacePublicEndpointParamsArgsDict, outputs.AiSearchNamespacePublicEndpointParams]]] = ..., __props__=...) -> None:
         """
+        Accepted Permissions
+
+        - `AI Search Metadata Read`
+        - `AI Search Read`
+        - `AI Search Write`
+        - `Auto Rag Read`
+        - `Auto Rag Write`
+
         ## Import
 
         > This resource does not currently support `pulumi import`.
@@ -153,6 +161,14 @@ class AiSearchNamespace(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, args: AiSearchNamespaceArgs, opts: Optional[pulumi.ResourceOptions] = ...) -> None:
         """
+        Accepted Permissions
+
+        - `AI Search Metadata Read`
+        - `AI Search Read`
+        - `AI Search Write`
+        - `Auto Rag Read`
+        - `Auto Rag Write`
+
         ## Import
 
         > This resource does not currently support `pulumi import`.

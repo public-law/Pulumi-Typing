@@ -145,8 +145,14 @@ class ZeroTrustAccessShortLivedCertificate(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `Access: Apps Read`
+        - `Access: Apps Write`
         - `Access: Apps and Policies Read`
         - `Access: Apps and Policies Write`
+        - `Individual Access App Admin`
+        - `Individual Access App Read`
+        - `Zero Trust Read`
+        - `Zero Trust Write`
 
         ## Example Usage
 
@@ -179,8 +185,14 @@ class ZeroTrustAccessShortLivedCertificate(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `Access: Apps Read`
+        - `Access: Apps Write`
         - `Access: Apps and Policies Read`
         - `Access: Apps and Policies Write`
+        - `Individual Access App Admin`
+        - `Individual Access App Read`
+        - `Zero Trust Read`
+        - `Zero Trust Write`
 
         ## Example Usage
 

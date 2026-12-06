@@ -48,7 +48,7 @@ class GetStreamKeyResult:
     @pulumi.getter(name="keyId")
     def key_id(self) -> _builtins.str:
         """
-        The unique identifier for the signing key.
+        The unique identifier for the signing key. Set it to select a key of the account. When it is not set, the account's only key is used. It is required when the account has several keys, since none is preferred.
         """
         ...
     
@@ -60,10 +60,11 @@ class AwaitableGetStreamKeyResult(GetStreamKeyResult):
     
 
 
-def get_stream_key(account_id: Optional[_builtins.str] = ..., opts: Optional[pulumi.InvokeOptions] = ...) -> AwaitableGetStreamKeyResult:
+def get_stream_key(account_id: Optional[_builtins.str] = ..., key_id: Optional[_builtins.str] = ..., opts: Optional[pulumi.InvokeOptions] = ...) -> AwaitableGetStreamKeyResult:
     """
     Accepted Permissions
 
+    - `Stream Metadata Read`
     - `Stream Read`
     - `Stream Write`
 
@@ -73,18 +74,21 @@ def get_stream_key(account_id: Optional[_builtins.str] = ..., opts: Optional[pul
     import pulumi
     import pulumi_cloudflare as cloudflare
 
-    example_stream_key = cloudflare.get_stream_key(account_id="023e105f4ecef8ad9ca31a8372d0c353")
+    example_stream_key = cloudflare.get_stream_key(account_id="023e105f4ecef8ad9ca31a8372d0c353",
+        key_id="023e105f4ecef8ad9ca31a8372d0c353")
     ```
 
 
     :param _builtins.str account_id: Identifier.
+    :param _builtins.str key_id: The unique identifier for the signing key. Set it to select a key of the account. When it is not set, the account's only key is used. It is required when the account has several keys, since none is preferred.
     """
     ...
 
-def get_stream_key_output(account_id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetStreamKeyResult]:
+def get_stream_key_output(account_id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., key_id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetStreamKeyResult]:
     """
     Accepted Permissions
 
+    - `Stream Metadata Read`
     - `Stream Read`
     - `Stream Write`
 
@@ -94,11 +98,13 @@ def get_stream_key_output(account_id: pulumi.Input[Optional[Optional[_builtins.s
     import pulumi
     import pulumi_cloudflare as cloudflare
 
-    example_stream_key = cloudflare.get_stream_key(account_id="023e105f4ecef8ad9ca31a8372d0c353")
+    example_stream_key = cloudflare.get_stream_key(account_id="023e105f4ecef8ad9ca31a8372d0c353",
+        key_id="023e105f4ecef8ad9ca31a8372d0c353")
     ```
 
 
     :param _builtins.str account_id: Identifier.
+    :param _builtins.str key_id: The unique identifier for the signing key. Set it to select a key of the account. When it is not set, the account's only key is used. It is required when the account has several keys, since none is preferred.
     """
     ...
 

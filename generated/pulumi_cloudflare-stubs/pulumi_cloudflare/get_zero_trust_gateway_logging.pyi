@@ -63,6 +63,11 @@ class AwaitableGetZeroTrustGatewayLoggingResult(GetZeroTrustGatewayLoggingResult
 
 def get_zero_trust_gateway_logging(account_id: Optional[_builtins.str] = ..., opts: Optional[pulumi.InvokeOptions] = ...) -> AwaitableGetZeroTrustGatewayLoggingResult:
     """
+    Accepted Permissions
+
+    - `Zero Trust Read`
+    - `Zero Trust Write`
+
     ## Example Usage
 
     ```python
@@ -79,6 +84,11 @@ def get_zero_trust_gateway_logging(account_id: Optional[_builtins.str] = ..., op
 
 def get_zero_trust_gateway_logging_output(account_id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetZeroTrustGatewayLoggingResult]:
     """
+    Accepted Permissions
+
+    - `Zero Trust Read`
+    - `Zero Trust Write`
+
     ## Example Usage
 
     ```python

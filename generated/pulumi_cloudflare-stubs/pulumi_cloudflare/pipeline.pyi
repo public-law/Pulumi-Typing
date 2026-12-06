@@ -66,13 +66,14 @@ class PipelineArgs:
 
 @pulumi.input_type
 class _PipelineState:
-    def __init__(__self__, *, account_id: pulumi.Input[Optional[_builtins.str]] = ..., created_at: pulumi.Input[Optional[_builtins.str]] = ..., failure_reason: pulumi.Input[Optional[_builtins.str]] = ..., modified_at: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., sql: pulumi.Input[Optional[_builtins.str]] = ..., status: pulumi.Input[Optional[_builtins.str]] = ..., tables: pulumi.Input[Optional[Sequence[pulumi.Input[PipelineTableArgs]]]] = ...) -> None:
+    def __init__(__self__, *, account_id: pulumi.Input[Optional[_builtins.str]] = ..., created_at: pulumi.Input[Optional[_builtins.str]] = ..., failure_reason: pulumi.Input[Optional[_builtins.str]] = ..., modified_at: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., outdated: pulumi.Input[Optional[_builtins.bool]] = ..., sql: pulumi.Input[Optional[_builtins.str]] = ..., status: pulumi.Input[Optional[_builtins.str]] = ..., tables: pulumi.Input[Optional[Sequence[pulumi.Input[PipelineTableArgs]]]] = ...) -> None:
         """
         Input properties used for looking up and filtering Pipeline resources.
 
         :param pulumi.Input[_builtins.str] account_id: Specifies the public ID of the account.
         :param pulumi.Input[_builtins.str] failure_reason: Indicates the reason for the failure of the Pipeline.
         :param pulumi.Input[_builtins.str] name: Specifies the name of the Pipeline.
+        :param pulumi.Input[_builtins.bool] outdated: Indicates that a stream or sink has a newer version than the one this pipeline uses. Update Pipeline Tables moves the pipeline to the latest versions.
         :param pulumi.Input[_builtins.str] sql: Specifies SQL for the Pipeline processing flow.
         :param pulumi.Input[_builtins.str] status: Indicates the current status of the Pipeline.
         :param pulumi.Input[Sequence[pulumi.Input['PipelineTableArgs']]] tables: List of streams and sinks used by this pipeline.
@@ -131,6 +132,18 @@ class _PipelineState:
     
     @name.setter
     def name(self, value: pulumi.Input[Optional[_builtins.str]]): # -> None:
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def outdated(self) -> pulumi.Input[Optional[_builtins.bool]]:
+        """
+        Indicates that a stream or sink has a newer version than the one this pipeline uses. Update Pipeline Tables moves the pipeline to the latest versions.
+        """
+        ...
+    
+    @outdated.setter
+    def outdated(self, value: pulumi.Input[Optional[_builtins.bool]]): # -> None:
         ...
     
     @_builtins.property
@@ -245,7 +258,7 @@ class Pipeline(pulumi.CustomResource):
         ...
     
     @staticmethod
-    def get(resource_name: str, id: pulumi.Input[str], opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., created_at: pulumi.Input[Optional[_builtins.str]] = ..., failure_reason: pulumi.Input[Optional[_builtins.str]] = ..., modified_at: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., sql: pulumi.Input[Optional[_builtins.str]] = ..., status: pulumi.Input[Optional[_builtins.str]] = ..., tables: pulumi.Input[Optional[Sequence[pulumi.Input[Union[PipelineTableArgs, PipelineTableArgsDict, outputs.PipelineTable]]]]] = ...) -> Pipeline:
+    def get(resource_name: str, id: pulumi.Input[str], opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., created_at: pulumi.Input[Optional[_builtins.str]] = ..., failure_reason: pulumi.Input[Optional[_builtins.str]] = ..., modified_at: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., outdated: pulumi.Input[Optional[_builtins.bool]] = ..., sql: pulumi.Input[Optional[_builtins.str]] = ..., status: pulumi.Input[Optional[_builtins.str]] = ..., tables: pulumi.Input[Optional[Sequence[pulumi.Input[Union[PipelineTableArgs, PipelineTableArgsDict, outputs.PipelineTable]]]]] = ...) -> Pipeline:
         """
         Get an existing Pipeline resource's state with the given name, id, and optional extra
         properties used to qualify the lookup.
@@ -256,6 +269,7 @@ class Pipeline(pulumi.CustomResource):
         :param pulumi.Input[_builtins.str] account_id: Specifies the public ID of the account.
         :param pulumi.Input[_builtins.str] failure_reason: Indicates the reason for the failure of the Pipeline.
         :param pulumi.Input[_builtins.str] name: Specifies the name of the Pipeline.
+        :param pulumi.Input[_builtins.bool] outdated: Indicates that a stream or sink has a newer version than the one this pipeline uses. Update Pipeline Tables moves the pipeline to the latest versions.
         :param pulumi.Input[_builtins.str] sql: Specifies SQL for the Pipeline processing flow.
         :param pulumi.Input[_builtins.str] status: Indicates the current status of the Pipeline.
         :param pulumi.Input[Sequence[pulumi.Input[Union['PipelineTableArgs', 'PipelineTableArgsDict', 'outputs.PipelineTable']]]] tables: List of streams and sinks used by this pipeline.
@@ -263,7 +277,7 @@ class Pipeline(pulumi.CustomResource):
         ...
     
     @staticmethod
-    def exists(id: pulumi.Input[str], opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., created_at: pulumi.Input[Optional[_builtins.str]] = ..., failure_reason: pulumi.Input[Optional[_builtins.str]] = ..., modified_at: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., sql: pulumi.Input[Optional[_builtins.str]] = ..., status: pulumi.Input[Optional[_builtins.str]] = ..., tables: pulumi.Input[Optional[Sequence[pulumi.Input[Union[PipelineTableArgs, PipelineTableArgsDict, outputs.PipelineTable]]]]] = ...) -> pulumi.Output[bool]:
+    def exists(id: pulumi.Input[str], opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., created_at: pulumi.Input[Optional[_builtins.str]] = ..., failure_reason: pulumi.Input[Optional[_builtins.str]] = ..., modified_at: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., outdated: pulumi.Input[Optional[_builtins.bool]] = ..., sql: pulumi.Input[Optional[_builtins.str]] = ..., status: pulumi.Input[Optional[_builtins.str]] = ..., tables: pulumi.Input[Optional[Sequence[pulumi.Input[Union[PipelineTableArgs, PipelineTableArgsDict, outputs.PipelineTable]]]]] = ...) -> pulumi.Output[bool]:
         ...
     
     @_builtins.property
@@ -297,6 +311,14 @@ class Pipeline(pulumi.CustomResource):
     def name(self) -> pulumi.Output[_builtins.str]:
         """
         Specifies the name of the Pipeline.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def outdated(self) -> pulumi.Output[_builtins.bool]:
+        """
+        Indicates that a stream or sink has a newer version than the one this pipeline uses. Update Pipeline Tables moves the pipeline to the latest versions.
         """
         ...
     

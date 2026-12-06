@@ -84,6 +84,11 @@ class AwaitableGetLoadBalancerMonitorGroupResult(GetLoadBalancerMonitorGroupResu
 
 def get_load_balancer_monitor_group(account_id: Optional[_builtins.str] = ..., monitor_group_id: Optional[_builtins.str] = ..., opts: Optional[pulumi.InvokeOptions] = ...) -> AwaitableGetLoadBalancerMonitorGroupResult:
     """
+    Accepted Permissions
+
+    - `Load Balancing: Monitors and Pools Read`
+    - `Load Balancing: Monitors and Pools Write`
+
     ## Example Usage
 
     ```python
@@ -101,6 +106,11 @@ def get_load_balancer_monitor_group(account_id: Optional[_builtins.str] = ..., m
 
 def get_load_balancer_monitor_group_output(account_id: pulumi.Input[Optional[_builtins.str]] = ..., monitor_group_id: pulumi.Input[Optional[_builtins.str]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetLoadBalancerMonitorGroupResult]:
     """
+    Accepted Permissions
+
+    - `Load Balancing: Monitors and Pools Read`
+    - `Load Balancing: Monitors and Pools Write`
+
     ## Example Usage
 
     ```python

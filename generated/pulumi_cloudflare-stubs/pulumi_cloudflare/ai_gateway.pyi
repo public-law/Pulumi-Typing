@@ -16,7 +16,7 @@ else:
 __all__ = ['AiGatewayArgs', 'AiGateway']
 @pulumi.input_type
 class AiGatewayArgs:
-    def __init__(__self__, *, account_id: pulumi.Input[_builtins.str], ai_gateway_id: pulumi.Input[_builtins.str], cache_invalidate_on_update: pulumi.Input[_builtins.bool], cache_ttl: pulumi.Input[_builtins.int], collect_logs: pulumi.Input[_builtins.bool], rate_limiting_interval: pulumi.Input[_builtins.int], rate_limiting_limit: pulumi.Input[_builtins.int], authentication: pulumi.Input[Optional[_builtins.bool]] = ..., byok_only: pulumi.Input[Optional[_builtins.bool]] = ..., dlp: pulumi.Input[Optional[AiGatewayDlpArgs]] = ..., guardrails: pulumi.Input[Optional[AiGatewayGuardrailsArgs]] = ..., log_classification: pulumi.Input[Optional[_builtins.bool]] = ..., log_management: pulumi.Input[Optional[_builtins.int]] = ..., log_management_strategy: pulumi.Input[Optional[_builtins.str]] = ..., logpush: pulumi.Input[Optional[_builtins.bool]] = ..., logpush_public_key: pulumi.Input[Optional[_builtins.str]] = ..., otels: pulumi.Input[Optional[Sequence[pulumi.Input[AiGatewayOtelArgs]]]] = ..., rate_limiting_technique: pulumi.Input[Optional[_builtins.str]] = ..., retry_backoff: pulumi.Input[Optional[_builtins.str]] = ..., retry_delay: pulumi.Input[Optional[_builtins.int]] = ..., retry_max_attempts: pulumi.Input[Optional[_builtins.int]] = ..., spend_limits: pulumi.Input[Optional[AiGatewaySpendLimitsArgs]] = ..., store_id: pulumi.Input[Optional[_builtins.str]] = ..., stripe: pulumi.Input[Optional[AiGatewayStripeArgs]] = ..., workers_ai_billing_mode: pulumi.Input[Optional[_builtins.str]] = ..., zdr: pulumi.Input[Optional[_builtins.bool]] = ...) -> None:
+    def __init__(__self__, *, account_id: pulumi.Input[_builtins.str], ai_gateway_id: pulumi.Input[_builtins.str], cache_invalidate_on_update: pulumi.Input[_builtins.bool], cache_ttl: pulumi.Input[_builtins.int], collect_logs: pulumi.Input[_builtins.bool], rate_limiting_interval: pulumi.Input[_builtins.int], rate_limiting_limit: pulumi.Input[_builtins.int], authentication: pulumi.Input[Optional[_builtins.bool]] = ..., byok_only: pulumi.Input[Optional[_builtins.bool]] = ..., dlp: pulumi.Input[Optional[AiGatewayDlpArgs]] = ..., guardrails: pulumi.Input[Optional[AiGatewayGuardrailsArgs]] = ..., log_classification: pulumi.Input[Optional[_builtins.bool]] = ..., log_management: pulumi.Input[Optional[_builtins.int]] = ..., log_management_strategy: pulumi.Input[Optional[_builtins.str]] = ..., logpush: pulumi.Input[Optional[_builtins.bool]] = ..., logpush_public_key: pulumi.Input[Optional[_builtins.str]] = ..., multiprovider_enabled: pulumi.Input[Optional[_builtins.bool]] = ..., otels: pulumi.Input[Optional[Sequence[pulumi.Input[AiGatewayOtelArgs]]]] = ..., rate_limiting_technique: pulumi.Input[Optional[_builtins.str]] = ..., retry_backoff: pulumi.Input[Optional[_builtins.str]] = ..., retry_delay: pulumi.Input[Optional[_builtins.int]] = ..., retry_max_attempts: pulumi.Input[Optional[_builtins.int]] = ..., spend_limits: pulumi.Input[Optional[AiGatewaySpendLimitsArgs]] = ..., store_id: pulumi.Input[Optional[_builtins.str]] = ..., stripe: pulumi.Input[Optional[AiGatewayStripeArgs]] = ..., workers_ai_billing_mode: pulumi.Input[Optional[_builtins.str]] = ..., zdr: pulumi.Input[Optional[_builtins.bool]] = ...) -> None:
         """
         The set of arguments for constructing a AiGateway resource.
 
@@ -24,6 +24,7 @@ class AiGatewayArgs:
         :param pulumi.Input[_builtins.bool] authentication: Require authentication for gateway access. New gateways must have authentication enabled. Once enabled, authentication cannot be disabled.
         :param pulumi.Input[_builtins.bool] byok_only: Requires customer-provided provider credentials and prevents fallback to Unified Billing.
         :param pulumi.Input[_builtins.str] log_management_strategy: Available values: "STOP*INSERTING", "DELETE*OLDEST".
+        :param pulumi.Input[_builtins.bool] multiprovider_enabled: Lets requests to a model use every provider that serves it. When off, a model uses only the providers it launched with, so a provider added later receives none of its traffic. A request that names providers (the cf-aig-allowed-providers header or routing.allowedProviders) can still use any of them. Model aliases (custom/) are not restricted.
         :param pulumi.Input[_builtins.str] rate_limiting_technique: Available values: "fixed", "sliding".
         :param pulumi.Input[_builtins.str] retry_backoff: Backoff strategy for retry delays
                Available values: "constant", "linear", "exponential".
@@ -192,6 +193,18 @@ class AiGatewayArgs:
         ...
     
     @_builtins.property
+    @pulumi.getter(name="multiproviderEnabled")
+    def multiprovider_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
+        """
+        Lets requests to a model use every provider that serves it. When off, a model uses only the providers it launched with, so a provider added later receives none of its traffic. A request that names providers (the cf-aig-allowed-providers header or routing.allowedProviders) can still use any of them. Model aliases (custom/) are not restricted.
+        """
+        ...
+    
+    @multiprovider_enabled.setter
+    def multiprovider_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]): # -> None:
+        ...
+    
+    @_builtins.property
     @pulumi.getter
     def otels(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[AiGatewayOtelArgs]]]]:
         ...
@@ -305,7 +318,7 @@ class AiGatewayArgs:
 
 @pulumi.input_type
 class _AiGatewayState:
-    def __init__(__self__, *, account_id: pulumi.Input[Optional[_builtins.str]] = ..., ai_gateway_id: pulumi.Input[Optional[_builtins.str]] = ..., authentication: pulumi.Input[Optional[_builtins.bool]] = ..., byok_only: pulumi.Input[Optional[_builtins.bool]] = ..., cache_invalidate_on_update: pulumi.Input[Optional[_builtins.bool]] = ..., cache_ttl: pulumi.Input[Optional[_builtins.int]] = ..., collect_logs: pulumi.Input[Optional[_builtins.bool]] = ..., created_at: pulumi.Input[Optional[_builtins.str]] = ..., dlp: pulumi.Input[Optional[AiGatewayDlpArgs]] = ..., fedramp_level: pulumi.Input[Optional[_builtins.str]] = ..., fedramp_mode: pulumi.Input[Optional[_builtins.str]] = ..., guardrails: pulumi.Input[Optional[AiGatewayGuardrailsArgs]] = ..., is_default: pulumi.Input[Optional[_builtins.bool]] = ..., log_classification: pulumi.Input[Optional[_builtins.bool]] = ..., log_management: pulumi.Input[Optional[_builtins.int]] = ..., log_management_strategy: pulumi.Input[Optional[_builtins.str]] = ..., logpush: pulumi.Input[Optional[_builtins.bool]] = ..., logpush_public_key: pulumi.Input[Optional[_builtins.str]] = ..., modified_at: pulumi.Input[Optional[_builtins.str]] = ..., otels: pulumi.Input[Optional[Sequence[pulumi.Input[AiGatewayOtelArgs]]]] = ..., rate_limiting_interval: pulumi.Input[Optional[_builtins.int]] = ..., rate_limiting_limit: pulumi.Input[Optional[_builtins.int]] = ..., rate_limiting_technique: pulumi.Input[Optional[_builtins.str]] = ..., retry_backoff: pulumi.Input[Optional[_builtins.str]] = ..., retry_delay: pulumi.Input[Optional[_builtins.int]] = ..., retry_max_attempts: pulumi.Input[Optional[_builtins.int]] = ..., spend_limits: pulumi.Input[Optional[AiGatewaySpendLimitsArgs]] = ..., store_id: pulumi.Input[Optional[_builtins.str]] = ..., stripe: pulumi.Input[Optional[AiGatewayStripeArgs]] = ..., workers_ai_billing_mode: pulumi.Input[Optional[_builtins.str]] = ..., zdr: pulumi.Input[Optional[_builtins.bool]] = ...) -> None:
+    def __init__(__self__, *, account_id: pulumi.Input[Optional[_builtins.str]] = ..., ai_gateway_id: pulumi.Input[Optional[_builtins.str]] = ..., authentication: pulumi.Input[Optional[_builtins.bool]] = ..., byok_only: pulumi.Input[Optional[_builtins.bool]] = ..., cache_invalidate_on_update: pulumi.Input[Optional[_builtins.bool]] = ..., cache_ttl: pulumi.Input[Optional[_builtins.int]] = ..., collect_logs: pulumi.Input[Optional[_builtins.bool]] = ..., created_at: pulumi.Input[Optional[_builtins.str]] = ..., dlp: pulumi.Input[Optional[AiGatewayDlpArgs]] = ..., fedramp_level: pulumi.Input[Optional[_builtins.str]] = ..., fedramp_mode: pulumi.Input[Optional[_builtins.str]] = ..., guardrails: pulumi.Input[Optional[AiGatewayGuardrailsArgs]] = ..., internal_id: pulumi.Input[Optional[_builtins.str]] = ..., is_default: pulumi.Input[Optional[_builtins.bool]] = ..., log_classification: pulumi.Input[Optional[_builtins.bool]] = ..., log_management: pulumi.Input[Optional[_builtins.int]] = ..., log_management_strategy: pulumi.Input[Optional[_builtins.str]] = ..., logpush: pulumi.Input[Optional[_builtins.bool]] = ..., logpush_public_key: pulumi.Input[Optional[_builtins.str]] = ..., modified_at: pulumi.Input[Optional[_builtins.str]] = ..., multiprovider_enabled: pulumi.Input[Optional[_builtins.bool]] = ..., otels: pulumi.Input[Optional[Sequence[pulumi.Input[AiGatewayOtelArgs]]]] = ..., rate_limiting_interval: pulumi.Input[Optional[_builtins.int]] = ..., rate_limiting_limit: pulumi.Input[Optional[_builtins.int]] = ..., rate_limiting_technique: pulumi.Input[Optional[_builtins.str]] = ..., retry_backoff: pulumi.Input[Optional[_builtins.str]] = ..., retry_delay: pulumi.Input[Optional[_builtins.int]] = ..., retry_max_attempts: pulumi.Input[Optional[_builtins.int]] = ..., spend_limits: pulumi.Input[Optional[AiGatewaySpendLimitsArgs]] = ..., store_id: pulumi.Input[Optional[_builtins.str]] = ..., stripe: pulumi.Input[Optional[AiGatewayStripeArgs]] = ..., workers_ai_billing_mode: pulumi.Input[Optional[_builtins.str]] = ..., zdr: pulumi.Input[Optional[_builtins.bool]] = ...) -> None:
         """
         Input properties used for looking up and filtering AiGateway resources.
 
@@ -316,7 +329,9 @@ class _AiGatewayState:
                Available values: "fedramp-medium", "fedramp-high".
         :param pulumi.Input[_builtins.str] fedramp_mode: FedRAMP enforcement mode. "prefer" prioritizes compliant connectors but allows fallback. "require" strictly filters.
                Available values: "prefer", "require".
+        :param pulumi.Input[_builtins.str] internal_id: Identifier of the AI Gateway that never changes and is never reused, even after the gateway is deleted. Accepted in place of the gateway ID in any gateway path.
         :param pulumi.Input[_builtins.str] log_management_strategy: Available values: "STOP*INSERTING", "DELETE*OLDEST".
+        :param pulumi.Input[_builtins.bool] multiprovider_enabled: Lets requests to a model use every provider that serves it. When off, a model uses only the providers it launched with, so a provider added later receives none of its traffic. A request that names providers (the cf-aig-allowed-providers header or routing.allowedProviders) can still use any of them. Model aliases (custom/) are not restricted.
         :param pulumi.Input[_builtins.str] rate_limiting_technique: Available values: "fixed", "sliding".
         :param pulumi.Input[_builtins.str] retry_backoff: Backoff strategy for retry delays
                Available values: "constant", "linear", "exponential".
@@ -454,6 +469,18 @@ class _AiGatewayState:
         ...
     
     @_builtins.property
+    @pulumi.getter(name="internalId")
+    def internal_id(self) -> pulumi.Input[Optional[_builtins.str]]:
+        """
+        Identifier of the AI Gateway that never changes and is never reused, even after the gateway is deleted. Accepted in place of the gateway ID in any gateway path.
+        """
+        ...
+    
+    @internal_id.setter
+    def internal_id(self, value: pulumi.Input[Optional[_builtins.str]]): # -> None:
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="isDefault")
     def is_default(self) -> pulumi.Input[Optional[_builtins.bool]]:
         ...
@@ -517,6 +544,18 @@ class _AiGatewayState:
     
     @modified_at.setter
     def modified_at(self, value: pulumi.Input[Optional[_builtins.str]]): # -> None:
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="multiproviderEnabled")
+    def multiprovider_enabled(self) -> pulumi.Input[Optional[_builtins.bool]]:
+        """
+        Lets requests to a model use every provider that serves it. When off, a model uses only the providers it launched with, so a provider added later receives none of its traffic. A request that names providers (the cf-aig-allowed-providers header or routing.allowedProviders) can still use any of them. Model aliases (custom/) are not restricted.
+        """
+        ...
+    
+    @multiprovider_enabled.setter
+    def multiprovider_enabled(self, value: pulumi.Input[Optional[_builtins.bool]]): # -> None:
         ...
     
     @_builtins.property
@@ -652,12 +691,15 @@ class _AiGatewayState:
 @pulumi.type_token("cloudflare:index/aiGateway:AiGateway")
 class AiGateway(pulumi.CustomResource):
     @overload
-    def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., ai_gateway_id: pulumi.Input[Optional[_builtins.str]] = ..., authentication: pulumi.Input[Optional[_builtins.bool]] = ..., byok_only: pulumi.Input[Optional[_builtins.bool]] = ..., cache_invalidate_on_update: pulumi.Input[Optional[_builtins.bool]] = ..., cache_ttl: pulumi.Input[Optional[_builtins.int]] = ..., collect_logs: pulumi.Input[Optional[_builtins.bool]] = ..., dlp: pulumi.Input[Optional[Union[AiGatewayDlpArgs, AiGatewayDlpArgsDict, outputs.AiGatewayDlp]]] = ..., guardrails: pulumi.Input[Optional[Union[AiGatewayGuardrailsArgs, AiGatewayGuardrailsArgsDict, outputs.AiGatewayGuardrails]]] = ..., log_classification: pulumi.Input[Optional[_builtins.bool]] = ..., log_management: pulumi.Input[Optional[_builtins.int]] = ..., log_management_strategy: pulumi.Input[Optional[_builtins.str]] = ..., logpush: pulumi.Input[Optional[_builtins.bool]] = ..., logpush_public_key: pulumi.Input[Optional[_builtins.str]] = ..., otels: pulumi.Input[Optional[Sequence[pulumi.Input[Union[AiGatewayOtelArgs, AiGatewayOtelArgsDict, outputs.AiGatewayOtel]]]]] = ..., rate_limiting_interval: pulumi.Input[Optional[_builtins.int]] = ..., rate_limiting_limit: pulumi.Input[Optional[_builtins.int]] = ..., rate_limiting_technique: pulumi.Input[Optional[_builtins.str]] = ..., retry_backoff: pulumi.Input[Optional[_builtins.str]] = ..., retry_delay: pulumi.Input[Optional[_builtins.int]] = ..., retry_max_attempts: pulumi.Input[Optional[_builtins.int]] = ..., spend_limits: pulumi.Input[Optional[Union[AiGatewaySpendLimitsArgs, AiGatewaySpendLimitsArgsDict, outputs.AiGatewaySpendLimits]]] = ..., store_id: pulumi.Input[Optional[_builtins.str]] = ..., stripe: pulumi.Input[Optional[Union[AiGatewayStripeArgs, AiGatewayStripeArgsDict, outputs.AiGatewayStripe]]] = ..., workers_ai_billing_mode: pulumi.Input[Optional[_builtins.str]] = ..., zdr: pulumi.Input[Optional[_builtins.bool]] = ..., __props__=...) -> None:
+    def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., ai_gateway_id: pulumi.Input[Optional[_builtins.str]] = ..., authentication: pulumi.Input[Optional[_builtins.bool]] = ..., byok_only: pulumi.Input[Optional[_builtins.bool]] = ..., cache_invalidate_on_update: pulumi.Input[Optional[_builtins.bool]] = ..., cache_ttl: pulumi.Input[Optional[_builtins.int]] = ..., collect_logs: pulumi.Input[Optional[_builtins.bool]] = ..., dlp: pulumi.Input[Optional[Union[AiGatewayDlpArgs, AiGatewayDlpArgsDict, outputs.AiGatewayDlp]]] = ..., guardrails: pulumi.Input[Optional[Union[AiGatewayGuardrailsArgs, AiGatewayGuardrailsArgsDict, outputs.AiGatewayGuardrails]]] = ..., log_classification: pulumi.Input[Optional[_builtins.bool]] = ..., log_management: pulumi.Input[Optional[_builtins.int]] = ..., log_management_strategy: pulumi.Input[Optional[_builtins.str]] = ..., logpush: pulumi.Input[Optional[_builtins.bool]] = ..., logpush_public_key: pulumi.Input[Optional[_builtins.str]] = ..., multiprovider_enabled: pulumi.Input[Optional[_builtins.bool]] = ..., otels: pulumi.Input[Optional[Sequence[pulumi.Input[Union[AiGatewayOtelArgs, AiGatewayOtelArgsDict, outputs.AiGatewayOtel]]]]] = ..., rate_limiting_interval: pulumi.Input[Optional[_builtins.int]] = ..., rate_limiting_limit: pulumi.Input[Optional[_builtins.int]] = ..., rate_limiting_technique: pulumi.Input[Optional[_builtins.str]] = ..., retry_backoff: pulumi.Input[Optional[_builtins.str]] = ..., retry_delay: pulumi.Input[Optional[_builtins.int]] = ..., retry_max_attempts: pulumi.Input[Optional[_builtins.int]] = ..., spend_limits: pulumi.Input[Optional[Union[AiGatewaySpendLimitsArgs, AiGatewaySpendLimitsArgsDict, outputs.AiGatewaySpendLimits]]] = ..., store_id: pulumi.Input[Optional[_builtins.str]] = ..., stripe: pulumi.Input[Optional[Union[AiGatewayStripeArgs, AiGatewayStripeArgsDict, outputs.AiGatewayStripe]]] = ..., workers_ai_billing_mode: pulumi.Input[Optional[_builtins.str]] = ..., zdr: pulumi.Input[Optional[_builtins.bool]] = ..., __props__=...) -> None:
         """
         Accepted Permissions
 
+        - `AI Gateway Metadata Read`
         - `AI Gateway Read`
         - `AI Gateway Write`
+        - `AI Search Index Engine`
+        - `Auto Rag Write Run Engine`
 
         ## Example Usage
 
@@ -721,6 +763,7 @@ class AiGateway(pulumi.CustomResource):
             log_management_strategy="STOP_INSERTING",
             logpush=True,
             logpush_public_key="xxxxxxxxxxxxxxxx",
+            multiprovider_enabled=True,
             otels=[{
                 "headers": {
                     "foo": "string",
@@ -781,6 +824,7 @@ class AiGateway(pulumi.CustomResource):
         :param pulumi.Input[_builtins.bool] authentication: Require authentication for gateway access. New gateways must have authentication enabled. Once enabled, authentication cannot be disabled.
         :param pulumi.Input[_builtins.bool] byok_only: Requires customer-provided provider credentials and prevents fallback to Unified Billing.
         :param pulumi.Input[_builtins.str] log_management_strategy: Available values: "STOP*INSERTING", "DELETE*OLDEST".
+        :param pulumi.Input[_builtins.bool] multiprovider_enabled: Lets requests to a model use every provider that serves it. When off, a model uses only the providers it launched with, so a provider added later receives none of its traffic. A request that names providers (the cf-aig-allowed-providers header or routing.allowedProviders) can still use any of them. Model aliases (custom/) are not restricted.
         :param pulumi.Input[_builtins.str] rate_limiting_technique: Available values: "fixed", "sliding".
         :param pulumi.Input[_builtins.str] retry_backoff: Backoff strategy for retry delays
                Available values: "constant", "linear", "exponential".
@@ -797,8 +841,11 @@ class AiGateway(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `AI Gateway Metadata Read`
         - `AI Gateway Read`
         - `AI Gateway Write`
+        - `AI Search Index Engine`
+        - `Auto Rag Write Run Engine`
 
         ## Example Usage
 
@@ -862,6 +909,7 @@ class AiGateway(pulumi.CustomResource):
             log_management_strategy="STOP_INSERTING",
             logpush=True,
             logpush_public_key="xxxxxxxxxxxxxxxx",
+            multiprovider_enabled=True,
             otels=[{
                 "headers": {
                     "foo": "string",
@@ -926,7 +974,7 @@ class AiGateway(pulumi.CustomResource):
         ...
     
     @staticmethod
-    def get(resource_name: str, id: pulumi.Input[str], opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., ai_gateway_id: pulumi.Input[Optional[_builtins.str]] = ..., authentication: pulumi.Input[Optional[_builtins.bool]] = ..., byok_only: pulumi.Input[Optional[_builtins.bool]] = ..., cache_invalidate_on_update: pulumi.Input[Optional[_builtins.bool]] = ..., cache_ttl: pulumi.Input[Optional[_builtins.int]] = ..., collect_logs: pulumi.Input[Optional[_builtins.bool]] = ..., created_at: pulumi.Input[Optional[_builtins.str]] = ..., dlp: pulumi.Input[Optional[Union[AiGatewayDlpArgs, AiGatewayDlpArgsDict, outputs.AiGatewayDlp]]] = ..., fedramp_level: pulumi.Input[Optional[_builtins.str]] = ..., fedramp_mode: pulumi.Input[Optional[_builtins.str]] = ..., guardrails: pulumi.Input[Optional[Union[AiGatewayGuardrailsArgs, AiGatewayGuardrailsArgsDict, outputs.AiGatewayGuardrails]]] = ..., is_default: pulumi.Input[Optional[_builtins.bool]] = ..., log_classification: pulumi.Input[Optional[_builtins.bool]] = ..., log_management: pulumi.Input[Optional[_builtins.int]] = ..., log_management_strategy: pulumi.Input[Optional[_builtins.str]] = ..., logpush: pulumi.Input[Optional[_builtins.bool]] = ..., logpush_public_key: pulumi.Input[Optional[_builtins.str]] = ..., modified_at: pulumi.Input[Optional[_builtins.str]] = ..., otels: pulumi.Input[Optional[Sequence[pulumi.Input[Union[AiGatewayOtelArgs, AiGatewayOtelArgsDict, outputs.AiGatewayOtel]]]]] = ..., rate_limiting_interval: pulumi.Input[Optional[_builtins.int]] = ..., rate_limiting_limit: pulumi.Input[Optional[_builtins.int]] = ..., rate_limiting_technique: pulumi.Input[Optional[_builtins.str]] = ..., retry_backoff: pulumi.Input[Optional[_builtins.str]] = ..., retry_delay: pulumi.Input[Optional[_builtins.int]] = ..., retry_max_attempts: pulumi.Input[Optional[_builtins.int]] = ..., spend_limits: pulumi.Input[Optional[Union[AiGatewaySpendLimitsArgs, AiGatewaySpendLimitsArgsDict, outputs.AiGatewaySpendLimits]]] = ..., store_id: pulumi.Input[Optional[_builtins.str]] = ..., stripe: pulumi.Input[Optional[Union[AiGatewayStripeArgs, AiGatewayStripeArgsDict, outputs.AiGatewayStripe]]] = ..., workers_ai_billing_mode: pulumi.Input[Optional[_builtins.str]] = ..., zdr: pulumi.Input[Optional[_builtins.bool]] = ...) -> AiGateway:
+    def get(resource_name: str, id: pulumi.Input[str], opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., ai_gateway_id: pulumi.Input[Optional[_builtins.str]] = ..., authentication: pulumi.Input[Optional[_builtins.bool]] = ..., byok_only: pulumi.Input[Optional[_builtins.bool]] = ..., cache_invalidate_on_update: pulumi.Input[Optional[_builtins.bool]] = ..., cache_ttl: pulumi.Input[Optional[_builtins.int]] = ..., collect_logs: pulumi.Input[Optional[_builtins.bool]] = ..., created_at: pulumi.Input[Optional[_builtins.str]] = ..., dlp: pulumi.Input[Optional[Union[AiGatewayDlpArgs, AiGatewayDlpArgsDict, outputs.AiGatewayDlp]]] = ..., fedramp_level: pulumi.Input[Optional[_builtins.str]] = ..., fedramp_mode: pulumi.Input[Optional[_builtins.str]] = ..., guardrails: pulumi.Input[Optional[Union[AiGatewayGuardrailsArgs, AiGatewayGuardrailsArgsDict, outputs.AiGatewayGuardrails]]] = ..., internal_id: pulumi.Input[Optional[_builtins.str]] = ..., is_default: pulumi.Input[Optional[_builtins.bool]] = ..., log_classification: pulumi.Input[Optional[_builtins.bool]] = ..., log_management: pulumi.Input[Optional[_builtins.int]] = ..., log_management_strategy: pulumi.Input[Optional[_builtins.str]] = ..., logpush: pulumi.Input[Optional[_builtins.bool]] = ..., logpush_public_key: pulumi.Input[Optional[_builtins.str]] = ..., modified_at: pulumi.Input[Optional[_builtins.str]] = ..., multiprovider_enabled: pulumi.Input[Optional[_builtins.bool]] = ..., otels: pulumi.Input[Optional[Sequence[pulumi.Input[Union[AiGatewayOtelArgs, AiGatewayOtelArgsDict, outputs.AiGatewayOtel]]]]] = ..., rate_limiting_interval: pulumi.Input[Optional[_builtins.int]] = ..., rate_limiting_limit: pulumi.Input[Optional[_builtins.int]] = ..., rate_limiting_technique: pulumi.Input[Optional[_builtins.str]] = ..., retry_backoff: pulumi.Input[Optional[_builtins.str]] = ..., retry_delay: pulumi.Input[Optional[_builtins.int]] = ..., retry_max_attempts: pulumi.Input[Optional[_builtins.int]] = ..., spend_limits: pulumi.Input[Optional[Union[AiGatewaySpendLimitsArgs, AiGatewaySpendLimitsArgsDict, outputs.AiGatewaySpendLimits]]] = ..., store_id: pulumi.Input[Optional[_builtins.str]] = ..., stripe: pulumi.Input[Optional[Union[AiGatewayStripeArgs, AiGatewayStripeArgsDict, outputs.AiGatewayStripe]]] = ..., workers_ai_billing_mode: pulumi.Input[Optional[_builtins.str]] = ..., zdr: pulumi.Input[Optional[_builtins.bool]] = ...) -> AiGateway:
         """
         Get an existing AiGateway resource's state with the given name, id, and optional extra
         properties used to qualify the lookup.
@@ -941,7 +989,9 @@ class AiGateway(pulumi.CustomResource):
                Available values: "fedramp-medium", "fedramp-high".
         :param pulumi.Input[_builtins.str] fedramp_mode: FedRAMP enforcement mode. "prefer" prioritizes compliant connectors but allows fallback. "require" strictly filters.
                Available values: "prefer", "require".
+        :param pulumi.Input[_builtins.str] internal_id: Identifier of the AI Gateway that never changes and is never reused, even after the gateway is deleted. Accepted in place of the gateway ID in any gateway path.
         :param pulumi.Input[_builtins.str] log_management_strategy: Available values: "STOP*INSERTING", "DELETE*OLDEST".
+        :param pulumi.Input[_builtins.bool] multiprovider_enabled: Lets requests to a model use every provider that serves it. When off, a model uses only the providers it launched with, so a provider added later receives none of its traffic. A request that names providers (the cf-aig-allowed-providers header or routing.allowedProviders) can still use any of them. Model aliases (custom/) are not restricted.
         :param pulumi.Input[_builtins.str] rate_limiting_technique: Available values: "fixed", "sliding".
         :param pulumi.Input[_builtins.str] retry_backoff: Backoff strategy for retry delays
                Available values: "constant", "linear", "exponential".
@@ -954,7 +1004,7 @@ class AiGateway(pulumi.CustomResource):
         ...
     
     @staticmethod
-    def exists(id: pulumi.Input[str], opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., ai_gateway_id: pulumi.Input[Optional[_builtins.str]] = ..., authentication: pulumi.Input[Optional[_builtins.bool]] = ..., byok_only: pulumi.Input[Optional[_builtins.bool]] = ..., cache_invalidate_on_update: pulumi.Input[Optional[_builtins.bool]] = ..., cache_ttl: pulumi.Input[Optional[_builtins.int]] = ..., collect_logs: pulumi.Input[Optional[_builtins.bool]] = ..., created_at: pulumi.Input[Optional[_builtins.str]] = ..., dlp: pulumi.Input[Optional[Union[AiGatewayDlpArgs, AiGatewayDlpArgsDict, outputs.AiGatewayDlp]]] = ..., fedramp_level: pulumi.Input[Optional[_builtins.str]] = ..., fedramp_mode: pulumi.Input[Optional[_builtins.str]] = ..., guardrails: pulumi.Input[Optional[Union[AiGatewayGuardrailsArgs, AiGatewayGuardrailsArgsDict, outputs.AiGatewayGuardrails]]] = ..., is_default: pulumi.Input[Optional[_builtins.bool]] = ..., log_classification: pulumi.Input[Optional[_builtins.bool]] = ..., log_management: pulumi.Input[Optional[_builtins.int]] = ..., log_management_strategy: pulumi.Input[Optional[_builtins.str]] = ..., logpush: pulumi.Input[Optional[_builtins.bool]] = ..., logpush_public_key: pulumi.Input[Optional[_builtins.str]] = ..., modified_at: pulumi.Input[Optional[_builtins.str]] = ..., otels: pulumi.Input[Optional[Sequence[pulumi.Input[Union[AiGatewayOtelArgs, AiGatewayOtelArgsDict, outputs.AiGatewayOtel]]]]] = ..., rate_limiting_interval: pulumi.Input[Optional[_builtins.int]] = ..., rate_limiting_limit: pulumi.Input[Optional[_builtins.int]] = ..., rate_limiting_technique: pulumi.Input[Optional[_builtins.str]] = ..., retry_backoff: pulumi.Input[Optional[_builtins.str]] = ..., retry_delay: pulumi.Input[Optional[_builtins.int]] = ..., retry_max_attempts: pulumi.Input[Optional[_builtins.int]] = ..., spend_limits: pulumi.Input[Optional[Union[AiGatewaySpendLimitsArgs, AiGatewaySpendLimitsArgsDict, outputs.AiGatewaySpendLimits]]] = ..., store_id: pulumi.Input[Optional[_builtins.str]] = ..., stripe: pulumi.Input[Optional[Union[AiGatewayStripeArgs, AiGatewayStripeArgsDict, outputs.AiGatewayStripe]]] = ..., workers_ai_billing_mode: pulumi.Input[Optional[_builtins.str]] = ..., zdr: pulumi.Input[Optional[_builtins.bool]] = ...) -> pulumi.Output[bool]:
+    def exists(id: pulumi.Input[str], opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., ai_gateway_id: pulumi.Input[Optional[_builtins.str]] = ..., authentication: pulumi.Input[Optional[_builtins.bool]] = ..., byok_only: pulumi.Input[Optional[_builtins.bool]] = ..., cache_invalidate_on_update: pulumi.Input[Optional[_builtins.bool]] = ..., cache_ttl: pulumi.Input[Optional[_builtins.int]] = ..., collect_logs: pulumi.Input[Optional[_builtins.bool]] = ..., created_at: pulumi.Input[Optional[_builtins.str]] = ..., dlp: pulumi.Input[Optional[Union[AiGatewayDlpArgs, AiGatewayDlpArgsDict, outputs.AiGatewayDlp]]] = ..., fedramp_level: pulumi.Input[Optional[_builtins.str]] = ..., fedramp_mode: pulumi.Input[Optional[_builtins.str]] = ..., guardrails: pulumi.Input[Optional[Union[AiGatewayGuardrailsArgs, AiGatewayGuardrailsArgsDict, outputs.AiGatewayGuardrails]]] = ..., internal_id: pulumi.Input[Optional[_builtins.str]] = ..., is_default: pulumi.Input[Optional[_builtins.bool]] = ..., log_classification: pulumi.Input[Optional[_builtins.bool]] = ..., log_management: pulumi.Input[Optional[_builtins.int]] = ..., log_management_strategy: pulumi.Input[Optional[_builtins.str]] = ..., logpush: pulumi.Input[Optional[_builtins.bool]] = ..., logpush_public_key: pulumi.Input[Optional[_builtins.str]] = ..., modified_at: pulumi.Input[Optional[_builtins.str]] = ..., multiprovider_enabled: pulumi.Input[Optional[_builtins.bool]] = ..., otels: pulumi.Input[Optional[Sequence[pulumi.Input[Union[AiGatewayOtelArgs, AiGatewayOtelArgsDict, outputs.AiGatewayOtel]]]]] = ..., rate_limiting_interval: pulumi.Input[Optional[_builtins.int]] = ..., rate_limiting_limit: pulumi.Input[Optional[_builtins.int]] = ..., rate_limiting_technique: pulumi.Input[Optional[_builtins.str]] = ..., retry_backoff: pulumi.Input[Optional[_builtins.str]] = ..., retry_delay: pulumi.Input[Optional[_builtins.int]] = ..., retry_max_attempts: pulumi.Input[Optional[_builtins.int]] = ..., spend_limits: pulumi.Input[Optional[Union[AiGatewaySpendLimitsArgs, AiGatewaySpendLimitsArgsDict, outputs.AiGatewaySpendLimits]]] = ..., store_id: pulumi.Input[Optional[_builtins.str]] = ..., stripe: pulumi.Input[Optional[Union[AiGatewayStripeArgs, AiGatewayStripeArgsDict, outputs.AiGatewayStripe]]] = ..., workers_ai_billing_mode: pulumi.Input[Optional[_builtins.str]] = ..., zdr: pulumi.Input[Optional[_builtins.bool]] = ...) -> pulumi.Output[bool]:
         ...
     
     @_builtins.property
@@ -1035,6 +1085,14 @@ class AiGateway(pulumi.CustomResource):
         ...
     
     @_builtins.property
+    @pulumi.getter(name="internalId")
+    def internal_id(self) -> pulumi.Output[_builtins.str]:
+        """
+        Identifier of the AI Gateway that never changes and is never reused, even after the gateway is deleted. Accepted in place of the gateway ID in any gateway path.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="isDefault")
     def is_default(self) -> pulumi.Output[_builtins.bool]:
         ...
@@ -1070,6 +1128,14 @@ class AiGateway(pulumi.CustomResource):
     @_builtins.property
     @pulumi.getter(name="modifiedAt")
     def modified_at(self) -> pulumi.Output[_builtins.str]:
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="multiproviderEnabled")
+    def multiprovider_enabled(self) -> pulumi.Output[_builtins.bool]:
+        """
+        Lets requests to a model use every provider that serves it. When off, a model uses only the providers it launched with, so a provider added later receives none of its traffic. A request that names providers (the cf-aig-allowed-providers header or routing.allowedProviders) can still use any of them. Model aliases (custom/) are not restricted.
+        """
         ...
     
     @_builtins.property

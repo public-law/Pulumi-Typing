@@ -166,6 +166,7 @@ class WorkersKvNamespace(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `Workers KV Storage Metadata Read`
         - `Workers KV Storage Read`
         - `Workers KV Storage Write`
 
@@ -205,6 +206,7 @@ class WorkersKvNamespace(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `Workers KV Storage Metadata Read`
         - `Workers KV Storage Read`
         - `Workers KV Storage Write`
 

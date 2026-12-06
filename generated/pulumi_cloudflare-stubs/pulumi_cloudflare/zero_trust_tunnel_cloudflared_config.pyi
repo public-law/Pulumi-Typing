@@ -179,6 +179,9 @@ class ZeroTrustTunnelCloudflaredConfig(pulumi.CustomResource):
         - `Cloudflare One Connectors Write`
         - `Cloudflare Tunnel Read`
         - `Cloudflare Tunnel Write`
+        - `Connectivity Directory Admin`
+        - `Connectivity Directory Bind`
+        - `Connectivity Directory Read`
 
         ## Example Usage
 
@@ -268,6 +271,9 @@ class ZeroTrustTunnelCloudflaredConfig(pulumi.CustomResource):
         - `Cloudflare One Connectors Write`
         - `Cloudflare Tunnel Read`
         - `Cloudflare Tunnel Write`
+        - `Connectivity Directory Admin`
+        - `Connectivity Directory Bind`
+        - `Connectivity Directory Read`
 
         ## Example Usage
 
@@ -377,7 +383,7 @@ class ZeroTrustTunnelCloudflaredConfig(pulumi.CustomResource):
     
     @_builtins.property
     @pulumi.getter
-    def config(self) -> pulumi.Output[outputs.ZeroTrustTunnelCloudflaredConfigConfig]:
+    def config(self) -> pulumi.Output[Optional[outputs.ZeroTrustTunnelCloudflaredConfigConfig]]:
         """
         The tunnel configuration and ingress rules.
         """

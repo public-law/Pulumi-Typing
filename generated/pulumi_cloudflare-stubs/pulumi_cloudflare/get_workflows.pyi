@@ -62,6 +62,15 @@ def get_workflows(account_id: Optional[_builtins.str] = ..., max_items: Optional
     """
     Accepted Permissions
 
+    - `Granular Workers Scripts Read`
+    - `Individual Workers Admin`
+    - `Individual Workers Content Read-Only`
+    - `Individual Workers Editor`
+    - `Individual Workers Metadata Read-Only`
+    - `Workers Admin`
+    - `Workers Content Read-Only`
+    - `Workers Editor`
+    - `Workers Metadata Read-Only`
     - `Workers Scripts Read`
     - `Workers Scripts Write`
     - `Workers Tail Read`
@@ -86,6 +95,15 @@ def get_workflows_output(account_id: pulumi.Input[Optional[Optional[_builtins.st
     """
     Accepted Permissions
 
+    - `Granular Workers Scripts Read`
+    - `Individual Workers Admin`
+    - `Individual Workers Content Read-Only`
+    - `Individual Workers Editor`
+    - `Individual Workers Metadata Read-Only`
+    - `Workers Admin`
+    - `Workers Content Read-Only`
+    - `Workers Editor`
+    - `Workers Metadata Read-Only`
     - `Workers Scripts Read`
     - `Workers Scripts Write`
     - `Workers Tail Read`

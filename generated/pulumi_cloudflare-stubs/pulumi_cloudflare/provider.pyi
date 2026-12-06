@@ -14,7 +14,7 @@ else:
 __all__ = ['ProviderArgs', 'Provider']
 @pulumi.input_type
 class ProviderArgs:
-    def __init__(__self__, *, api_key: pulumi.Input[Optional[_builtins.str]] = ..., api_token: pulumi.Input[Optional[_builtins.str]] = ..., api_user_service_key: pulumi.Input[Optional[_builtins.str]] = ..., base_url: pulumi.Input[Optional[_builtins.str]] = ..., email: pulumi.Input[Optional[_builtins.str]] = ..., user_agent_operator_suffix: pulumi.Input[Optional[_builtins.str]] = ...) -> None:
+    def __init__(__self__, *, api_key: pulumi.Input[Optional[_builtins.str]] = ..., api_token: pulumi.Input[Optional[_builtins.str]] = ..., api_user_service_key: pulumi.Input[Optional[_builtins.str]] = ..., base_url: pulumi.Input[Optional[_builtins.str]] = ..., email: pulumi.Input[Optional[_builtins.str]] = ..., max_backoff: pulumi.Input[Optional[_builtins.int]] = ..., min_backoff: pulumi.Input[Optional[_builtins.int]] = ..., retries: pulumi.Input[Optional[_builtins.int]] = ..., rps: pulumi.Input[Optional[_builtins.int]] = ..., user_agent_operator_suffix: pulumi.Input[Optional[_builtins.str]] = ...) -> None:
         """
         The set of arguments for constructing a Provider resource.
 
@@ -23,6 +23,10 @@ class ProviderArgs:
         :param pulumi.Input[_builtins.str] api_user_service_key: A special Cloudflare API key good for a restricted set of endpoints. Alternatively, can be configured using the `CLOUDFLARE_API_USER_SERVICE_KEY` environment variable. Must provide only one of `api_key`, `api_token`, `api_user_service_key`.
         :param pulumi.Input[_builtins.str] base_url: Value to override the default HTTP client base URL. Alternatively, can be configured using the `base_url` environment variable.
         :param pulumi.Input[_builtins.str] email: A registered Cloudflare email address. Alternatively, can be configured using the `CLOUDFLARE_EMAIL` environment variable. Required when using `api_key`. Conflicts with `api_token`.
+        :param pulumi.Input[_builtins.int] max_backoff: Maximum retry delay in whole seconds. Defaults to 30. Must be at least min_backoff. A `Retry-After` or `Retry-After-Ms` header from the API takes precedence and is not capped. Alternatively, can be configured using the `CLOUDFLARE_V5_MAX_BACKOFF` environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+        :param pulumi.Input[_builtins.int] min_backoff: Initial retry delay in whole seconds. Defaults to 1. The delay doubles on each retry up to max_backoff, less up to a quarter of it as jitter. A `Retry-After` or `Retry-After-Ms` header from the API takes precedence. Set both min_backoff and max_backoff to 0 for immediate retries. Alternatively, can be configured using the `CLOUDFLARE_V5_MIN_BACKOFF` environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+        :param pulumi.Input[_builtins.int] retries: Maximum retries after the initial attempt (0 through 35) for connection errors and 408, 409, 429 and 5xx responses. Defaults to 4. Set to 0 to turn retries off. The upper bound prevents duration overflow in the current SDK's connection-error backoff. Alternatively, can be configured using the `CLOUDFLARE_V5_RETRIES` environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+        :param pulumi.Input[_builtins.int] rps: Requests per second, shared by every resource, data source and retry in this provider instance, with a burst of one. Defaults to 4, which matches the API limit of 1200 requests per 5 minutes per user. Set to 0 to turn pacing off. Alternatively, can be configured using the `CLOUDFLARE_V5_RPS` environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
         :param pulumi.Input[_builtins.str] user_agent_operator_suffix: A value appended to the HTTP User Agent sent with every API call, used to identify the tool making the request. Defaults to `pulumi/<version>`. Set it to a value of your own to identify your traffic differently, or to the empty string to remove the Pulumi identifier entirely. Alternatively, can be configured using the `CLOUDFLARE_USER_AGENT_OPERATOR_SUFFIX` environment variable.
         """
         ...
@@ -88,6 +92,54 @@ class ProviderArgs:
         ...
     
     @_builtins.property
+    @pulumi.getter(name="maxBackoff")
+    def max_backoff(self) -> pulumi.Input[Optional[_builtins.int]]:
+        """
+        Maximum retry delay in whole seconds. Defaults to 30. Must be at least min_backoff. A `Retry-After` or `Retry-After-Ms` header from the API takes precedence and is not capped. Alternatively, can be configured using the `CLOUDFLARE_V5_MAX_BACKOFF` environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+        """
+        ...
+    
+    @max_backoff.setter
+    def max_backoff(self, value: pulumi.Input[Optional[_builtins.int]]): # -> None:
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="minBackoff")
+    def min_backoff(self) -> pulumi.Input[Optional[_builtins.int]]:
+        """
+        Initial retry delay in whole seconds. Defaults to 1. The delay doubles on each retry up to max_backoff, less up to a quarter of it as jitter. A `Retry-After` or `Retry-After-Ms` header from the API takes precedence. Set both min_backoff and max_backoff to 0 for immediate retries. Alternatively, can be configured using the `CLOUDFLARE_V5_MIN_BACKOFF` environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+        """
+        ...
+    
+    @min_backoff.setter
+    def min_backoff(self, value: pulumi.Input[Optional[_builtins.int]]): # -> None:
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def retries(self) -> pulumi.Input[Optional[_builtins.int]]:
+        """
+        Maximum retries after the initial attempt (0 through 35) for connection errors and 408, 409, 429 and 5xx responses. Defaults to 4. Set to 0 to turn retries off. The upper bound prevents duration overflow in the current SDK's connection-error backoff. Alternatively, can be configured using the `CLOUDFLARE_V5_RETRIES` environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+        """
+        ...
+    
+    @retries.setter
+    def retries(self, value: pulumi.Input[Optional[_builtins.int]]): # -> None:
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def rps(self) -> pulumi.Input[Optional[_builtins.int]]:
+        """
+        Requests per second, shared by every resource, data source and retry in this provider instance, with a burst of one. Defaults to 4, which matches the API limit of 1200 requests per 5 minutes per user. Set to 0 to turn pacing off. Alternatively, can be configured using the `CLOUDFLARE_V5_RPS` environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+        """
+        ...
+    
+    @rps.setter
+    def rps(self, value: pulumi.Input[Optional[_builtins.int]]): # -> None:
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="userAgentOperatorSuffix")
     def user_agent_operator_suffix(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
@@ -104,7 +156,7 @@ class ProviderArgs:
 @pulumi.type_token("pulumi:providers:cloudflare")
 class Provider(pulumi.ProviderResource):
     @overload
-    def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., api_key: pulumi.Input[Optional[_builtins.str]] = ..., api_token: pulumi.Input[Optional[_builtins.str]] = ..., api_user_service_key: pulumi.Input[Optional[_builtins.str]] = ..., base_url: pulumi.Input[Optional[_builtins.str]] = ..., email: pulumi.Input[Optional[_builtins.str]] = ..., user_agent_operator_suffix: pulumi.Input[Optional[_builtins.str]] = ..., __props__=...) -> None:
+    def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., api_key: pulumi.Input[Optional[_builtins.str]] = ..., api_token: pulumi.Input[Optional[_builtins.str]] = ..., api_user_service_key: pulumi.Input[Optional[_builtins.str]] = ..., base_url: pulumi.Input[Optional[_builtins.str]] = ..., email: pulumi.Input[Optional[_builtins.str]] = ..., max_backoff: pulumi.Input[Optional[_builtins.int]] = ..., min_backoff: pulumi.Input[Optional[_builtins.int]] = ..., retries: pulumi.Input[Optional[_builtins.int]] = ..., rps: pulumi.Input[Optional[_builtins.int]] = ..., user_agent_operator_suffix: pulumi.Input[Optional[_builtins.str]] = ..., __props__=...) -> None:
         """
         The provider type for the cloudflare package. By default, resources use package-wide configuration
         settings, however an explicit `Provider` instance may be created and passed during resource
@@ -119,6 +171,10 @@ class Provider(pulumi.ProviderResource):
         :param pulumi.Input[_builtins.str] api_user_service_key: A special Cloudflare API key good for a restricted set of endpoints. Alternatively, can be configured using the `CLOUDFLARE_API_USER_SERVICE_KEY` environment variable. Must provide only one of `api_key`, `api_token`, `api_user_service_key`.
         :param pulumi.Input[_builtins.str] base_url: Value to override the default HTTP client base URL. Alternatively, can be configured using the `base_url` environment variable.
         :param pulumi.Input[_builtins.str] email: A registered Cloudflare email address. Alternatively, can be configured using the `CLOUDFLARE_EMAIL` environment variable. Required when using `api_key`. Conflicts with `api_token`.
+        :param pulumi.Input[_builtins.int] max_backoff: Maximum retry delay in whole seconds. Defaults to 30. Must be at least min_backoff. A `Retry-After` or `Retry-After-Ms` header from the API takes precedence and is not capped. Alternatively, can be configured using the `CLOUDFLARE_V5_MAX_BACKOFF` environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+        :param pulumi.Input[_builtins.int] min_backoff: Initial retry delay in whole seconds. Defaults to 1. The delay doubles on each retry up to max_backoff, less up to a quarter of it as jitter. A `Retry-After` or `Retry-After-Ms` header from the API takes precedence. Set both min_backoff and max_backoff to 0 for immediate retries. Alternatively, can be configured using the `CLOUDFLARE_V5_MIN_BACKOFF` environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+        :param pulumi.Input[_builtins.int] retries: Maximum retries after the initial attempt (0 through 35) for connection errors and 408, 409, 429 and 5xx responses. Defaults to 4. Set to 0 to turn retries off. The upper bound prevents duration overflow in the current SDK's connection-error backoff. Alternatively, can be configured using the `CLOUDFLARE_V5_RETRIES` environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+        :param pulumi.Input[_builtins.int] rps: Requests per second, shared by every resource, data source and retry in this provider instance, with a burst of one. Defaults to 4, which matches the API limit of 1200 requests per 5 minutes per user. Set to 0 to turn pacing off. Alternatively, can be configured using the `CLOUDFLARE_V5_RPS` environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
         :param pulumi.Input[_builtins.str] user_agent_operator_suffix: A value appended to the HTTP User Agent sent with every API call, used to identify the tool making the request. Defaults to `pulumi/<version>`. Set it to a value of your own to identify your traffic differently, or to the empty string to remove the Pulumi identifier entirely. Alternatively, can be configured using the `CLOUDFLARE_USER_AGENT_OPERATOR_SUFFIX` environment variable.
         """
         ...

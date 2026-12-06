@@ -55,6 +55,15 @@ class AwaitableGetZeroTrustAccessTagsResult(GetZeroTrustAccessTagsResult):
 
 def get_zero_trust_access_tags(account_id: Optional[_builtins.str] = ..., max_items: Optional[_builtins.int] = ..., opts: Optional[pulumi.InvokeOptions] = ...) -> AwaitableGetZeroTrustAccessTagsResult:
     """
+    Accepted Permissions
+
+    - `Access: Apps and Policies Read`
+    - `Access: Apps and Policies Write`
+    - `Access: Tags Read`
+    - `Access: Tags Write`
+    - `Zero Trust Read`
+    - `Zero Trust Write`
+
     ## Example Usage
 
     ```python
@@ -72,6 +81,15 @@ def get_zero_trust_access_tags(account_id: Optional[_builtins.str] = ..., max_it
 
 def get_zero_trust_access_tags_output(account_id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., max_items: pulumi.Input[Optional[Optional[_builtins.int]]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetZeroTrustAccessTagsResult]:
     """
+    Accepted Permissions
+
+    - `Access: Apps and Policies Read`
+    - `Access: Apps and Policies Write`
+    - `Access: Tags Read`
+    - `Access: Tags Write`
+    - `Zero Trust Read`
+    - `Zero Trust Write`
+
     ## Example Usage
 
     ```python

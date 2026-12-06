@@ -91,7 +91,14 @@ class AwaitableGetAiSearchInstancesResult(GetAiSearchInstancesResult):
 
 def get_ai_search_instances(account_id: Optional[_builtins.str] = ..., hostname: Optional[_builtins.str] = ..., max_items: Optional[_builtins.int] = ..., namespace: Optional[_builtins.str] = ..., order_by: Optional[_builtins.str] = ..., order_by_direction: Optional[_builtins.str] = ..., search: Optional[_builtins.str] = ..., opts: Optional[pulumi.InvokeOptions] = ...) -> AwaitableGetAiSearchInstancesResult:
     """
-    Use this data source to access information about an existing resource.
+    Accepted Permissions
+
+    - `AI Search Metadata Read`
+    - `AI Search Read`
+    - `AI Search Write`
+    - `Auto Rag Read`
+    - `Auto Rag Write`
+
 
     :param _builtins.str hostname: Return only instances with this exact Search for Agents hostname (case-insensitive).
     :param _builtins.int max_items: Max items to fetch, default: 1000
@@ -105,7 +112,14 @@ def get_ai_search_instances(account_id: Optional[_builtins.str] = ..., hostname:
 
 def get_ai_search_instances_output(account_id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., hostname: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., max_items: pulumi.Input[Optional[Optional[_builtins.int]]] = ..., namespace: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., order_by: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., order_by_direction: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., search: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetAiSearchInstancesResult]:
     """
-    Use this data source to access information about an existing resource.
+    Accepted Permissions
+
+    - `AI Search Metadata Read`
+    - `AI Search Read`
+    - `AI Search Write`
+    - `Auto Rag Read`
+    - `Auto Rag Write`
+
 
     :param _builtins.str hostname: Return only instances with this exact Search for Agents hostname (case-insensitive).
     :param _builtins.int max_items: Max items to fetch, default: 1000

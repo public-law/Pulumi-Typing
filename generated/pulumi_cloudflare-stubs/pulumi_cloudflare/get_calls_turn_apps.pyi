@@ -59,6 +59,9 @@ def get_calls_turn_apps(account_id: Optional[_builtins.str] = ..., max_items: Op
 
     - `Calls Read`
     - `Calls Write`
+    - `Realtime`
+    - `Realtime Admin`
+    - `Realtime Read`
 
     ## Example Usage
 
@@ -81,6 +84,9 @@ def get_calls_turn_apps_output(account_id: pulumi.Input[Optional[Optional[_built
 
     - `Calls Read`
     - `Calls Write`
+    - `Realtime`
+    - `Realtime Admin`
+    - `Realtime Read`
 
     ## Example Usage
 

@@ -178,6 +178,11 @@ class TeamsProxyEndpoint(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., ips: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = ..., kind: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., __props__=...) -> None:
         """
+        Accepted Permissions
+
+        - `Zero Trust Read`
+        - `Zero Trust Write`
+
         ## Example Usage
 
         ```python
@@ -210,6 +215,11 @@ class TeamsProxyEndpoint(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, args: TeamsProxyEndpointArgs, opts: Optional[pulumi.ResourceOptions] = ...) -> None:
         """
+        Accepted Permissions
+
+        - `Zero Trust Read`
+        - `Zero Trust Write`
+
         ## Example Usage
 
         ```python

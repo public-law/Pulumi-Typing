@@ -17,7 +17,7 @@ class GetZeroTrustDeviceSettingsResult:
     """
     A collection of values returned by getZeroTrustDeviceSettings.
     """
-    def __init__(__self__, account_id=..., disable_for_time=..., external_emergency_signal_enabled=..., external_emergency_signal_fingerprint=..., external_emergency_signal_interval=..., external_emergency_signal_url=..., gateway_proxy_enabled=..., gateway_udp_proxy_enabled=..., root_certificate_installation_enabled=..., use_zt_virtual_ip=...) -> None:
+    def __init__(__self__, account_id=..., disable_for_time=..., external_emergency_signal_enabled=..., external_emergency_signal_fingerprint=..., external_emergency_signal_interval=..., external_emergency_signal_url=..., gateway_proxy_enabled=..., gateway_udp_proxy_enabled=..., id=..., root_certificate_installation_enabled=..., use_zt_virtual_ip=...) -> None:
         ...
     
     @_builtins.property
@@ -78,6 +78,14 @@ class GetZeroTrustDeviceSettingsResult:
     def gateway_udp_proxy_enabled(self) -> _builtins.bool:
         """
         Enable gateway proxy filtering on UDP.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def id(self) -> _builtins.str:
+        """
+        The ID of this resource.
         """
         ...
     

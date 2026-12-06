@@ -277,6 +277,9 @@ class R2CustomDomain(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `AI Search Index Engine`
+        - `Auto Rag Write Run Engine`
+        - `Workers R2 Storage Metadata Read`
         - `Workers R2 Storage Read`
         - `Workers R2 Storage Write`
 
@@ -298,7 +301,17 @@ class R2CustomDomain(pulumi.CustomResource):
 
         ## Import
 
-        > This resource does not currently support `pulumi import`.
+        Import a domain on a bucket in the default jurisdiction
+
+        ```sh
+        $ pulumi import cloudflare:index/r2CustomDomain:R2CustomDomain example '<account_id>/<bucket_name>/<domain>'
+        ```
+
+        Import a domain on a bucket in another jurisdiction, such as eu or fedramp
+
+        ```sh
+        $ pulumi import cloudflare:index/r2CustomDomain:R2CustomDomain example '<account_id>/<bucket_name>/<domain>/<jurisdiction>'
+        ```
 
 
         :param str resource_name: The name of the resource.
@@ -320,6 +333,9 @@ class R2CustomDomain(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `AI Search Index Engine`
+        - `Auto Rag Write Run Engine`
+        - `Workers R2 Storage Metadata Read`
         - `Workers R2 Storage Read`
         - `Workers R2 Storage Write`
 
@@ -341,7 +357,17 @@ class R2CustomDomain(pulumi.CustomResource):
 
         ## Import
 
-        > This resource does not currently support `pulumi import`.
+        Import a domain on a bucket in the default jurisdiction
+
+        ```sh
+        $ pulumi import cloudflare:index/r2CustomDomain:R2CustomDomain example '<account_id>/<bucket_name>/<domain>'
+        ```
+
+        Import a domain on a bucket in another jurisdiction, such as eu or fedramp
+
+        ```sh
+        $ pulumi import cloudflare:index/r2CustomDomain:R2CustomDomain example '<account_id>/<bucket_name>/<domain>/<jurisdiction>'
+        ```
 
 
         :param str resource_name: The name of the resource.

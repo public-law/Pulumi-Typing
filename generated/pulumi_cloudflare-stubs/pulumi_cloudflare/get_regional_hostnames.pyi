@@ -57,6 +57,8 @@ def get_regional_hostnames(max_items: Optional[_builtins.int] = ..., zone_id: Op
     """
     Accepted Permissions
 
+    - `DLS: Read`
+    - `DLS: Write`
     - `DNS Read`
     - `DNS Write`
 
@@ -79,6 +81,8 @@ def get_regional_hostnames_output(max_items: pulumi.Input[Optional[Optional[_bui
     """
     Accepted Permissions
 
+    - `DLS: Read`
+    - `DLS: Write`
     - `DNS Read`
     - `DNS Write`
 

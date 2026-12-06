@@ -18,7 +18,7 @@ class GetQueueConsumerResult:
     """
     A collection of values returned by getQueueConsumer.
     """
-    def __init__(__self__, account_id=..., consumer_id=..., created_on=..., dead_letter_queue=..., queue_id=..., queue_name=..., script_name=..., settings=..., type=...) -> None:
+    def __init__(__self__, account_id=..., consumer_id=..., created_on=..., dead_letter_queue=..., id=..., queue_id=..., queue_name=..., script_name=..., settings=..., type=...) -> None:
         ...
     
     @_builtins.property
@@ -47,6 +47,14 @@ class GetQueueConsumerResult:
     def dead_letter_queue(self) -> _builtins.str:
         """
         Name of the dead letter queue, or empty string if not configured
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter
+    def id(self) -> _builtins.str:
+        """
+        A Resource identifier.
         """
         ...
     
@@ -92,12 +100,17 @@ class AwaitableGetQueueConsumerResult(GetQueueConsumerResult):
     
 
 
-def get_queue_consumer(account_id: Optional[_builtins.str] = ..., queue_id: Optional[_builtins.str] = ..., opts: Optional[pulumi.InvokeOptions] = ...) -> AwaitableGetQueueConsumerResult:
+def get_queue_consumer(account_id: Optional[_builtins.str] = ..., consumer_id: Optional[_builtins.str] = ..., queue_id: Optional[_builtins.str] = ..., opts: Optional[pulumi.InvokeOptions] = ...) -> AwaitableGetQueueConsumerResult:
     """
     Accepted Permissions
 
+    - `Queues Metadata Read`
     - `Queues Read`
     - `Queues Write`
+    - `Workers Admin`
+    - `Workers Content Read-Only`
+    - `Workers Editor`
+    - `Workers Metadata Read-Only`
     - `Workers Scripts Read`
     - `Workers Scripts Write`
 
@@ -114,16 +127,22 @@ def get_queue_consumer(account_id: Optional[_builtins.str] = ..., queue_id: Opti
 
 
     :param _builtins.str account_id: A Resource identifier.
+    :param _builtins.str consumer_id: A Resource identifier.
     :param _builtins.str queue_id: A Resource identifier.
     """
     ...
 
-def get_queue_consumer_output(account_id: pulumi.Input[Optional[_builtins.str]] = ..., queue_id: pulumi.Input[Optional[_builtins.str]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetQueueConsumerResult]:
+def get_queue_consumer_output(account_id: pulumi.Input[Optional[_builtins.str]] = ..., consumer_id: pulumi.Input[Optional[_builtins.str]] = ..., queue_id: pulumi.Input[Optional[_builtins.str]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetQueueConsumerResult]:
     """
     Accepted Permissions
 
+    - `Queues Metadata Read`
     - `Queues Read`
     - `Queues Write`
+    - `Workers Admin`
+    - `Workers Content Read-Only`
+    - `Workers Editor`
+    - `Workers Metadata Read-Only`
     - `Workers Scripts Read`
     - `Workers Scripts Write`
 
@@ -140,6 +159,7 @@ def get_queue_consumer_output(account_id: pulumi.Input[Optional[_builtins.str]] 
 
 
     :param _builtins.str account_id: A Resource identifier.
+    :param _builtins.str consumer_id: A Resource identifier.
     :param _builtins.str queue_id: A Resource identifier.
     """
     ...

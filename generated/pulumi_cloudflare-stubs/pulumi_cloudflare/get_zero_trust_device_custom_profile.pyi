@@ -19,7 +19,7 @@ class GetZeroTrustDeviceCustomProfileResult:
     """
     A collection of values returned by getZeroTrustDeviceCustomProfile.
     """
-    def __init__(__self__, account_id=..., allow_mode_switch=..., allow_updates=..., allowed_to_leave=..., auto_connect=..., browser_extension_config=..., captive_portal=..., default=..., description=..., disable_auto_fallback=..., dns_search_suffixes=..., enable_device_credential_authentication=..., enabled=..., exclude_office_ips=..., excludes=..., fallback_domains=..., filter=..., gateway_unique_id=..., id=..., includes=..., lan_allow_minutes=..., lan_allow_subnet_size=..., match=..., name=..., policy_id=..., precedence=..., profile_type=..., register_interface_ip_with_dns=..., sccm_vpn_boundary_support=..., service_mode_v2=..., support_url=..., switch_locked=..., target_tests=..., tunnel_protocol=..., uninstall_protection=..., virtual_networks=...) -> None:
+    def __init__(__self__, account_id=..., allow_mode_switch=..., allow_updates=..., allowed_to_leave=..., auto_connect=..., browser_extension_config=..., captive_portal=..., default=..., description=..., disable_auto_fallback=..., dns_search_suffixes=..., enable_device_credential_authentication=..., enable_netbt=..., enabled=..., exclude_office_ips=..., excludes=..., fallback_domains=..., filter=..., gateway_unique_id=..., id=..., includes=..., lan_allow_minutes=..., lan_allow_subnet_size=..., match=..., name=..., policy_id=..., precedence=..., profile_type=..., register_interface_ip_with_dns=..., sccm_vpn_boundary_support=..., service_mode_v2=..., support_url=..., switch_locked=..., target_tests=..., tunnel_protocol=..., uninstall_protection=..., virtual_networks=...) -> None:
         ...
     
     @_builtins.property
@@ -87,7 +87,7 @@ class GetZeroTrustDeviceCustomProfileResult:
     @pulumi.getter
     def description(self) -> _builtins.str:
         """
-        A description of the policy.
+        A description of the profile.
         """
         ...
     
@@ -112,6 +112,14 @@ class GetZeroTrustDeviceCustomProfileResult:
     def enable_device_credential_authentication(self) -> _builtins.bool:
         """
         Determines whether the WARP client can silently reauthenticate the user with device credentials (Microsoft Entra) instead of prompting for browser-based reauthentication.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="enableNetbt")
+    def enable_netbt(self) -> _builtins.bool:
+        """
+        Determines whether NetBIOS over TCP/IP (NetBT) is enabled on the WARP tunnel interface. (Windows only). NetBT is disabled by default for security reasons.
         """
         ...
     
@@ -219,7 +227,7 @@ class GetZeroTrustDeviceCustomProfileResult:
     @pulumi.getter(name="profileType")
     def profile_type(self) -> _builtins.str:
         """
-        The client type to which the device settings profile applies. This field is set when the profile is created and cannot be changed.
+        The client type to which the device settings profile applies. This field is set when the profile is created, cannot be changed, and is ignored on updates.
         Available values: "warp", "browser_extension".
         """
         ...
@@ -301,6 +309,11 @@ class AwaitableGetZeroTrustDeviceCustomProfileResult(GetZeroTrustDeviceCustomPro
 
 def get_zero_trust_device_custom_profile(account_id: Optional[_builtins.str] = ..., filter: Optional[Union[GetZeroTrustDeviceCustomProfileFilterArgs, GetZeroTrustDeviceCustomProfileFilterArgsDict, outputs.GetZeroTrustDeviceCustomProfileFilterResult]] = ..., policy_id: Optional[_builtins.str] = ..., opts: Optional[pulumi.InvokeOptions] = ...) -> AwaitableGetZeroTrustDeviceCustomProfileResult:
     """
+    Accepted Permissions
+
+    - `Zero Trust Read`
+    - `Zero Trust Write`
+
     ## Example Usage
 
     ```python
@@ -315,6 +328,11 @@ def get_zero_trust_device_custom_profile(account_id: Optional[_builtins.str] = .
 
 def get_zero_trust_device_custom_profile_output(account_id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., filter: pulumi.Input[Optional[Optional[Union[GetZeroTrustDeviceCustomProfileFilterArgs, GetZeroTrustDeviceCustomProfileFilterArgsDict, outputs.GetZeroTrustDeviceCustomProfileFilterResult]]]] = ..., policy_id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetZeroTrustDeviceCustomProfileResult]:
     """
+    Accepted Permissions
+
+    - `Zero Trust Read`
+    - `Zero Trust Write`
+
     ## Example Usage
 
     ```python

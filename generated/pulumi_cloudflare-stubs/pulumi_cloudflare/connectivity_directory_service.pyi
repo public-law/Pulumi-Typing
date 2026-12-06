@@ -262,6 +262,12 @@ class ConnectivityDirectoryService(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., app_protocol: pulumi.Input[Optional[_builtins.str]] = ..., host: pulumi.Input[Optional[Union[ConnectivityDirectoryServiceHostArgs, ConnectivityDirectoryServiceHostArgsDict, outputs.ConnectivityDirectoryServiceHost]]] = ..., http_port: pulumi.Input[Optional[_builtins.int]] = ..., https_port: pulumi.Input[Optional[_builtins.int]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., tcp_port: pulumi.Input[Optional[_builtins.int]] = ..., tls_settings: pulumi.Input[Optional[Union[ConnectivityDirectoryServiceTlsSettingsArgs, ConnectivityDirectoryServiceTlsSettingsArgsDict, outputs.ConnectivityDirectoryServiceTlsSettings]]] = ..., type: pulumi.Input[Optional[_builtins.str]] = ..., __props__=...) -> None:
         """
+        Accepted Permissions
+
+        - `Connectivity Directory Admin`
+        - `Connectivity Directory Bind`
+        - `Connectivity Directory Read`
+
         ## Example Usage
 
         ```python
@@ -306,6 +312,12 @@ class ConnectivityDirectoryService(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, args: ConnectivityDirectoryServiceArgs, opts: Optional[pulumi.ResourceOptions] = ...) -> None:
         """
+        Accepted Permissions
+
+        - `Connectivity Directory Admin`
+        - `Connectivity Directory Bind`
+        - `Connectivity Directory Read`
+
         ## Example Usage
 
         ```python

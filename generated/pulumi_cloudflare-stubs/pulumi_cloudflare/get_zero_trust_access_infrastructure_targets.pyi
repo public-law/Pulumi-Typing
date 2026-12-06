@@ -219,6 +219,11 @@ class AwaitableGetZeroTrustAccessInfrastructureTargetsResult(GetZeroTrustAccessI
 
 def get_zero_trust_access_infrastructure_targets(account_id: Optional[_builtins.str] = ..., created_after: Optional[_builtins.str] = ..., created_before: Optional[_builtins.str] = ..., direction: Optional[_builtins.str] = ..., hostname: Optional[_builtins.str] = ..., hostname_contains: Optional[_builtins.str] = ..., ip_like: Optional[_builtins.str] = ..., ip_v4: Optional[_builtins.str] = ..., ip_v6: Optional[_builtins.str] = ..., ips: Optional[Sequence[_builtins.str]] = ..., ipv4_end: Optional[_builtins.str] = ..., ipv4_start: Optional[_builtins.str] = ..., ipv6_end: Optional[_builtins.str] = ..., ipv6_start: Optional[_builtins.str] = ..., max_items: Optional[_builtins.int] = ..., modified_after: Optional[_builtins.str] = ..., modified_before: Optional[_builtins.str] = ..., order: Optional[_builtins.str] = ..., tags: Optional[Sequence[_builtins.str]] = ..., target_ids: Optional[Sequence[_builtins.str]] = ..., virtual_network_id: Optional[_builtins.str] = ..., opts: Optional[pulumi.InvokeOptions] = ...) -> AwaitableGetZeroTrustAccessInfrastructureTargetsResult:
     """
+    Accepted Permissions
+
+    - `Zero Trust Read`
+    - `Zero Trust Write`
+
     ## Example Usage
 
     ```python
@@ -286,6 +291,11 @@ def get_zero_trust_access_infrastructure_targets(account_id: Optional[_builtins.
 
 def get_zero_trust_access_infrastructure_targets_output(account_id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., created_after: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., created_before: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., direction: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., hostname: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., hostname_contains: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., ip_like: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., ip_v4: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., ip_v6: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., ips: pulumi.Input[Optional[Optional[Sequence[_builtins.str]]]] = ..., ipv4_end: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., ipv4_start: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., ipv6_end: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., ipv6_start: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., max_items: pulumi.Input[Optional[Optional[_builtins.int]]] = ..., modified_after: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., modified_before: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., order: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., tags: pulumi.Input[Optional[Optional[Sequence[_builtins.str]]]] = ..., target_ids: pulumi.Input[Optional[Optional[Sequence[_builtins.str]]]] = ..., virtual_network_id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetZeroTrustAccessInfrastructureTargetsResult]:
     """
+    Accepted Permissions
+
+    - `Zero Trust Read`
+    - `Zero Trust Write`
+
     ## Example Usage
 
     ```python

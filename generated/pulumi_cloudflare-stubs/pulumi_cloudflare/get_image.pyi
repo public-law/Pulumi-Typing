@@ -104,6 +104,7 @@ def get_image(account_id: Optional[_builtins.str] = ..., image_id: Optional[_bui
     """
     Accepted Permissions
 
+    - `Images Metadata Read`
     - `Images Read`
     - `Images Write`
 
@@ -127,6 +128,7 @@ def get_image_output(account_id: pulumi.Input[Optional[Optional[_builtins.str]]]
     """
     Accepted Permissions
 
+    - `Images Metadata Read`
     - `Images Read`
     - `Images Write`
 

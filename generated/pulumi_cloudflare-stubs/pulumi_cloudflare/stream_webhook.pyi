@@ -119,6 +119,7 @@ class StreamWebhook(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `Stream Metadata Read`
         - `Stream Read`
         - `Stream Write`
 
@@ -150,6 +151,7 @@ class StreamWebhook(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `Stream Metadata Read`
         - `Stream Read`
         - `Stream Write`
 

@@ -119,6 +119,11 @@ class ZeroTrustGatewayLogging(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., redact_pii: pulumi.Input[Optional[_builtins.bool]] = ..., settings_by_rule_type: pulumi.Input[Optional[Union[ZeroTrustGatewayLoggingSettingsByRuleTypeArgs, ZeroTrustGatewayLoggingSettingsByRuleTypeArgsDict, outputs.ZeroTrustGatewayLoggingSettingsByRuleType]]] = ..., __props__=...) -> None:
         """
+        Accepted Permissions
+
+        - `Zero Trust Read`
+        - `Zero Trust Write`
+
         ## Example Usage
 
         ```python
@@ -162,6 +167,11 @@ class ZeroTrustGatewayLogging(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, args: ZeroTrustGatewayLoggingArgs, opts: Optional[pulumi.ResourceOptions] = ...) -> None:
         """
+        Accepted Permissions
+
+        - `Zero Trust Read`
+        - `Zero Trust Write`
+
         ## Example Usage
 
         ```python

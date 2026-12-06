@@ -357,6 +357,8 @@ from .get_secrets_store import *
 from .get_secrets_store_secret import *
 from .get_secrets_store_secrets import *
 from .get_secrets_stores import *
+from .get_security_insights_configuration import *
+from .get_security_txt import *
 from .get_share import *
 from .get_share_recipient import *
 from .get_share_recipients import *
@@ -406,6 +408,7 @@ from .get_vulnerability_scanner_credential_sets import *
 from .get_vulnerability_scanner_credentials import *
 from .get_vulnerability_scanner_target_environment import *
 from .get_vulnerability_scanner_target_environments import *
+from .get_waf_payload_logging_key import *
 from .get_waiting_room import *
 from .get_waiting_room_event import *
 from .get_waiting_room_events import *
@@ -675,6 +678,8 @@ from .schema_validation_schemas import *
 from .schema_validation_settings import *
 from .secrets_store import *
 from .secrets_store_secret import *
+from .security_insights_configuration import *
+from .security_txt import *
 from .share import *
 from .share_recipient import *
 from .share_resource import *
@@ -715,6 +720,7 @@ from .user_group_members import *
 from .vulnerability_scanner_credential import *
 from .vulnerability_scanner_credential_set import *
 from .vulnerability_scanner_target_environment import *
+from .waf_payload_logging_key import *
 from .waiting_room import *
 from .waiting_room_event import *
 from .waiting_room_rules import *

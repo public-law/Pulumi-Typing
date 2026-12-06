@@ -24,7 +24,10 @@ class WorkerVersionArgs:
         :param pulumi.Input[_builtins.str] worker_id: Identifier for the Worker, which can be ID or name.
         :param pulumi.Input['WorkerVersionAnnotationsArgs'] annotations: Metadata about the version.
         :param pulumi.Input['WorkerVersionAssetsArgs'] assets: Configuration for assets within a Worker.
-        :param pulumi.Input[Sequence[pulumi.Input['WorkerVersionBindingArgs']]] bindings: List of bindings attached to a Worker. You can find more about bindings on our docs: https://developers.cloudflare.com/workers/configuration/multipart-upload-metadata/#bindings.
+        :param pulumi.Input[Sequence[pulumi.Input['WorkerVersionBindingArgs']]] bindings: Bindings attached to the version, as an array of objects that
+               each name themselves. A create or patch request can send
+               `bindings` or `env`, and a read returns both. A request that
+               sends both fails with error 10021.
         :param pulumi.Input['WorkerVersionCacheOptionsArgs'] cache_options: Global CacheW configuration for the Worker. When caching is on,
                the platform provisions a `cloudflare.app` zone for the Worker.
                A `type: worker` entry in the `exports` map can override this
@@ -116,7 +119,10 @@ class WorkerVersionArgs:
     @pulumi.getter
     def bindings(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[WorkerVersionBindingArgs]]]]:
         """
-        List of bindings attached to a Worker. You can find more about bindings on our docs: https://developers.cloudflare.com/workers/configuration/multipart-upload-metadata/#bindings.
+        Bindings attached to the version, as an array of objects that
+        each name themselves. A create or patch request can send
+        `bindings` or `env`, and a read returns both. A request that
+        sends both fails with error 10021.
         """
         ...
     
@@ -328,7 +334,10 @@ class _WorkerVersionState:
         :param pulumi.Input['WorkerVersionAssetsArgs'] assets: Configuration for assets within a Worker.
         :param pulumi.Input[_builtins.str] author_email: Email of the user who created the version.
         :param pulumi.Input[_builtins.str] author_id: Identifier of the user who created the version.
-        :param pulumi.Input[Sequence[pulumi.Input['WorkerVersionBindingArgs']]] bindings: List of bindings attached to a Worker. You can find more about bindings on our docs: https://developers.cloudflare.com/workers/configuration/multipart-upload-metadata/#bindings.
+        :param pulumi.Input[Sequence[pulumi.Input['WorkerVersionBindingArgs']]] bindings: Bindings attached to the version, as an array of objects that
+               each name themselves. A create or patch request can send
+               `bindings` or `env`, and a read returns both. A request that
+               sends both fails with error 10021.
         :param pulumi.Input['WorkerVersionCacheOptionsArgs'] cache_options: Global CacheW configuration for the Worker. When caching is on,
                the platform provisions a `cloudflare.app` zone for the Worker.
                A `type: worker` entry in the `exports` map can override this
@@ -441,7 +450,10 @@ class _WorkerVersionState:
     @pulumi.getter
     def bindings(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[WorkerVersionBindingArgs]]]]:
         """
-        List of bindings attached to a Worker. You can find more about bindings on our docs: https://developers.cloudflare.com/workers/configuration/multipart-upload-metadata/#bindings.
+        Bindings attached to the version, as an array of objects that
+        each name themselves. A create or patch request can send
+        `bindings` or `env`, and a read returns both. A request that
+        sends both fails with error 10021.
         """
         ...
     
@@ -879,7 +891,10 @@ class WorkerVersion(pulumi.CustomResource):
         :param pulumi.Input[_builtins.str] account_id: Identifier.
         :param pulumi.Input[Union['WorkerVersionAnnotationsArgs', 'WorkerVersionAnnotationsArgsDict', 'outputs.WorkerVersionAnnotations']] annotations: Metadata about the version.
         :param pulumi.Input[Union['WorkerVersionAssetsArgs', 'WorkerVersionAssetsArgsDict', 'outputs.WorkerVersionAssets']] assets: Configuration for assets within a Worker.
-        :param pulumi.Input[Sequence[pulumi.Input[Union['WorkerVersionBindingArgs', 'WorkerVersionBindingArgsDict', 'outputs.WorkerVersionBinding']]]] bindings: List of bindings attached to a Worker. You can find more about bindings on our docs: https://developers.cloudflare.com/workers/configuration/multipart-upload-metadata/#bindings.
+        :param pulumi.Input[Sequence[pulumi.Input[Union['WorkerVersionBindingArgs', 'WorkerVersionBindingArgsDict', 'outputs.WorkerVersionBinding']]]] bindings: Bindings attached to the version, as an array of objects that
+               each name themselves. A create or patch request can send
+               `bindings` or `env`, and a read returns both. A request that
+               sends both fails with error 10021.
         :param pulumi.Input[Union['WorkerVersionCacheOptionsArgs', 'WorkerVersionCacheOptionsArgsDict', 'outputs.WorkerVersionCacheOptions']] cache_options: Global CacheW configuration for the Worker. When caching is on,
                the platform provisions a `cloudflare.app` zone for the Worker.
                A `type: worker` entry in the `exports` map can override this
@@ -1065,7 +1080,10 @@ class WorkerVersion(pulumi.CustomResource):
         :param pulumi.Input[Union['WorkerVersionAssetsArgs', 'WorkerVersionAssetsArgsDict', 'outputs.WorkerVersionAssets']] assets: Configuration for assets within a Worker.
         :param pulumi.Input[_builtins.str] author_email: Email of the user who created the version.
         :param pulumi.Input[_builtins.str] author_id: Identifier of the user who created the version.
-        :param pulumi.Input[Sequence[pulumi.Input[Union['WorkerVersionBindingArgs', 'WorkerVersionBindingArgsDict', 'outputs.WorkerVersionBinding']]]] bindings: List of bindings attached to a Worker. You can find more about bindings on our docs: https://developers.cloudflare.com/workers/configuration/multipart-upload-metadata/#bindings.
+        :param pulumi.Input[Sequence[pulumi.Input[Union['WorkerVersionBindingArgs', 'WorkerVersionBindingArgsDict', 'outputs.WorkerVersionBinding']]]] bindings: Bindings attached to the version, as an array of objects that
+               each name themselves. A create or patch request can send
+               `bindings` or `env`, and a read returns both. A request that
+               sends both fails with error 10021.
         :param pulumi.Input[Union['WorkerVersionCacheOptionsArgs', 'WorkerVersionCacheOptionsArgsDict', 'outputs.WorkerVersionCacheOptions']] cache_options: Global CacheW configuration for the Worker. When caching is on,
                the platform provisions a `cloudflare.app` zone for the Worker.
                A `type: worker` entry in the `exports` map can override this
@@ -1162,7 +1180,10 @@ class WorkerVersion(pulumi.CustomResource):
     @pulumi.getter
     def bindings(self) -> pulumi.Output[Optional[Sequence[outputs.WorkerVersionBinding]]]:
         """
-        List of bindings attached to a Worker. You can find more about bindings on our docs: https://developers.cloudflare.com/workers/configuration/multipart-upload-metadata/#bindings.
+        Bindings attached to the version, as an array of objects that
+        each name themselves. A create or patch request can send
+        `bindings` or `env`, and a read returns both. A request that
+        sends both fails with error 10021.
         """
         ...
     

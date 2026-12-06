@@ -81,6 +81,8 @@ def get_stream_caption_language(account_id: Optional[_builtins.str] = ..., ident
     """
     Accepted Permissions
 
+    - `AI Search Index Engine`
+    - `Stream Metadata Read`
     - `Stream Read`
     - `Stream Write`
 
@@ -106,6 +108,8 @@ def get_stream_caption_language_output(account_id: pulumi.Input[Optional[_builti
     """
     Accepted Permissions
 
+    - `AI Search Index Engine`
+    - `Stream Metadata Read`
     - `Stream Read`
     - `Stream Write`
 

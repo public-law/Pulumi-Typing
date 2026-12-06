@@ -186,6 +186,7 @@ def get_stream_live_input(account_id: Optional[_builtins.str] = ..., live_input_
     """
     Accepted Permissions
 
+    - `Stream Metadata Read`
     - `Stream Read`
     - `Stream Write`
 
@@ -209,6 +210,7 @@ def get_stream_live_input_output(account_id: pulumi.Input[Optional[_builtins.str
     """
     Accepted Permissions
 
+    - `Stream Metadata Read`
     - `Stream Read`
     - `Stream Write`
 

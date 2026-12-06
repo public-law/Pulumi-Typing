@@ -178,6 +178,8 @@ def get_streams(account_id: Optional[_builtins.str] = ..., after: Optional[_buil
     """
     Accepted Permissions
 
+    - `AI Search Index Engine`
+    - `Stream Metadata Read`
     - `Stream Read`
     - `Stream Write`
 
@@ -229,6 +231,8 @@ def get_streams_output(account_id: pulumi.Input[Optional[Optional[_builtins.str]
     """
     Accepted Permissions
 
+    - `AI Search Index Engine`
+    - `Stream Metadata Read`
     - `Stream Read`
     - `Stream Write`
 

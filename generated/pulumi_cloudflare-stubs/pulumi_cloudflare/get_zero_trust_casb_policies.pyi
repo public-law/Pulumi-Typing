@@ -54,6 +54,8 @@ def get_zero_trust_casb_policies(account_id: Optional[_builtins.str] = ..., max_
     """
     Accepted Permissions
 
+    - `CASB Read`
+    - `CASB Write`
     - `Zero Trust Read`
     - `Zero Trust Write`
 
@@ -75,6 +77,8 @@ def get_zero_trust_casb_policies_output(account_id: pulumi.Input[Optional[_built
     """
     Accepted Permissions
 
+    - `CASB Read`
+    - `CASB Write`
     - `Zero Trust Read`
     - `Zero Trust Write`
 

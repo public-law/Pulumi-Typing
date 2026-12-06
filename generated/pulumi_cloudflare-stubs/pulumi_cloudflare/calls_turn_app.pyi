@@ -173,6 +173,9 @@ class CallsTurnApp(pulumi.CustomResource):
 
         - `Calls Read`
         - `Calls Write`
+        - `Realtime`
+        - `Realtime Admin`
+        - `Realtime Read`
 
         ## Example Usage
 
@@ -207,6 +210,9 @@ class CallsTurnApp(pulumi.CustomResource):
 
         - `Calls Read`
         - `Calls Write`
+        - `Realtime`
+        - `Realtime Admin`
+        - `Realtime Read`
 
         ## Example Usage
 

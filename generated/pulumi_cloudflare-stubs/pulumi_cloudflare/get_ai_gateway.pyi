@@ -19,7 +19,7 @@ class GetAiGatewayResult:
     """
     A collection of values returned by getAiGateway.
     """
-    def __init__(__self__, account_id=..., authentication=..., byok_only=..., cache_invalidate_on_update=..., cache_ttl=..., collect_logs=..., created_at=..., dlp=..., fedramp_level=..., fedramp_mode=..., filter=..., guardrails=..., id=..., is_default=..., log_classification=..., log_management=..., log_management_strategy=..., logpush=..., logpush_public_key=..., modified_at=..., otels=..., rate_limiting_interval=..., rate_limiting_limit=..., rate_limiting_technique=..., retry_backoff=..., retry_delay=..., retry_max_attempts=..., spend_limits=..., store_id=..., stripe=..., workers_ai_billing_mode=..., zdr=...) -> None:
+    def __init__(__self__, account_id=..., authentication=..., byok_only=..., cache_invalidate_on_update=..., cache_ttl=..., collect_logs=..., created_at=..., dlp=..., fedramp_level=..., fedramp_mode=..., filter=..., guardrails=..., id=..., internal_id=..., is_default=..., log_classification=..., log_management=..., log_management_strategy=..., logpush=..., logpush_public_key=..., modified_at=..., multiprovider_enabled=..., otels=..., rate_limiting_interval=..., rate_limiting_limit=..., rate_limiting_technique=..., retry_backoff=..., retry_delay=..., retry_max_attempts=..., spend_limits=..., store_id=..., stripe=..., workers_ai_billing_mode=..., zdr=...) -> None:
         ...
     
     @_builtins.property
@@ -105,6 +105,14 @@ class GetAiGatewayResult:
         ...
     
     @_builtins.property
+    @pulumi.getter(name="internalId")
+    def internal_id(self) -> _builtins.str:
+        """
+        Identifier of the AI Gateway that never changes and is never reused, even after the gateway is deleted. Accepted in place of the gateway ID in any gateway path.
+        """
+        ...
+    
+    @_builtins.property
     @pulumi.getter(name="isDefault")
     def is_default(self) -> _builtins.bool:
         ...
@@ -140,6 +148,14 @@ class GetAiGatewayResult:
     @_builtins.property
     @pulumi.getter(name="modifiedAt")
     def modified_at(self) -> _builtins.str:
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="multiproviderEnabled")
+    def multiprovider_enabled(self) -> _builtins.bool:
+        """
+        Lets requests to a model use every provider that serves it. When off, a model uses only the providers it launched with, so a provider added later receives none of its traffic. A request that names providers (the cf-aig-allowed-providers header or routing.allowedProviders) can still use any of them. Model aliases (custom/) are not restricted.
+        """
         ...
     
     @_builtins.property
@@ -234,8 +250,11 @@ def get_ai_gateway(account_id: Optional[_builtins.str] = ..., filter: Optional[U
     """
     Accepted Permissions
 
+    - `AI Gateway Metadata Read`
     - `AI Gateway Read`
     - `AI Gateway Write`
+    - `AI Search Index Engine`
+    - `Auto Rag Write Run Engine`
 
     ## Example Usage
 
@@ -256,8 +275,11 @@ def get_ai_gateway_output(account_id: pulumi.Input[Optional[Optional[_builtins.s
     """
     Accepted Permissions
 
+    - `AI Gateway Metadata Read`
     - `AI Gateway Read`
     - `AI Gateway Write`
+    - `AI Search Index Engine`
+    - `Auto Rag Write Run Engine`
 
     ## Example Usage
 

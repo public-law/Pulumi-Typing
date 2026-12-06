@@ -264,6 +264,8 @@ class ZeroTrustCasbWebhook(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `CASB Read`
+        - `CASB Write`
         - `Zero Trust Read`
         - `Zero Trust Write`
 
@@ -311,6 +313,8 @@ class ZeroTrustCasbWebhook(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `CASB Read`
+        - `CASB Write`
         - `Zero Trust Read`
         - `Zero Trust Write`
 

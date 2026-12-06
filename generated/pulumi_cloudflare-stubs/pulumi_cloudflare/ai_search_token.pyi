@@ -172,6 +172,14 @@ class AiSearchToken(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., cf_api_id: pulumi.Input[Optional[_builtins.str]] = ..., cf_api_key: pulumi.Input[Optional[_builtins.str]] = ..., legacy: pulumi.Input[Optional[_builtins.bool]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., __props__=...) -> None:
         """
+        Accepted Permissions
+
+        - `AI Search Metadata Read`
+        - `AI Search Read`
+        - `AI Search Write`
+        - `Auto Rag Read`
+        - `Auto Rag Write`
+
         ## Import
 
         ```sh
@@ -187,6 +195,14 @@ class AiSearchToken(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, args: AiSearchTokenArgs, opts: Optional[pulumi.ResourceOptions] = ...) -> None:
         """
+        Accepted Permissions
+
+        - `AI Search Metadata Read`
+        - `AI Search Read`
+        - `AI Search Write`
+        - `Auto Rag Read`
+        - `Auto Rag Write`
+
         ## Import
 
         ```sh

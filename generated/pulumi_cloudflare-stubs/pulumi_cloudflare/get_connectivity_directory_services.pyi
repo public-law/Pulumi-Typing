@@ -63,6 +63,12 @@ class AwaitableGetConnectivityDirectoryServicesResult(GetConnectivityDirectorySe
 
 def get_connectivity_directory_services(account_id: Optional[_builtins.str] = ..., max_items: Optional[_builtins.int] = ..., type: Optional[_builtins.str] = ..., opts: Optional[pulumi.InvokeOptions] = ...) -> AwaitableGetConnectivityDirectoryServicesResult:
     """
+    Accepted Permissions
+
+    - `Connectivity Directory Admin`
+    - `Connectivity Directory Bind`
+    - `Connectivity Directory Read`
+
     ## Example Usage
 
     ```python
@@ -82,6 +88,12 @@ def get_connectivity_directory_services(account_id: Optional[_builtins.str] = ..
 
 def get_connectivity_directory_services_output(account_id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., max_items: pulumi.Input[Optional[Optional[_builtins.int]]] = ..., type: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetConnectivityDirectoryServicesResult]:
     """
+    Accepted Permissions
+
+    - `Connectivity Directory Admin`
+    - `Connectivity Directory Bind`
+    - `Connectivity Directory Read`
+
     ## Example Usage
 
     ```python

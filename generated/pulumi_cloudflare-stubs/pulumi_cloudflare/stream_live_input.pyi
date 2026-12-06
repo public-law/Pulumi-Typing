@@ -409,6 +409,7 @@ class StreamLiveInput(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `Stream Metadata Read`
         - `Stream Read`
         - `Stream Write`
 
@@ -460,6 +461,7 @@ class StreamLiveInput(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `Stream Metadata Read`
         - `Stream Read`
         - `Stream Write`
 

@@ -82,6 +82,9 @@ def get_calls_turn_app(account_id: Optional[_builtins.str] = ..., key_id: Option
 
     - `Calls Read`
     - `Calls Write`
+    - `Realtime`
+    - `Realtime Admin`
+    - `Realtime Read`
 
     ## Example Usage
 
@@ -105,6 +108,9 @@ def get_calls_turn_app_output(account_id: pulumi.Input[Optional[_builtins.str]] 
 
     - `Calls Read`
     - `Calls Write`
+    - `Realtime`
+    - `Realtime Admin`
+    - `Realtime Read`
 
     ## Example Usage
 

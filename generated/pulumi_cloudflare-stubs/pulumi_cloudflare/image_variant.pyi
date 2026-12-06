@@ -147,6 +147,7 @@ class ImageVariant(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `Images Metadata Read`
         - `Images Read`
         - `Images Write`
 
@@ -189,6 +190,7 @@ class ImageVariant(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `Images Metadata Read`
         - `Images Read`
         - `Images Write`
 

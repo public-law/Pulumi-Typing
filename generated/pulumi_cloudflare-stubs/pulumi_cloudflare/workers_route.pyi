@@ -119,6 +119,7 @@ class WorkersRoute(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `Workers Metadata Read-Only`
         - `Workers Routes Read`
         - `Workers Routes Write`
 
@@ -154,6 +155,7 @@ class WorkersRoute(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `Workers Metadata Read-Only`
         - `Workers Routes Read`
         - `Workers Routes Write`
 

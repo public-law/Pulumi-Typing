@@ -187,6 +187,11 @@ class ZeroTrustAccessInfrastructureTarget(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., hostname: pulumi.Input[Optional[_builtins.str]] = ..., ip: pulumi.Input[Optional[Union[ZeroTrustAccessInfrastructureTargetIpArgs, ZeroTrustAccessInfrastructureTargetIpArgsDict, outputs.ZeroTrustAccessInfrastructureTargetIp]]] = ..., tags: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = ..., __props__=...) -> None:
         """
+        Accepted Permissions
+
+        - `Zero Trust Read`
+        - `Zero Trust Write`
+
         ## Example Usage
 
         ```python
@@ -234,6 +239,11 @@ class ZeroTrustAccessInfrastructureTarget(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, args: ZeroTrustAccessInfrastructureTargetArgs, opts: Optional[pulumi.ResourceOptions] = ...) -> None:
         """
+        Accepted Permissions
+
+        - `Zero Trust Read`
+        - `Zero Trust Write`
+
         ## Example Usage
 
         ```python

@@ -57,6 +57,8 @@ def get_stream_audio_track(account_id: Optional[_builtins.str] = ..., identifier
     """
     Accepted Permissions
 
+    - `AI Search Index Engine`
+    - `Stream Metadata Read`
     - `Stream Read`
     - `Stream Write`
 
@@ -80,6 +82,8 @@ def get_stream_audio_track_output(account_id: pulumi.Input[Optional[_builtins.st
     """
     Accepted Permissions
 
+    - `AI Search Index Engine`
+    - `Stream Metadata Read`
     - `Stream Read`
     - `Stream Write`
 

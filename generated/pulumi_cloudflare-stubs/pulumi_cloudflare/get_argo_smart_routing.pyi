@@ -73,6 +73,12 @@ def get_argo_smart_routing(zone_id: Optional[_builtins.str] = ..., opts: Optiona
     """
     Accepted Permissions
 
+    - `Workers Admin`
+    - `Workers Content Read-Only`
+    - `Workers Editor`
+    - `Workers Metadata Read-Only`
+    - `Workers Routes Read`
+    - `Workers Routes Write`
     - `Zone Settings Read`
     - `Zone Settings Write`
 
@@ -94,6 +100,12 @@ def get_argo_smart_routing_output(zone_id: pulumi.Input[Optional[Optional[_built
     """
     Accepted Permissions
 
+    - `Workers Admin`
+    - `Workers Content Read-Only`
+    - `Workers Editor`
+    - `Workers Metadata Read-Only`
+    - `Workers Routes Read`
+    - `Workers Routes Write`
     - `Zone Settings Read`
     - `Zone Settings Write`
 

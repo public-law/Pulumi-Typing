@@ -74,6 +74,8 @@ def get_zero_trust_access_mtls_hostname_settings(account_id: Optional[_builtins.
 
     - `Access: Mutual TLS Certificates Read`
     - `Access: Mutual TLS Certificates Write`
+    - `Zero Trust Read`
+    - `Zero Trust Write`
 
     ## Example Usage
 
@@ -97,6 +99,8 @@ def get_zero_trust_access_mtls_hostname_settings_output(account_id: pulumi.Input
 
     - `Access: Mutual TLS Certificates Read`
     - `Access: Mutual TLS Certificates Write`
+    - `Zero Trust Read`
+    - `Zero Trust Write`
 
     ## Example Usage
 

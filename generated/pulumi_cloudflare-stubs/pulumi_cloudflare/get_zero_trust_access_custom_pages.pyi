@@ -59,6 +59,8 @@ def get_zero_trust_access_custom_pages(account_id: Optional[_builtins.str] = ...
 
     - `Access: Custom Pages Read`
     - `Access: Custom Pages Write`
+    - `Zero Trust Read`
+    - `Zero Trust Write`
 
     ## Example Usage
 
@@ -81,6 +83,8 @@ def get_zero_trust_access_custom_pages_output(account_id: pulumi.Input[Optional[
 
     - `Access: Custom Pages Read`
     - `Access: Custom Pages Write`
+    - `Zero Trust Read`
+    - `Zero Trust Write`
 
     ## Example Usage
 

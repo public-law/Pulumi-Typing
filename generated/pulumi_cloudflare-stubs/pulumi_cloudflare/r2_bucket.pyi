@@ -14,12 +14,13 @@ else:
 __all__ = ['R2BucketArgs', 'R2Bucket']
 @pulumi.input_type
 class R2BucketArgs:
-    def __init__(__self__, *, account_id: pulumi.Input[_builtins.str], name: pulumi.Input[_builtins.str], jurisdiction: pulumi.Input[Optional[_builtins.str]] = ..., location: pulumi.Input[Optional[_builtins.str]] = ..., storage_class: pulumi.Input[Optional[_builtins.str]] = ...) -> None:
+    def __init__(__self__, *, account_id: pulumi.Input[_builtins.str], name: pulumi.Input[_builtins.str], force_destroy: pulumi.Input[Optional[_builtins.bool]] = ..., jurisdiction: pulumi.Input[Optional[_builtins.str]] = ..., location: pulumi.Input[Optional[_builtins.str]] = ..., storage_class: pulumi.Input[Optional[_builtins.str]] = ...) -> None:
         """
         The set of arguments for constructing a R2Bucket resource.
 
         :param pulumi.Input[_builtins.str] account_id: Cloudflare account ID that owns the R2 resource.
         :param pulumi.Input[_builtins.str] name: Name of the bucket.
+        :param pulumi.Input[_builtins.bool] force_destroy: Whether destroying the bucket first deletes every object in it. Without it, destroying a bucket that still has objects fails. The objects are deleted permanently, by an R2 job that empties the bucket. The setting is read from state, so set it to `true` and apply before you destroy the bucket. A bucket with event notification rules can't be emptied. Objects protected by bucket lock rules can't be deleted, and in-progress multipart uploads aren't aborted, so a bucket that has any of these still can't be deleted. This setting exists only in Terraform and isn't sent to the Cloudflare API. Defaults to `false`.
         :param pulumi.Input[_builtins.str] jurisdiction: Jurisdiction where objects in this bucket are guaranteed to be stored.
                Available values: "default", "eu", "fedramp", "us".
         :param pulumi.Input[_builtins.str] location: Location of the bucket.
@@ -51,6 +52,18 @@ class R2BucketArgs:
     
     @name.setter
     def name(self, value: pulumi.Input[_builtins.str]): # -> None:
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="forceDestroy")
+    def force_destroy(self) -> pulumi.Input[Optional[_builtins.bool]]:
+        """
+        Whether destroying the bucket first deletes every object in it. Without it, destroying a bucket that still has objects fails. The objects are deleted permanently, by an R2 job that empties the bucket. The setting is read from state, so set it to `true` and apply before you destroy the bucket. A bucket with event notification rules can't be emptied. Objects protected by bucket lock rules can't be deleted, and in-progress multipart uploads aren't aborted, so a bucket that has any of these still can't be deleted. This setting exists only in Terraform and isn't sent to the Cloudflare API. Defaults to `false`.
+        """
+        ...
+    
+    @force_destroy.setter
+    def force_destroy(self, value: pulumi.Input[Optional[_builtins.bool]]): # -> None:
         ...
     
     @_builtins.property
@@ -96,12 +109,13 @@ class R2BucketArgs:
 
 @pulumi.input_type
 class _R2BucketState:
-    def __init__(__self__, *, account_id: pulumi.Input[Optional[_builtins.str]] = ..., creation_date: pulumi.Input[Optional[_builtins.str]] = ..., jurisdiction: pulumi.Input[Optional[_builtins.str]] = ..., location: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., storage_class: pulumi.Input[Optional[_builtins.str]] = ...) -> None:
+    def __init__(__self__, *, account_id: pulumi.Input[Optional[_builtins.str]] = ..., creation_date: pulumi.Input[Optional[_builtins.str]] = ..., force_destroy: pulumi.Input[Optional[_builtins.bool]] = ..., jurisdiction: pulumi.Input[Optional[_builtins.str]] = ..., location: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., storage_class: pulumi.Input[Optional[_builtins.str]] = ...) -> None:
         """
         Input properties used for looking up and filtering R2Bucket resources.
 
         :param pulumi.Input[_builtins.str] account_id: Cloudflare account ID that owns the R2 resource.
         :param pulumi.Input[_builtins.str] creation_date: Creation timestamp.
+        :param pulumi.Input[_builtins.bool] force_destroy: Whether destroying the bucket first deletes every object in it. Without it, destroying a bucket that still has objects fails. The objects are deleted permanently, by an R2 job that empties the bucket. The setting is read from state, so set it to `true` and apply before you destroy the bucket. A bucket with event notification rules can't be emptied. Objects protected by bucket lock rules can't be deleted, and in-progress multipart uploads aren't aborted, so a bucket that has any of these still can't be deleted. This setting exists only in Terraform and isn't sent to the Cloudflare API. Defaults to `false`.
         :param pulumi.Input[_builtins.str] jurisdiction: Jurisdiction where objects in this bucket are guaranteed to be stored.
                Available values: "default", "eu", "fedramp", "us".
         :param pulumi.Input[_builtins.str] location: Location of the bucket.
@@ -134,6 +148,18 @@ class _R2BucketState:
     
     @creation_date.setter
     def creation_date(self, value: pulumi.Input[Optional[_builtins.str]]): # -> None:
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="forceDestroy")
+    def force_destroy(self) -> pulumi.Input[Optional[_builtins.bool]]:
+        """
+        Whether destroying the bucket first deletes every object in it. Without it, destroying a bucket that still has objects fails. The objects are deleted permanently, by an R2 job that empties the bucket. The setting is read from state, so set it to `true` and apply before you destroy the bucket. A bucket with event notification rules can't be emptied. Objects protected by bucket lock rules can't be deleted, and in-progress multipart uploads aren't aborted, so a bucket that has any of these still can't be deleted. This setting exists only in Terraform and isn't sent to the Cloudflare API. Defaults to `false`.
+        """
+        ...
+    
+    @force_destroy.setter
+    def force_destroy(self, value: pulumi.Input[Optional[_builtins.bool]]): # -> None:
         ...
     
     @_builtins.property
@@ -192,10 +218,11 @@ class _R2BucketState:
 @pulumi.type_token("cloudflare:index/r2Bucket:R2Bucket")
 class R2Bucket(pulumi.CustomResource):
     @overload
-    def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., jurisdiction: pulumi.Input[Optional[_builtins.str]] = ..., location: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., storage_class: pulumi.Input[Optional[_builtins.str]] = ..., __props__=...) -> None:
+    def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., force_destroy: pulumi.Input[Optional[_builtins.bool]] = ..., jurisdiction: pulumi.Input[Optional[_builtins.str]] = ..., location: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., storage_class: pulumi.Input[Optional[_builtins.str]] = ..., __props__=...) -> None:
         """
         Accepted Permissions
 
+        - `Auto Rag Write Run Engine`
         - `Workers R2 Storage Write`
 
         ## Example Usage
@@ -221,6 +248,7 @@ class R2Bucket(pulumi.CustomResource):
         :param str resource_name: The name of the resource.
         :param pulumi.ResourceOptions opts: Options for the resource.
         :param pulumi.Input[_builtins.str] account_id: Cloudflare account ID that owns the R2 resource.
+        :param pulumi.Input[_builtins.bool] force_destroy: Whether destroying the bucket first deletes every object in it. Without it, destroying a bucket that still has objects fails. The objects are deleted permanently, by an R2 job that empties the bucket. The setting is read from state, so set it to `true` and apply before you destroy the bucket. A bucket with event notification rules can't be emptied. Objects protected by bucket lock rules can't be deleted, and in-progress multipart uploads aren't aborted, so a bucket that has any of these still can't be deleted. This setting exists only in Terraform and isn't sent to the Cloudflare API. Defaults to `false`.
         :param pulumi.Input[_builtins.str] jurisdiction: Jurisdiction where objects in this bucket are guaranteed to be stored.
                Available values: "default", "eu", "fedramp", "us".
         :param pulumi.Input[_builtins.str] location: Location of the bucket.
@@ -236,6 +264,7 @@ class R2Bucket(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `Auto Rag Write Run Engine`
         - `Workers R2 Storage Write`
 
         ## Example Usage
@@ -268,7 +297,7 @@ class R2Bucket(pulumi.CustomResource):
         ...
     
     @staticmethod
-    def get(resource_name: str, id: pulumi.Input[str], opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., creation_date: pulumi.Input[Optional[_builtins.str]] = ..., jurisdiction: pulumi.Input[Optional[_builtins.str]] = ..., location: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., storage_class: pulumi.Input[Optional[_builtins.str]] = ...) -> R2Bucket:
+    def get(resource_name: str, id: pulumi.Input[str], opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., creation_date: pulumi.Input[Optional[_builtins.str]] = ..., force_destroy: pulumi.Input[Optional[_builtins.bool]] = ..., jurisdiction: pulumi.Input[Optional[_builtins.str]] = ..., location: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., storage_class: pulumi.Input[Optional[_builtins.str]] = ...) -> R2Bucket:
         """
         Get an existing R2Bucket resource's state with the given name, id, and optional extra
         properties used to qualify the lookup.
@@ -278,6 +307,7 @@ class R2Bucket(pulumi.CustomResource):
         :param pulumi.ResourceOptions opts: Options for the resource.
         :param pulumi.Input[_builtins.str] account_id: Cloudflare account ID that owns the R2 resource.
         :param pulumi.Input[_builtins.str] creation_date: Creation timestamp.
+        :param pulumi.Input[_builtins.bool] force_destroy: Whether destroying the bucket first deletes every object in it. Without it, destroying a bucket that still has objects fails. The objects are deleted permanently, by an R2 job that empties the bucket. The setting is read from state, so set it to `true` and apply before you destroy the bucket. A bucket with event notification rules can't be emptied. Objects protected by bucket lock rules can't be deleted, and in-progress multipart uploads aren't aborted, so a bucket that has any of these still can't be deleted. This setting exists only in Terraform and isn't sent to the Cloudflare API. Defaults to `false`.
         :param pulumi.Input[_builtins.str] jurisdiction: Jurisdiction where objects in this bucket are guaranteed to be stored.
                Available values: "default", "eu", "fedramp", "us".
         :param pulumi.Input[_builtins.str] location: Location of the bucket.
@@ -289,7 +319,7 @@ class R2Bucket(pulumi.CustomResource):
         ...
     
     @staticmethod
-    def exists(id: pulumi.Input[str], opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., creation_date: pulumi.Input[Optional[_builtins.str]] = ..., jurisdiction: pulumi.Input[Optional[_builtins.str]] = ..., location: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., storage_class: pulumi.Input[Optional[_builtins.str]] = ...) -> pulumi.Output[bool]:
+    def exists(id: pulumi.Input[str], opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., creation_date: pulumi.Input[Optional[_builtins.str]] = ..., force_destroy: pulumi.Input[Optional[_builtins.bool]] = ..., jurisdiction: pulumi.Input[Optional[_builtins.str]] = ..., location: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., storage_class: pulumi.Input[Optional[_builtins.str]] = ...) -> pulumi.Output[bool]:
         ...
     
     @_builtins.property
@@ -305,6 +335,14 @@ class R2Bucket(pulumi.CustomResource):
     def creation_date(self) -> pulumi.Output[_builtins.str]:
         """
         Creation timestamp.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="forceDestroy")
+    def force_destroy(self) -> pulumi.Output[Optional[_builtins.bool]]:
+        """
+        Whether destroying the bucket first deletes every object in it. Without it, destroying a bucket that still has objects fails. The objects are deleted permanently, by an R2 job that empties the bucket. The setting is read from state, so set it to `true` and apply before you destroy the bucket. A bucket with event notification rules can't be emptied. Objects protected by bucket lock rules can't be deleted, and in-progress multipart uploads aren't aborted, so a bucket that has any of these still can't be deleted. This setting exists only in Terraform and isn't sent to the Cloudflare API. Defaults to `false`.
         """
         ...
     

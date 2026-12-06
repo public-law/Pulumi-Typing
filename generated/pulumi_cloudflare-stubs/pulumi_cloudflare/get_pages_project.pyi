@@ -185,6 +185,7 @@ def get_pages_project(account_id: Optional[_builtins.str] = ..., project_name: O
     """
     Accepted Permissions
 
+    - `Pages Metadata Read`
     - `Pages Read`
     - `Pages Write`
 
@@ -208,6 +209,7 @@ def get_pages_project_output(account_id: pulumi.Input[Optional[Optional[_builtin
     """
     Accepted Permissions
 
+    - `Pages Metadata Read`
     - `Pages Read`
     - `Pages Write`
 

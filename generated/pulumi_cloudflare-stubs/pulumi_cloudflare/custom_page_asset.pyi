@@ -191,6 +191,15 @@ class CustomPageAsset(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., description: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., url: pulumi.Input[Optional[_builtins.str]] = ..., zone_id: pulumi.Input[Optional[_builtins.str]] = ..., __props__=...) -> None:
         """
+        Accepted Permissions
+
+        - `Account Custom Asset Read`
+        - `Account Custom Asset Write`
+        - `Account Custom Error Rules Read`
+        - `Account Custom Error Rules Write`
+        - `Account Custom Pages Read`
+        - `Account Custom Pages Write`
+
         ## Example Usage
 
         ```python
@@ -224,6 +233,15 @@ class CustomPageAsset(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, args: CustomPageAssetArgs, opts: Optional[pulumi.ResourceOptions] = ...) -> None:
         """
+        Accepted Permissions
+
+        - `Account Custom Asset Read`
+        - `Account Custom Asset Write`
+        - `Account Custom Error Rules Read`
+        - `Account Custom Error Rules Write`
+        - `Account Custom Pages Read`
+        - `Account Custom Pages Write`
+
         ## Example Usage
 
         ```python

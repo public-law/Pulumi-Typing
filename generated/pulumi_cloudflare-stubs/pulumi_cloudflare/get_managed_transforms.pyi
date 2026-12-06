@@ -65,6 +65,10 @@ def get_managed_transforms(zone_id: Optional[_builtins.str] = ..., opts: Optiona
     """
     Accepted Permissions
 
+    - `Account Custom Error Rules Read`
+    - `Account Custom Error Rules Write`
+    - `Account Custom Pages Read`
+    - `Account Custom Pages Write`
     - `Account Rulesets Read`
     - `Account Rulesets Write`
     - `Account WAF Read`
@@ -77,6 +81,8 @@ def get_managed_transforms(zone_id: Optional[_builtins.str] = ..., opts: Optiona
     - `Config Settings Write`
     - `Custom Errors Read`
     - `Custom Errors Write`
+    - `Custom Pages Read`
+    - `Custom Pages Write`
     - `Dynamic URL Redirects Read`
     - `Dynamic URL Redirects Write`
     - `HTTP DDoS Managed Ruleset Read`
@@ -124,6 +130,10 @@ def get_managed_transforms_output(zone_id: pulumi.Input[Optional[Optional[_built
     """
     Accepted Permissions
 
+    - `Account Custom Error Rules Read`
+    - `Account Custom Error Rules Write`
+    - `Account Custom Pages Read`
+    - `Account Custom Pages Write`
     - `Account Rulesets Read`
     - `Account Rulesets Write`
     - `Account WAF Read`
@@ -136,6 +146,8 @@ def get_managed_transforms_output(zone_id: pulumi.Input[Optional[Optional[_built
     - `Config Settings Write`
     - `Custom Errors Read`
     - `Custom Errors Write`
+    - `Custom Pages Read`
+    - `Custom Pages Write`
     - `Dynamic URL Redirects Read`
     - `Dynamic URL Redirects Write`
     - `HTTP DDoS Managed Ruleset Read`

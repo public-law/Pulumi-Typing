@@ -14,12 +14,13 @@ else:
 __all__ = ['WorkersForPlatformsDispatchNamespaceArgs', 'WorkersForPlatformsDispatchNamespace']
 @pulumi.input_type
 class WorkersForPlatformsDispatchNamespaceArgs:
-    def __init__(__self__, *, account_id: pulumi.Input[_builtins.str], name: pulumi.Input[Optional[_builtins.str]] = ...) -> None:
+    def __init__(__self__, *, account_id: pulumi.Input[_builtins.str], name: pulumi.Input[Optional[_builtins.str]] = ..., trusted_workers: pulumi.Input[Optional[_builtins.bool]] = ...) -> None:
         """
         The set of arguments for constructing a WorkersForPlatformsDispatchNamespace resource.
 
         :param pulumi.Input[_builtins.str] account_id: Identifier.
         :param pulumi.Input[_builtins.str] name: The name of the dispatch namespace.
+        :param pulumi.Input[_builtins.bool] trusted_workers: Whether the Workers in the namespace are executed in a "trusted" manner. When a Worker is trusted, it has access to the shared caches for the zone in the Cache API, and has access to the `request.cf` object on incoming Requests. When a Worker is untrusted, caches are not shared across the zone, and `request.cf` is undefined. By default, Workers in a namespace are "untrusted".
         """
         ...
     
@@ -45,6 +46,18 @@ class WorkersForPlatformsDispatchNamespaceArgs:
     
     @name.setter
     def name(self, value: pulumi.Input[Optional[_builtins.str]]): # -> None:
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="trustedWorkers")
+    def trusted_workers(self) -> pulumi.Input[Optional[_builtins.bool]]:
+        """
+        Whether the Workers in the namespace are executed in a "trusted" manner. When a Worker is trusted, it has access to the shared caches for the zone in the Cache API, and has access to the `request.cf` object on incoming Requests. When a Worker is untrusted, caches are not shared across the zone, and `request.cf` is undefined. By default, Workers in a namespace are "untrusted".
+        """
+        ...
+    
+    @trusted_workers.setter
+    def trusted_workers(self, value: pulumi.Input[Optional[_builtins.bool]]): # -> None:
         ...
     
 
@@ -193,10 +206,15 @@ class _WorkersForPlatformsDispatchNamespaceState:
 @pulumi.type_token("cloudflare:index/workersForPlatformsDispatchNamespace:WorkersForPlatformsDispatchNamespace")
 class WorkersForPlatformsDispatchNamespace(pulumi.CustomResource):
     @overload
-    def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., __props__=...) -> None:
+    def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., trusted_workers: pulumi.Input[Optional[_builtins.bool]] = ..., __props__=...) -> None:
         """
         Accepted Permissions
 
+        - `Workers Admin`
+        - `Workers Content Read-Only`
+        - `Workers Editor`
+        - `Workers Metadata Read-Only`
+        - `Workers Namespace Admin`
         - `Workers Scripts Read`
         - `Workers Scripts Write`
         - `Workers Tail Read`
@@ -209,7 +227,8 @@ class WorkersForPlatformsDispatchNamespace(pulumi.CustomResource):
 
         example_workers_for_platforms_dispatch_namespace = cloudflare.WorkersForPlatformsDispatchNamespace("example_workers_for_platforms_dispatch_namespace",
             account_id="023e105f4ecef8ad9ca31a8372d0c353",
-            name="my-dispatch-namespace")
+            name="my-dispatch-namespace",
+            trusted_workers=False)
         ```
 
         ## Import
@@ -223,6 +242,7 @@ class WorkersForPlatformsDispatchNamespace(pulumi.CustomResource):
         :param pulumi.ResourceOptions opts: Options for the resource.
         :param pulumi.Input[_builtins.str] account_id: Identifier.
         :param pulumi.Input[_builtins.str] name: The name of the dispatch namespace.
+        :param pulumi.Input[_builtins.bool] trusted_workers: Whether the Workers in the namespace are executed in a "trusted" manner. When a Worker is trusted, it has access to the shared caches for the zone in the Cache API, and has access to the `request.cf` object on incoming Requests. When a Worker is untrusted, caches are not shared across the zone, and `request.cf` is undefined. By default, Workers in a namespace are "untrusted".
         """
         ...
     
@@ -231,6 +251,11 @@ class WorkersForPlatformsDispatchNamespace(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `Workers Admin`
+        - `Workers Content Read-Only`
+        - `Workers Editor`
+        - `Workers Metadata Read-Only`
+        - `Workers Namespace Admin`
         - `Workers Scripts Read`
         - `Workers Scripts Write`
         - `Workers Tail Read`
@@ -243,7 +268,8 @@ class WorkersForPlatformsDispatchNamespace(pulumi.CustomResource):
 
         example_workers_for_platforms_dispatch_namespace = cloudflare.WorkersForPlatformsDispatchNamespace("example_workers_for_platforms_dispatch_namespace",
             account_id="023e105f4ecef8ad9ca31a8372d0c353",
-            name="my-dispatch-namespace")
+            name="my-dispatch-namespace",
+            trusted_workers=False)
         ```
 
         ## Import

@@ -78,13 +78,25 @@ class AwaitableGetAiSearchNamespaceResult(GetAiSearchNamespaceResult):
 
 def get_ai_search_namespace(account_id: Optional[_builtins.str] = ..., filter: Optional[Union[GetAiSearchNamespaceFilterArgs, GetAiSearchNamespaceFilterArgsDict, outputs.GetAiSearchNamespaceFilterResult]] = ..., name: Optional[_builtins.str] = ..., opts: Optional[pulumi.InvokeOptions] = ...) -> AwaitableGetAiSearchNamespaceResult:
     """
-    Use this data source to access information about an existing resource.
+    Accepted Permissions
+
+    - `AI Search Metadata Read`
+    - `AI Search Read`
+    - `AI Search Write`
+    - `Auto Rag Read`
+    - `Auto Rag Write`
     """
     ...
 
 def get_ai_search_namespace_output(account_id: pulumi.Input[Optional[_builtins.str]] = ..., filter: pulumi.Input[Optional[Optional[Union[GetAiSearchNamespaceFilterArgs, GetAiSearchNamespaceFilterArgsDict, outputs.GetAiSearchNamespaceFilterResult]]]] = ..., name: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetAiSearchNamespaceResult]:
     """
-    Use this data source to access information about an existing resource.
+    Accepted Permissions
+
+    - `AI Search Metadata Read`
+    - `AI Search Read`
+    - `AI Search Write`
+    - `Auto Rag Read`
+    - `Auto Rag Write`
     """
     ...
 

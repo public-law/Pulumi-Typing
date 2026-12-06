@@ -58,6 +58,8 @@ def get_logpull_retention(zone_id: Optional[_builtins.str] = ..., opts: Optional
 
     - `Logs Read`
     - `Logs Write`
+    - `Observability Read`
+    - `Observability Write`
 
     ## Example Usage
 
@@ -79,6 +81,8 @@ def get_logpull_retention_output(zone_id: pulumi.Input[Optional[Optional[_builti
 
     - `Logs Read`
     - `Logs Write`
+    - `Observability Read`
+    - `Observability Write`
 
     ## Example Usage
 

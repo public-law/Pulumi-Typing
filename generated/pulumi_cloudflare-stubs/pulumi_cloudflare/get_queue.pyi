@@ -105,8 +105,13 @@ def get_queue(account_id: Optional[_builtins.str] = ..., queue_id: Optional[_bui
     """
     Accepted Permissions
 
+    - `Queues Metadata Read`
     - `Queues Read`
     - `Queues Write`
+    - `Workers Admin`
+    - `Workers Content Read-Only`
+    - `Workers Editor`
+    - `Workers Metadata Read-Only`
     - `Workers Scripts Read`
     - `Workers Scripts Write`
 
@@ -130,8 +135,13 @@ def get_queue_output(account_id: pulumi.Input[Optional[Optional[_builtins.str]]]
     """
     Accepted Permissions
 
+    - `Queues Metadata Read`
     - `Queues Read`
     - `Queues Write`
+    - `Workers Admin`
+    - `Workers Content Read-Only`
+    - `Workers Editor`
+    - `Workers Metadata Read-Only`
     - `Workers Scripts Read`
     - `Workers Scripts Write`
 

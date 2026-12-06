@@ -23,12 +23,15 @@ class GetZeroTrustRiskBehaviorResult:
     
     @_builtins.property
     @pulumi.getter(name="accountId")
-    def account_id(self) -> Optional[_builtins.str]:
+    def account_id(self) -> _builtins.str:
         ...
     
     @_builtins.property
     @pulumi.getter
     def behaviors(self) -> Mapping[str, outputs.GetZeroTrustRiskBehaviorBehaviorsResult]:
+        """
+        Risk behaviors, keyed by behavior ID.
+        """
         ...
     
 
@@ -52,12 +55,12 @@ def get_zero_trust_risk_behavior(account_id: Optional[_builtins.str] = ..., opts
     import pulumi
     import pulumi_cloudflare as cloudflare
 
-    example_zero_trust_risk_behavior = cloudflare.get_zero_trust_risk_behavior(account_id="account_id")
+    example_zero_trust_risk_behavior = cloudflare.get_zero_trust_risk_behavior(account_id="0ee7ea44703746e777422a5a11d797b9")
     ```
     """
     ...
 
-def get_zero_trust_risk_behavior_output(account_id: pulumi.Input[Optional[Optional[_builtins.str]]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetZeroTrustRiskBehaviorResult]:
+def get_zero_trust_risk_behavior_output(account_id: pulumi.Input[Optional[_builtins.str]] = ..., opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = ...) -> pulumi.Output[GetZeroTrustRiskBehaviorResult]:
     """
     Accepted Permissions
 
@@ -70,7 +73,7 @@ def get_zero_trust_risk_behavior_output(account_id: pulumi.Input[Optional[Option
     import pulumi
     import pulumi_cloudflare as cloudflare
 
-    example_zero_trust_risk_behavior = cloudflare.get_zero_trust_risk_behavior(account_id="account_id")
+    example_zero_trust_risk_behavior = cloudflare.get_zero_trust_risk_behavior(account_id="0ee7ea44703746e777422a5a11d797b9")
     ```
     """
     ...

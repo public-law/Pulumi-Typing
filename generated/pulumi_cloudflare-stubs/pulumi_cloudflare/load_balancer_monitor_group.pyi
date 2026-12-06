@@ -145,6 +145,11 @@ class LoadBalancerMonitorGroup(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., description: pulumi.Input[Optional[_builtins.str]] = ..., members: pulumi.Input[Optional[Sequence[pulumi.Input[Union[LoadBalancerMonitorGroupMemberArgs, LoadBalancerMonitorGroupMemberArgsDict, outputs.LoadBalancerMonitorGroupMember]]]]] = ..., __props__=...) -> None:
         """
+        Accepted Permissions
+
+        - `Load Balancing: Monitors and Pools Read`
+        - `Load Balancing: Monitors and Pools Write`
+
         ## Example Usage
 
         ```python
@@ -180,6 +185,11 @@ class LoadBalancerMonitorGroup(pulumi.CustomResource):
     @overload
     def __init__(__self__, resource_name: str, args: LoadBalancerMonitorGroupArgs, opts: Optional[pulumi.ResourceOptions] = ...) -> None:
         """
+        Accepted Permissions
+
+        - `Load Balancing: Monitors and Pools Read`
+        - `Load Balancing: Monitors and Pools Write`
+
         ## Example Usage
 
         ```python

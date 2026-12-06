@@ -18,7 +18,7 @@ class GetR2DataCatalogResult:
     """
     A collection of values returned by getR2DataCatalog.
     """
-    def __init__(__self__, account_id=..., bucket=..., bucket_name=..., credential_status=..., id=..., jurisdiction=..., maintenance_config=..., name=..., status=...) -> None:
+    def __init__(__self__, account_id=..., bucket=..., bucket_name=..., catalog_uri=..., credential_status=..., id=..., jurisdiction=..., maintenance_config=..., name=..., status=...) -> None:
         ...
     
     @_builtins.property
@@ -42,6 +42,14 @@ class GetR2DataCatalogResult:
     def bucket_name(self) -> _builtins.str:
         """
         Specifies the R2 bucket name.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="catalogUri")
+    def catalog_uri(self) -> _builtins.str:
+        """
+        Specifies the Iceberg REST catalog URI that clients use to connect to the catalog.
         """
         ...
     
@@ -109,6 +117,7 @@ def get_r2_data_catalog(account_id: Optional[_builtins.str] = ..., bucket_name: 
 
     - `Workers R2 Data Catalog Read`
     - `Workers R2 Data Catalog Write`
+    - `Workers R2 SQL Read`
 
     ## Example Usage
 
@@ -132,6 +141,7 @@ def get_r2_data_catalog_output(account_id: pulumi.Input[Optional[Optional[_built
 
     - `Workers R2 Data Catalog Read`
     - `Workers R2 Data Catalog Write`
+    - `Workers R2 SQL Read`
 
     ## Example Usage
 

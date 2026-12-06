@@ -243,7 +243,7 @@ class LogpushJobArgs:
 
 @pulumi.input_type
 class _LogpushJobState:
-    def __init__(__self__, *, account_id: pulumi.Input[Optional[_builtins.str]] = ..., dataset: pulumi.Input[Optional[_builtins.str]] = ..., destination_conf: pulumi.Input[Optional[_builtins.str]] = ..., enabled: pulumi.Input[Optional[_builtins.bool]] = ..., error_message: pulumi.Input[Optional[_builtins.str]] = ..., filter: pulumi.Input[Optional[_builtins.str]] = ..., filter_attack_traffic: pulumi.Input[Optional[_builtins.bool]] = ..., frequency: pulumi.Input[Optional[_builtins.str]] = ..., kind: pulumi.Input[Optional[_builtins.str]] = ..., last_complete: pulumi.Input[Optional[_builtins.str]] = ..., last_error: pulumi.Input[Optional[_builtins.str]] = ..., logpull_options: pulumi.Input[Optional[_builtins.str]] = ..., max_upload_bytes: pulumi.Input[Optional[_builtins.int]] = ..., max_upload_interval_seconds: pulumi.Input[Optional[_builtins.int]] = ..., max_upload_records: pulumi.Input[Optional[_builtins.int]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., output_options: pulumi.Input[Optional[LogpushJobOutputOptionsArgs]] = ..., ownership_challenge: pulumi.Input[Optional[_builtins.str]] = ..., zone_id: pulumi.Input[Optional[_builtins.str]] = ...) -> None:
+    def __init__(__self__, *, account_id: pulumi.Input[Optional[_builtins.str]] = ..., dataset: pulumi.Input[Optional[_builtins.str]] = ..., destination_conf: pulumi.Input[Optional[_builtins.str]] = ..., destination_name: pulumi.Input[Optional[_builtins.str]] = ..., enabled: pulumi.Input[Optional[_builtins.bool]] = ..., error_message: pulumi.Input[Optional[_builtins.str]] = ..., filter: pulumi.Input[Optional[_builtins.str]] = ..., filter_attack_traffic: pulumi.Input[Optional[_builtins.bool]] = ..., frequency: pulumi.Input[Optional[_builtins.str]] = ..., kind: pulumi.Input[Optional[_builtins.str]] = ..., last_complete: pulumi.Input[Optional[_builtins.str]] = ..., last_error: pulumi.Input[Optional[_builtins.str]] = ..., logpull_options: pulumi.Input[Optional[_builtins.str]] = ..., max_upload_bytes: pulumi.Input[Optional[_builtins.int]] = ..., max_upload_interval_seconds: pulumi.Input[Optional[_builtins.int]] = ..., max_upload_records: pulumi.Input[Optional[_builtins.int]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., output_options: pulumi.Input[Optional[LogpushJobOutputOptionsArgs]] = ..., ownership_challenge: pulumi.Input[Optional[_builtins.str]] = ..., zone_id: pulumi.Input[Optional[_builtins.str]] = ...) -> None:
         """
         Input properties used for looking up and filtering LogpushJob resources.
 
@@ -251,6 +251,7 @@ class _LogpushJobState:
         :param pulumi.Input[_builtins.str] dataset: Name of the dataset. A list of supported datasets can be found on the [Developer Docs](https://developers.cloudflare.com/logs/reference/log-fields/).
                Available values: "access*requests", "account*abuse*protection*events", "ai*gateway*events", "audit*logs", "audit*logs*v2", "biso*user*actions", "casb*findings", "device*posture*results", "dex*application*tests", "dex*device*state*events", "dlp*forensic*copies", "dns*firewall*logs", "dns*logs", "email*security*alerts", "email*security*post*delivery*events", "firewall*events", "gateway*dns", "gateway*http", "gateway*network", "http*requests", "ipsec*logs", "magic*bgp*logs", "magic*ids*detections", "mcp*portal*logs", "mnm*flow*logs", "nel*reports", "network*analytics*logs", "page*shield*events", "sinkhole*http*logs", "spectrum*events", "ssh*logs", "turnstile*events", "warp*config*changes", "warp*toggle*changes", "websocket*analytics", "workers*trace*events", "zaraz*events", "zero*trust*network_sessions".
         :param pulumi.Input[_builtins.str] destination_conf: Uniquely identifies a resource (such as an s3 bucket) where data. will be pushed. Additional configuration parameters supported by the destination may be included.
+        :param pulumi.Input[_builtins.str] destination_name: Sanitized destination descriptor with credentials removed.
         :param pulumi.Input[_builtins.bool] enabled: Flag that indicates if the job is enabled.
         :param pulumi.Input[_builtins.str] error_message: If not null, the job is currently failing. Failures are usually. repetitive (example: no permissions to write to destination bucket). Only the last failure is recorded. On successful execution of a job the error*message and last*error are set to null.
         :param pulumi.Input[_builtins.str] filter: The filters to select the events to include and/or remove from your logs. For more information, refer to [Filters](https://developers.cloudflare.com/logs/reference/filters/).
@@ -307,6 +308,18 @@ class _LogpushJobState:
     
     @destination_conf.setter
     def destination_conf(self, value: pulumi.Input[Optional[_builtins.str]]): # -> None:
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="destinationName")
+    def destination_name(self) -> pulumi.Input[Optional[_builtins.str]]:
+        """
+        Sanitized destination descriptor with credentials removed.
+        """
+        ...
+    
+    @destination_name.setter
+    def destination_name(self, value: pulumi.Input[Optional[_builtins.str]]): # -> None:
         ...
     
     @_builtins.property
@@ -655,7 +668,7 @@ class LogpushJob(pulumi.CustomResource):
         ...
     
     @staticmethod
-    def get(resource_name: str, id: pulumi.Input[str], opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., dataset: pulumi.Input[Optional[_builtins.str]] = ..., destination_conf: pulumi.Input[Optional[_builtins.str]] = ..., enabled: pulumi.Input[Optional[_builtins.bool]] = ..., error_message: pulumi.Input[Optional[_builtins.str]] = ..., filter: pulumi.Input[Optional[_builtins.str]] = ..., filter_attack_traffic: pulumi.Input[Optional[_builtins.bool]] = ..., frequency: pulumi.Input[Optional[_builtins.str]] = ..., kind: pulumi.Input[Optional[_builtins.str]] = ..., last_complete: pulumi.Input[Optional[_builtins.str]] = ..., last_error: pulumi.Input[Optional[_builtins.str]] = ..., logpull_options: pulumi.Input[Optional[_builtins.str]] = ..., max_upload_bytes: pulumi.Input[Optional[_builtins.int]] = ..., max_upload_interval_seconds: pulumi.Input[Optional[_builtins.int]] = ..., max_upload_records: pulumi.Input[Optional[_builtins.int]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., output_options: pulumi.Input[Optional[Union[LogpushJobOutputOptionsArgs, LogpushJobOutputOptionsArgsDict, outputs.LogpushJobOutputOptions]]] = ..., ownership_challenge: pulumi.Input[Optional[_builtins.str]] = ..., zone_id: pulumi.Input[Optional[_builtins.str]] = ...) -> LogpushJob:
+    def get(resource_name: str, id: pulumi.Input[str], opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., dataset: pulumi.Input[Optional[_builtins.str]] = ..., destination_conf: pulumi.Input[Optional[_builtins.str]] = ..., destination_name: pulumi.Input[Optional[_builtins.str]] = ..., enabled: pulumi.Input[Optional[_builtins.bool]] = ..., error_message: pulumi.Input[Optional[_builtins.str]] = ..., filter: pulumi.Input[Optional[_builtins.str]] = ..., filter_attack_traffic: pulumi.Input[Optional[_builtins.bool]] = ..., frequency: pulumi.Input[Optional[_builtins.str]] = ..., kind: pulumi.Input[Optional[_builtins.str]] = ..., last_complete: pulumi.Input[Optional[_builtins.str]] = ..., last_error: pulumi.Input[Optional[_builtins.str]] = ..., logpull_options: pulumi.Input[Optional[_builtins.str]] = ..., max_upload_bytes: pulumi.Input[Optional[_builtins.int]] = ..., max_upload_interval_seconds: pulumi.Input[Optional[_builtins.int]] = ..., max_upload_records: pulumi.Input[Optional[_builtins.int]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., output_options: pulumi.Input[Optional[Union[LogpushJobOutputOptionsArgs, LogpushJobOutputOptionsArgsDict, outputs.LogpushJobOutputOptions]]] = ..., ownership_challenge: pulumi.Input[Optional[_builtins.str]] = ..., zone_id: pulumi.Input[Optional[_builtins.str]] = ...) -> LogpushJob:
         """
         Get an existing LogpushJob resource's state with the given name, id, and optional extra
         properties used to qualify the lookup.
@@ -667,6 +680,7 @@ class LogpushJob(pulumi.CustomResource):
         :param pulumi.Input[_builtins.str] dataset: Name of the dataset. A list of supported datasets can be found on the [Developer Docs](https://developers.cloudflare.com/logs/reference/log-fields/).
                Available values: "access*requests", "account*abuse*protection*events", "ai*gateway*events", "audit*logs", "audit*logs*v2", "biso*user*actions", "casb*findings", "device*posture*results", "dex*application*tests", "dex*device*state*events", "dlp*forensic*copies", "dns*firewall*logs", "dns*logs", "email*security*alerts", "email*security*post*delivery*events", "firewall*events", "gateway*dns", "gateway*http", "gateway*network", "http*requests", "ipsec*logs", "magic*bgp*logs", "magic*ids*detections", "mcp*portal*logs", "mnm*flow*logs", "nel*reports", "network*analytics*logs", "page*shield*events", "sinkhole*http*logs", "spectrum*events", "ssh*logs", "turnstile*events", "warp*config*changes", "warp*toggle*changes", "websocket*analytics", "workers*trace*events", "zaraz*events", "zero*trust*network_sessions".
         :param pulumi.Input[_builtins.str] destination_conf: Uniquely identifies a resource (such as an s3 bucket) where data. will be pushed. Additional configuration parameters supported by the destination may be included.
+        :param pulumi.Input[_builtins.str] destination_name: Sanitized destination descriptor with credentials removed.
         :param pulumi.Input[_builtins.bool] enabled: Flag that indicates if the job is enabled.
         :param pulumi.Input[_builtins.str] error_message: If not null, the job is currently failing. Failures are usually. repetitive (example: no permissions to write to destination bucket). Only the last failure is recorded. On successful execution of a job the error*message and last*error are set to null.
         :param pulumi.Input[_builtins.str] filter: The filters to select the events to include and/or remove from your logs. For more information, refer to [Filters](https://developers.cloudflare.com/logs/reference/filters/).
@@ -689,7 +703,7 @@ class LogpushJob(pulumi.CustomResource):
         ...
     
     @staticmethod
-    def exists(id: pulumi.Input[str], opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., dataset: pulumi.Input[Optional[_builtins.str]] = ..., destination_conf: pulumi.Input[Optional[_builtins.str]] = ..., enabled: pulumi.Input[Optional[_builtins.bool]] = ..., error_message: pulumi.Input[Optional[_builtins.str]] = ..., filter: pulumi.Input[Optional[_builtins.str]] = ..., filter_attack_traffic: pulumi.Input[Optional[_builtins.bool]] = ..., frequency: pulumi.Input[Optional[_builtins.str]] = ..., kind: pulumi.Input[Optional[_builtins.str]] = ..., last_complete: pulumi.Input[Optional[_builtins.str]] = ..., last_error: pulumi.Input[Optional[_builtins.str]] = ..., logpull_options: pulumi.Input[Optional[_builtins.str]] = ..., max_upload_bytes: pulumi.Input[Optional[_builtins.int]] = ..., max_upload_interval_seconds: pulumi.Input[Optional[_builtins.int]] = ..., max_upload_records: pulumi.Input[Optional[_builtins.int]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., output_options: pulumi.Input[Optional[Union[LogpushJobOutputOptionsArgs, LogpushJobOutputOptionsArgsDict, outputs.LogpushJobOutputOptions]]] = ..., ownership_challenge: pulumi.Input[Optional[_builtins.str]] = ..., zone_id: pulumi.Input[Optional[_builtins.str]] = ...) -> pulumi.Output[bool]:
+    def exists(id: pulumi.Input[str], opts: Optional[pulumi.ResourceOptions] = ..., account_id: pulumi.Input[Optional[_builtins.str]] = ..., dataset: pulumi.Input[Optional[_builtins.str]] = ..., destination_conf: pulumi.Input[Optional[_builtins.str]] = ..., destination_name: pulumi.Input[Optional[_builtins.str]] = ..., enabled: pulumi.Input[Optional[_builtins.bool]] = ..., error_message: pulumi.Input[Optional[_builtins.str]] = ..., filter: pulumi.Input[Optional[_builtins.str]] = ..., filter_attack_traffic: pulumi.Input[Optional[_builtins.bool]] = ..., frequency: pulumi.Input[Optional[_builtins.str]] = ..., kind: pulumi.Input[Optional[_builtins.str]] = ..., last_complete: pulumi.Input[Optional[_builtins.str]] = ..., last_error: pulumi.Input[Optional[_builtins.str]] = ..., logpull_options: pulumi.Input[Optional[_builtins.str]] = ..., max_upload_bytes: pulumi.Input[Optional[_builtins.int]] = ..., max_upload_interval_seconds: pulumi.Input[Optional[_builtins.int]] = ..., max_upload_records: pulumi.Input[Optional[_builtins.int]] = ..., name: pulumi.Input[Optional[_builtins.str]] = ..., output_options: pulumi.Input[Optional[Union[LogpushJobOutputOptionsArgs, LogpushJobOutputOptionsArgsDict, outputs.LogpushJobOutputOptions]]] = ..., ownership_challenge: pulumi.Input[Optional[_builtins.str]] = ..., zone_id: pulumi.Input[Optional[_builtins.str]] = ...) -> pulumi.Output[bool]:
         ...
     
     @_builtins.property
@@ -714,6 +728,14 @@ class LogpushJob(pulumi.CustomResource):
     def destination_conf(self) -> pulumi.Output[_builtins.str]:
         """
         Uniquely identifies a resource (such as an s3 bucket) where data. will be pushed. Additional configuration parameters supported by the destination may be included.
+        """
+        ...
+    
+    @_builtins.property
+    @pulumi.getter(name="destinationName")
+    def destination_name(self) -> pulumi.Output[_builtins.str]:
+        """
+        Sanitized destination descriptor with credentials removed.
         """
         ...
     

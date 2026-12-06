@@ -119,6 +119,7 @@ class StreamKey(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `Stream Metadata Read`
         - `Stream Read`
         - `Stream Write`
 
@@ -134,7 +135,7 @@ class StreamKey(pulumi.CustomResource):
         ## Import
 
         ```sh
-        $ pulumi import cloudflare:index/streamKey:StreamKey example '<account_id>'
+        $ pulumi import cloudflare:index/streamKey:StreamKey example '<account_id>/<key_id>'
         ```
 
 
@@ -149,6 +150,7 @@ class StreamKey(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `Stream Metadata Read`
         - `Stream Read`
         - `Stream Write`
 
@@ -164,7 +166,7 @@ class StreamKey(pulumi.CustomResource):
         ## Import
 
         ```sh
-        $ pulumi import cloudflare:index/streamKey:StreamKey example '<account_id>'
+        $ pulumi import cloudflare:index/streamKey:StreamKey example '<account_id>/<key_id>'
         ```
 
 

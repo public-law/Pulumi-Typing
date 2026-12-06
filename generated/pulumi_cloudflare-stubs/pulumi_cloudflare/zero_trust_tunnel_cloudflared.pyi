@@ -293,6 +293,9 @@ class ZeroTrustTunnelCloudflared(pulumi.CustomResource):
         - `Cloudflare One Connectors Write`
         - `Cloudflare Tunnel Read`
         - `Cloudflare Tunnel Write`
+        - `Connectivity Directory Admin`
+        - `Connectivity Directory Bind`
+        - `Connectivity Directory Read`
 
         ## Example Usage
 
@@ -335,6 +338,9 @@ class ZeroTrustTunnelCloudflared(pulumi.CustomResource):
         - `Cloudflare One Connectors Write`
         - `Cloudflare Tunnel Read`
         - `Cloudflare Tunnel Write`
+        - `Connectivity Directory Admin`
+        - `Connectivity Directory Bind`
+        - `Connectivity Directory Read`
 
         ## Example Usage
 

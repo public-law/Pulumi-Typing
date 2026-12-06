@@ -327,6 +327,7 @@ class StreamWatermark(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `Stream Metadata Read`
         - `Stream Read`
         - `Stream Write`
 
@@ -369,6 +370,7 @@ class StreamWatermark(pulumi.CustomResource):
         """
         Accepted Permissions
 
+        - `Stream Metadata Read`
         - `Stream Read`
         - `Stream Write`
 

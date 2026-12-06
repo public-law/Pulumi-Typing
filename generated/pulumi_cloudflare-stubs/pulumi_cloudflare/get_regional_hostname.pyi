@@ -80,6 +80,8 @@ def get_regional_hostname(hostname: Optional[_builtins.str] = ..., zone_id: Opti
     """
     Accepted Permissions
 
+    - `DLS: Read`
+    - `DLS: Write`
     - `DNS Read`
     - `DNS Write`
 
@@ -103,6 +105,8 @@ def get_regional_hostname_output(hostname: pulumi.Input[Optional[_builtins.str]]
     """
     Accepted Permissions
 
+    - `DLS: Read`
+    - `DLS: Write`
     - `DNS Read`
     - `DNS Write`
 

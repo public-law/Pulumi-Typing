@@ -142,6 +142,10 @@ def get_zero_trust_access_service_token(account_id: Optional[_builtins.str] = ..
 
     - `Access: Service Tokens Read`
     - `Access: Service Tokens Write`
+    - `Individual Access Service Token Admin`
+    - `Individual Access Service Token Read`
+    - `Zero Trust Read`
+    - `Zero Trust Write`
 
     ## Example Usage
 
@@ -167,6 +171,10 @@ def get_zero_trust_access_service_token_output(account_id: pulumi.Input[Optional
 
     - `Access: Service Tokens Read`
     - `Access: Service Tokens Write`
+    - `Individual Access Service Token Admin`
+    - `Individual Access Service Token Read`
+    - `Zero Trust Read`
+    - `Zero Trust Write`
 
     ## Example Usage
 
